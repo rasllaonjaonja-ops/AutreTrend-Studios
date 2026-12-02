@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-01T02:18:33.327715+00:00",
+  "checked_at": "2026-12-02T02:45:45.039231+00:00",
   "checked_articles": 25,
-  "official_link_found": 1,
+  "official_link_found": 2,
   "errors": [],
   "checks": [
     {
@@ -14,28 +14,28 @@
       "page_title": "Killer Shark in Another World Anime Announced With Teaser Trailer and Visual | Japan Anime News powered by ORICON NEWS"
     },
     {
+      "title": "Web Manga 'Eikyuu Shimei Onegaishimasu!' Gets TV Anime in 2027",
+      "article_url": "https://myanimelist.net/news/75005357?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-01T10:18:29+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Web Manga 'Eikyuu Shimei Onegaishimasu!' Gets TV Anime in 2027 - MyAnimeList.net"
+    },
+    {
+      "title": "One-Punch Man Season 3 Part 2 Anime Premieres on January 9",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/1/one-punch-man-season-3-part-2-anime-premiere-date-cast-trailer",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-01T11:56:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
       "title": "Oblivion Battery Season 2 Anime Broadcasts in April 2027",
       "article_url": "https://crunchyroll.com/news/latest/2026/11/29/oblivion-battery-season-2-anime-april-2027-teaser-trailer-cast",
       "publisher": "Crunchyroll",
       "published_at": "2026-11-29T13:52:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "Medaka Kuroiwa is Impervious to My Charms Season 2 Anime Premieres on January 5",
-      "article_url": "https://crunchyroll.com/news/latest/2026/11/28/medaka-kuroiwa-is-impervious-to-my-charms-season-2-anime-premieres-on-january-5",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-11-28T13:48:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "Ramen Akaneko Season 2 Anime Reveals January 10 Premiere Date in New Trailer",
-      "article_url": "https://crunchyroll.com/news/latest/2026/11/27/ramen-akaneko-season-2-anime-reveals-january-10-premiere-date-in-new-trailer",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-11-27T11:11:00+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
@@ -50,13 +50,38 @@
       "page_title": "'Boukyaku Battery 2nd Season' Reveals Additional Cast, New Staff, Teaser Promo for Spring 2027 - MyAnimeList.net"
     },
     {
-      "title": "Noa-senpai wa Tomodachi. Anime Unveils Teaser Trailer",
-      "article_url": "https://crunchyroll.com/news/latest/2026/11/28/noa-senpai-wa-tomodachi-anime-teaser-trailer",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-11-28T13:39:00+00:00",
+      "title": "Manga 'Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashisugiru\" to Omotteiru' Gets TV Anime",
+      "article_url": "https://myanimelist.net/news/75005193?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-01T09:32:10+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+      "page_title": "Manga 'Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashisugiru\" to Omotteiru' Gets TV Anime - MyAnimeList.net"
+    },
+    {
+      "title": "'Marriagetoxin 2nd Season' Reveals Additional Cast, Theme Songs, First Promo",
+      "article_url": "https://myanimelist.net/news/75006385?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-01T15:54:25+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "'Marriagetoxin 2nd Season' Reveals Additional Cast, Theme Songs, First Promo - MyAnimeList.net"
+    },
+    {
+      "title": "'One Punch Man Season 3 Part 2' Reveals Additional Cast, Theme Songs, Second Promo",
+      "article_url": "https://myanimelist.net/news/75005332?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-01T10:14:54+00:00",
+      "official_evidence": [
+        {
+          "url": "https://www.viz.com/shonenjump/chapters/one-punch-man",
+          "domain": "www.viz.com",
+          "link_text": "simulpublishes",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        }
+      ],
+      "status": "lien de première partie repéré — contenu à contrôler",
+      "page_title": "'One Punch Man Season 3 Part 2' Reveals Additional Cast, Theme Songs, Second Promo - MyAnimeList.net"
     },
     {
       "title": "'Gegege no Kitarou' 5th Season Gets Sequel Short in Fall 2027",
@@ -75,49 +100,22 @@
       "page_title": "'Gegege no Kitarou' 5th Season Gets Sequel Short in Fall 2027 - MyAnimeList.net"
     },
     {
-      "title": "The Eminence in Shadow: Lost Echoes Anime Film Confirms May 2027 Premiere and Cast Addition in New Visual and Trailer",
-      "article_url": "https://crunchyroll.com/news/latest/2026/11/28/the-eminence-in-shadow-lost-echoes-anime-film-may-2027-cast-addition-visual-trailer",
+      "title": "Koe ga Dasenai Shojo wa \"Kanojo ga Yasashisugiru\" to Omotte Iru Anime Announced",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/1/koe-ga-dasenai-shojo-wa-kanojo-ga-yasashisugiru-to-omotte-iru-anime-announced",
       "publisher": "Crunchyroll",
-      "published_at": "2026-11-28T14:56:00+00:00",
+      "published_at": "2026-12-01T10:49:00+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
-      "title": "Mobile Suit Gundam SEED FREEDOM ZERO Anime Film Releases Main Trailer, Visual",
-      "article_url": "https://crunchyroll.com/news/latest/2026/11/28/mobile-suit-gundam-seed-freedom-zero-anime-film-main-trailer-visual",
+      "title": "Detective Conan the Movie: The Two Great Detectives Announced for April 16, 2027 Premiere",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/1/detective-conan-the-movie-the-two-great-detectives-announcement-premiere-date-visual",
       "publisher": "Crunchyroll",
-      "published_at": "2026-11-28T16:42:00+00:00",
+      "published_at": "2026-12-01T18:17:00+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "Additional Cast for 'Shuiro no Kamen' Announced",
-      "article_url": "https://myanimelist.net/news/74987017?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-11-27T05:54:55+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Additional Cast for 'Shuiro no Kamen' Announced - MyAnimeList.net"
-    },
-    {
-      "title": "'Giant Ojousama' Reveals Additional Cast, Character Promo",
-      "article_url": "https://myanimelist.net/news/74984947?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-11-26T17:17:50+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "'Giant Ojousama' Reveals Additional Cast, Character Promo - MyAnimeList.net"
-    },
-    {
-      "title": "Manga 'Isekai Kuimetsu no Same' Receives TV Anime Adaptation",
-      "article_url": "https://myanimelist.net/news/74984559?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-11-26T15:39:48+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Manga 'Isekai Kuimetsu no Same' Receives TV Anime Adaptation - MyAnimeList.net"
     },
     {
       "title": "At 25:00, in Akasaka Anime Announced for 2027, Soma Saito and Takuya Sato to Reprise Roles",
@@ -156,24 +154,6 @@
       "page_title": "Visual Novel 'Umineko no Naku Koro ni' Gets New Anime - MyAnimeList.net"
     },
     {
-      "title": "'Noa Is My Senior, and My Friend' TV Anime Reveals Teaser Video",
-      "article_url": "https://www.animenewsnetwork.com/news/2026-11-28/noa-is-my-senior-and-my-friend-tv-anime-reveals-teaser-video/.244268",
-      "publisher": "Anime News Network",
-      "published_at": "2026-11-28T09:00:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "'Noa Is My Senior, and My Friend'  TV Anime Reveals Teaser Video - News - Anime News Network"
-    },
-    {
-      "title": "Overgeared Anime Releases Action-Packed Special Trailer Ahead of Climax",
-      "article_url": "https://crunchyroll.com/news/latest/2026/11/28/overgeared-anime-special-climax-trailer",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-11-28T00:15:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
       "title": "GeGeGe no Kitaro Celebrates Fifth Anime Adaptation's 20th Anniversary with New Short Film",
       "article_url": "https://crunchyroll.com/news/latest/2026/11/30/gegege-no-kitaro-fifth-anime-adaptation-20th-anniversary-short-film",
       "publisher": "Crunchyroll",
@@ -201,13 +181,22 @@
       "page_title": "Kindergarten WARS Anime Premieres April 2027, Ado to Perform Opening Theme | Japan Anime News powered by ORICON NEWS"
     },
     {
-      "title": "'Arcanadea' Unveils Additional Cast Pair",
-      "article_url": "https://myanimelist.net/news/74983748?_location=rss",
+      "title": "30th 'Meitantei Conan' Movie 'Futari no Sherlock' Announced for 2027",
+      "article_url": "https://myanimelist.net/news/75006571?_location=rss",
       "publisher": "MyAnimeList",
-      "published_at": "2026-11-26T09:36:50+00:00",
+      "published_at": "2026-12-01T16:45:44+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "'Arcanadea' Unveils Additional Cast Pair - MyAnimeList.net"
+      "page_title": "30th 'Meitantei Conan' Movie 'Futari no Sherlock' Announced for 2027 - MyAnimeList.net"
+    },
+    {
+      "title": "Neko Neko Sangokushi Anime Announced for January 18 Debut",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/1/neko-neko-sangokushi-anime-announced-for-january-18-debut",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-01T13:58:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
       "title": "'Dengeki Daisy' Reveals Additional Cast, Theme Songs, Second Promo",
@@ -219,10 +208,28 @@
       "page_title": "'Dengeki Daisy' Reveals Additional Cast, Theme Songs, Second Promo - MyAnimeList.net"
     },
     {
-      "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition Anime Reveals Opening Theme Song Performer",
-      "article_url": "https://crunchyroll.com/news/latest/2026/11/27/welcome-to-demon-school-iruma-kun-irumafia-edition-anime-opening-theme-song-performer",
+      "title": "MARRIAGETOXIN Season 2 Anime Confirms January 5 Premiere, Cast Additions in New Trailer",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/1/marriagetoxin-season-2-anime-premiere-date-trailer-cast-theme-songs",
       "publisher": "Crunchyroll",
-      "published_at": "2026-11-27T12:47:00+00:00",
+      "published_at": "2026-12-01T15:56:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
+      "title": "Crunchyroll Manga International Expansion Adds New Series on December 7 with One Piece, Jujutsu Kaisen and More",
+      "article_url": "https://crunchyroll.com/news/announcements/2026/12/1/crunchyroll-manga-international-expansion-december-7-catalog",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
+      "title": "Singer 310 Releases Full Clearing Another World under a Goddess with Zero Believers Anime Opening Song Music Video",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/2/full-clearing-another-world-under-a-goddess-with-zero-believers-anime-opening-song-music-video-310",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-02T02:18:00+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
