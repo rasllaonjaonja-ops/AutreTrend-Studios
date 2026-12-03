@@ -1,8 +1,13 @@
 {
-  "checked_at": "2026-12-02T02:45:45.039231+00:00",
+  "checked_at": "2026-12-03T07:34:08.667362+00:00",
   "checked_articles": 25,
-  "official_link_found": 2,
-  "errors": [],
+  "official_link_found": 3,
+  "errors": [
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-11-30/mangaplaza-releases-even-though-im-a-super-timid-noble-girl-manga-in-english-digitally/.244299",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
   "checks": [
     {
       "title": "Killer Shark in Another World Anime Announced With Teaser Trailer and Visual",
@@ -12,6 +17,15 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Killer Shark in Another World Anime Announced With Teaser Trailer and Visual | Japan Anime News powered by ORICON NEWS"
+    },
+    {
+      "title": "Manga 'Kuru Hi mo Neko Me~waku' Gets TV Anime in Spring 2027",
+      "article_url": "https://myanimelist.net/news/75010641?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-02T14:38:56+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Manga 'Kuru Hi mo Neko Me~waku' Gets TV Anime in Spring 2027 - MyAnimeList.net"
     },
     {
       "title": "Web Manga 'Eikyuu Shimei Onegaishimasu!' Gets TV Anime in 2027",
@@ -32,22 +46,29 @@
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
-      "title": "Oblivion Battery Season 2 Anime Broadcasts in April 2027",
-      "article_url": "https://crunchyroll.com/news/latest/2026/11/29/oblivion-battery-season-2-anime-april-2027-teaser-trailer-cast",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-11-29T13:52:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+      "title": "Manga 'Koudo ni Hattatsu shita Igaku wa Mahou to Kubetsu ga Tsukanai' Gets TV Anime in Summer 2027",
+      "article_url": "https://myanimelist.net/news/75013502?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-03T03:30:53+00:00",
+      "official_evidence": [
+        {
+          "url": "https://www.kodansha.co.jp/comic/products/0000416769",
+          "domain": "www.kodansha.co.jp",
+          "link_text": "has over",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        }
+      ],
+      "status": "lien de première partie repéré — contenu à contrôler",
+      "page_title": "Manga 'Koudo ni Hattatsu shita Igaku wa Mahou to Kubetsu ga Tsukanai' Gets TV Anime in Summer 2027 - MyAnimeList.net"
     },
     {
-      "title": "'Boukyaku Battery 2nd Season' Reveals Additional Cast, New Staff, Teaser Promo for Spring 2027",
-      "article_url": "https://myanimelist.net/news/74996342?_location=rss",
+      "title": "Madhouse Produces New 'Esper Mami' TV Anime for Fall 2027",
+      "article_url": "https://myanimelist.net/news/75014098?_location=rss",
       "publisher": "MyAnimeList",
-      "published_at": "2026-11-29T11:33:48+00:00",
+      "published_at": "2026-12-03T06:37:26+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "'Boukyaku Battery 2nd Season' Reveals Additional Cast, New Staff, Teaser Promo for Spring 2027 - MyAnimeList.net"
+      "page_title": "Madhouse Produces New 'Esper Mami' TV Anime for Fall 2027 - MyAnimeList.net"
     },
     {
       "title": "Manga 'Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashisugiru\" to Omotteiru' Gets TV Anime",
@@ -100,6 +121,33 @@
       "page_title": "'Gegege no Kitarou' 5th Season Gets Sequel Short in Fall 2027 - MyAnimeList.net"
     },
     {
+      "title": "Manga 'Ao no Hako' Gets Live-Action Movie in Winter 2027",
+      "article_url": "https://myanimelist.net/news/75009240?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-02T05:08:55+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Manga 'Ao no Hako' Gets Live-Action Movie in Winter 2027 - MyAnimeList.net"
+    },
+    {
+      "title": "Blue Box Live-Action Movie Announced for Winter 2027, Directed by Hiroki Kazama",
+      "article_url": "https://us.oricon-group.com/news/9568/",
+      "publisher": "ORICON / Japan Anime News",
+      "published_at": "2026-12-03T02:00:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Blue Box Live-Action Movie Announced for Winter 2027, Directed by Hiroki Kazama | Japan Anime News powered by ORICON NEWS"
+    },
+    {
+      "title": "'Girl Crush' Announces Main Staff",
+      "article_url": "https://myanimelist.net/news/75010774?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-02T15:21:50+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "'Girl Crush' Announces Main Staff - MyAnimeList.net"
+    },
+    {
       "title": "Koe ga Dasenai Shojo wa \"Kanojo ga Yasashisugiru\" to Omotte Iru Anime Announced",
       "article_url": "https://crunchyroll.com/news/latest/2026/12/1/koe-ga-dasenai-shojo-wa-kanojo-ga-yasashisugiru-to-omotte-iru-anime-announced",
       "publisher": "Crunchyroll",
@@ -118,6 +166,15 @@
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
+      "title": "Fukakouryoku no I LOVE YOU Live-Action Movie Unveils Teaser Trailer, Visual, Additional Cast",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/3/fukakouryoku-no-i-love-you-live-action-movie-teaser-trailer-visual-additional-cast",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-03T00:45:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
       "title": "At 25:00, in Akasaka Anime Announced for 2027, Soma Saito and Takuya Sato to Reprise Roles",
       "article_url": "https://us.oricon-group.com/news/9542/",
       "publisher": "ORICON / Japan Anime News",
@@ -127,13 +184,21 @@
       "page_title": "At 25:00, in Akasaka Anime Announced for 2027, Soma Saito and Takuya Sato to Reprise Roles | Japan Anime News powered by ORICON NEWS"
     },
     {
+      "title": "The Isekai Doctor Anime Announced for July 2027",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/3/the-isekai-doctor-anime-announced-july-2027-teaser-trailer-visual-cast-staff",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-03T03:03:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
       "title": "MangaPlaza Releases Even Though I'm a Super Timid Noble Girl Manga in English Digitally",
       "article_url": "https://www.animenewsnetwork.com/news/2026-11-30/mangaplaza-releases-even-though-im-a-super-timid-noble-girl-manga-in-english-digitally/.244299",
       "publisher": "Anime News Network",
       "published_at": "2026-11-30T16:15:00+00:00",
       "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "MangaPlaza Releases Even Though I'm a Super Timid Noble Girl Manga in English Digitally - News - Anime News Network"
+      "status": "page source inaccessible — vérification humaine requise"
     },
     {
       "title": "Oblivion Battery Season 2 Premieres in April 2027, MAPPA Returns as Teaser Trailer and New Cast Revealed",
@@ -145,31 +210,22 @@
       "page_title": "Oblivion Battery Season 2 Premieres in April 2027, MAPPA Returns as Teaser Trailer and New Cast Revealed | Japan Anime News powered by ORICON NEWS"
     },
     {
-      "title": "Visual Novel 'Umineko no Naku Koro ni' Gets New Anime",
-      "article_url": "https://myanimelist.net/news/74996463?_location=rss",
+      "title": "THE ONE PIECE Anime Sets Season 1 Premiere Date in New Trailer",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/2/the-one-piece-anime-season-1-premiere-date-trailer-cast",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-02T15:35:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
+      "title": "'Yurayura Q' Reveals Main Cast, Staff, Teaser Promo for Spring 2027",
+      "article_url": "https://myanimelist.net/news/75009740?_location=rss",
       "publisher": "MyAnimeList",
-      "published_at": "2026-11-29T12:23:15+00:00",
+      "published_at": "2026-12-02T08:30:13+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Visual Novel 'Umineko no Naku Koro ni' Gets New Anime - MyAnimeList.net"
-    },
-    {
-      "title": "GeGeGe no Kitaro Celebrates Fifth Anime Adaptation's 20th Anniversary with New Short Film",
-      "article_url": "https://crunchyroll.com/news/latest/2026/11/30/gegege-no-kitaro-fifth-anime-adaptation-20th-anniversary-short-film",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-11-30T14:44:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "Bride of the Barrier Master Anime Shares Nozomu Ichinomiya Character Trailer",
-      "article_url": "https://crunchyroll.com/news/latest/2026/11/29/bride-of-the-barrier-master-anime-nozomu-ichinomiya-character-trailer",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-11-29T13:40:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+      "page_title": "'Yurayura Q' Reveals Main Cast, Staff, Teaser Promo for Spring 2027 - MyAnimeList.net"
     },
     {
       "title": "Kindergarten WARS Anime Premieres April 2027, Ado to Perform Opening Theme",
@@ -181,67 +237,22 @@
       "page_title": "Kindergarten WARS Anime Premieres April 2027, Ado to Perform Opening Theme | Japan Anime News powered by ORICON NEWS"
     },
     {
-      "title": "30th 'Meitantei Conan' Movie 'Futari no Sherlock' Announced for 2027",
-      "article_url": "https://myanimelist.net/news/75006571?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-12-01T16:45:44+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "30th 'Meitantei Conan' Movie 'Futari no Sherlock' Announced for 2027 - MyAnimeList.net"
-    },
-    {
-      "title": "Neko Neko Sangokushi Anime Announced for January 18 Debut",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/1/neko-neko-sangokushi-anime-announced-for-january-18-debut",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-01T13:58:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "'Dengeki Daisy' Reveals Additional Cast, Theme Songs, Second Promo",
-      "article_url": "https://myanimelist.net/news/74996152?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-11-29T09:56:10+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "'Dengeki Daisy' Reveals Additional Cast, Theme Songs, Second Promo - MyAnimeList.net"
-    },
-    {
-      "title": "MARRIAGETOXIN Season 2 Anime Confirms January 5 Premiere, Cast Additions in New Trailer",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/1/marriagetoxin-season-2-anime-premiere-date-trailer-cast-theme-songs",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-01T15:56:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "Crunchyroll Manga International Expansion Adds New Series on December 7 with One Piece, Jujutsu Kaisen and More",
-      "article_url": "https://crunchyroll.com/news/announcements/2026/12/1/crunchyroll-manga-international-expansion-december-7-catalog",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-01T08:00:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "Singer 310 Releases Full Clearing Another World under a Goddess with Zero Believers Anime Opening Song Music Video",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/2/full-clearing-another-world-under-a-goddess-with-zero-believers-anime-opening-song-music-video-310",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-02T02:18:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "GeGeGe no Kitaro Season 5 Gets New Anime After 18 Years, Minami Takayama Returns as Kitaro",
-      "article_url": "https://us.oricon-group.com/news/9559/",
+      "title": "The Apothecary Diaries Movie Gets IMAX Release on December 11, Reveals Giveaway Schedule",
+      "article_url": "https://us.oricon-group.com/news/9570/",
       "publisher": "ORICON / Japan Anime News",
-      "published_at": "2026-12-01T02:00:00+00:00",
+      "published_at": "2026-12-03T03:00:00+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "GeGeGe no Kitaro Season 5 Gets New Anime After 18 Years, Minami Takayama Returns as Kitaro | Japan Anime News powered by ORICON NEWS"
+      "page_title": "The Apothecary Diaries Movie Gets IMAX Release on December 11, Reveals Giveaway Schedule | Japan Anime News powered by ORICON NEWS"
+    },
+    {
+      "title": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2 Anime Reveals Premiere Date, Theme Songs in New Trailer",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/2/spice-and-wolf-merchant-meets-the-wise-wolf-season-2-anime-january-13-2027-release-date-theme-songs-trailer",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-02T10:50:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     }
   ],
   "policy": "Le détecteur examine les liens HTML visibles vers une liste conservatrice de domaines de première partie, dont les portails KADOKAWA Animation japonais et international. ORICON / Japan Anime News est traité comme média professionnel de veille, pas comme source primaire officielle d'une annonce. L'absence de résultat ne prouve pas l'absence d'annonce officielle. Un lien repéré n'est jamais une validation automatique du fait : comparer séparément chaque date, format, studio, casting, nombre d'épisodes et territoire. Vérification humaine obligatoire."
