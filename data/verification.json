@@ -1,23 +1,9 @@
 {
-  "checked_at": "2026-12-03T07:34:08.667362+00:00",
+  "checked_at": "2026-12-04T07:58:51.498909+00:00",
   "checked_articles": 25,
-  "official_link_found": 3,
-  "errors": [
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-11-30/mangaplaza-releases-even-though-im-a-super-timid-noble-girl-manga-in-english-digitally/.244299",
-      "error": "HTTP Error 503: Service Unavailable"
-    }
-  ],
+  "official_link_found": 4,
+  "errors": [],
   "checks": [
-    {
-      "title": "Killer Shark in Another World Anime Announced With Teaser Trailer and Visual",
-      "article_url": "https://us.oricon-group.com/news/9549/",
-      "publisher": "ORICON / Japan Anime News",
-      "published_at": "2026-11-27T02:30:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Killer Shark in Another World Anime Announced With Teaser Trailer and Visual | Japan Anime News powered by ORICON NEWS"
-    },
     {
       "title": "Manga 'Kuru Hi mo Neko Me~waku' Gets TV Anime in Spring 2027",
       "article_url": "https://myanimelist.net/news/75010641?_location=rss",
@@ -28,22 +14,13 @@
       "page_title": "Manga 'Kuru Hi mo Neko Me~waku' Gets TV Anime in Spring 2027 - MyAnimeList.net"
     },
     {
-      "title": "Web Manga 'Eikyuu Shimei Onegaishimasu!' Gets TV Anime in 2027",
-      "article_url": "https://myanimelist.net/news/75005357?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-12-01T10:18:29+00:00",
+      "title": "The Isekai Doctor Anime Announced for July 2027, Starring Daiki Yamashita and Yukimi Hayase",
+      "article_url": "https://us.oricon-group.com/news/9577/",
+      "publisher": "ORICON / Japan Anime News",
+      "published_at": "2026-12-04T03:30:00+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Web Manga 'Eikyuu Shimei Onegaishimasu!' Gets TV Anime in 2027 - MyAnimeList.net"
-    },
-    {
-      "title": "One-Punch Man Season 3 Part 2 Anime Premieres on January 9",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/1/one-punch-man-season-3-part-2-anime-premiere-date-cast-trailer",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-01T11:56:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+      "page_title": "The Isekai Doctor Anime Announced for July 2027, Starring Daiki Yamashita and Yukimi Hayase | Japan Anime News powered by ORICON NEWS"
     },
     {
       "title": "Manga 'Koudo ni Hattatsu shita Igaku wa Mahou to Kubetsu ga Tsukanai' Gets TV Anime in Summer 2027",
@@ -71,63 +48,38 @@
       "page_title": "Madhouse Produces New 'Esper Mami' TV Anime for Fall 2027 - MyAnimeList.net"
     },
     {
-      "title": "Manga 'Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashisugiru\" to Omotteiru' Gets TV Anime",
-      "article_url": "https://myanimelist.net/news/75005193?_location=rss",
+      "title": "'Jump+ Shorts' Anime Movie Adapts Three One-Shot Manga in 2027",
+      "article_url": "https://myanimelist.net/news/75015384?_location=rss",
       "publisher": "MyAnimeList",
-      "published_at": "2026-12-01T09:32:10+00:00",
+      "published_at": "2026-12-03T16:34:18+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Manga 'Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashisugiru\" to Omotteiru' Gets TV Anime - MyAnimeList.net"
+      "page_title": "'Jump+ Shorts' Anime Movie Adapts Three One-Shot Manga in 2027 - MyAnimeList.net"
     },
     {
-      "title": "'Marriagetoxin 2nd Season' Reveals Additional Cast, Theme Songs, First Promo",
-      "article_url": "https://myanimelist.net/news/75006385?_location=rss",
+      "title": "Webtoon 'Doom Breaker' Gets Anime Adaptation in 2027",
+      "article_url": "https://myanimelist.net/news/75016749?_location=rss",
       "publisher": "MyAnimeList",
-      "published_at": "2026-12-01T15:54:25+00:00",
+      "published_at": "2026-12-04T01:04:10+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "'Marriagetoxin 2nd Season' Reveals Additional Cast, Theme Songs, First Promo - MyAnimeList.net"
+      "page_title": "Webtoon 'Doom Breaker' Gets Anime Adaptation in 2027 - MyAnimeList.net"
     },
     {
-      "title": "'One Punch Man Season 3 Part 2' Reveals Additional Cast, Theme Songs, Second Promo",
-      "article_url": "https://myanimelist.net/news/75005332?_location=rss",
+      "title": "North American Anime & Manga Releases for December",
+      "article_url": "https://myanimelist.net/news/75015912?_location=rss",
       "publisher": "MyAnimeList",
-      "published_at": "2026-12-01T10:14:54+00:00",
+      "published_at": "2026-12-03T19:17:27+00:00",
       "official_evidence": [
         {
-          "url": "https://www.viz.com/shonenjump/chapters/one-punch-man",
+          "url": "https://www.viz.com/calendar/2024/8",
           "domain": "www.viz.com",
-          "link_text": "simulpublishes",
+          "link_text": "Viz Media",
           "evidence_type": "lien externe vers un domaine de première partie répertorié"
         }
       ],
       "status": "lien de première partie repéré — contenu à contrôler",
-      "page_title": "'One Punch Man Season 3 Part 2' Reveals Additional Cast, Theme Songs, Second Promo - MyAnimeList.net"
-    },
-    {
-      "title": "'Gegege no Kitarou' 5th Season Gets Sequel Short in Fall 2027",
-      "article_url": "https://myanimelist.net/news/75002000?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-11-30T16:37:14+00:00",
-      "official_evidence": [
-        {
-          "url": "https://www.toei-anim.co.jp/kitaro-akumakun/",
-          "domain": "www.toei-anim.co.jp",
-          "link_text": "https://www.toei-anim.co.jp/kitaro-akumakun/",
-          "evidence_type": "lien externe vers un domaine de première partie répertorié"
-        }
-      ],
-      "status": "lien de première partie repéré — contenu à contrôler",
-      "page_title": "'Gegege no Kitarou' 5th Season Gets Sequel Short in Fall 2027 - MyAnimeList.net"
-    },
-    {
-      "title": "Manga 'Ao no Hako' Gets Live-Action Movie in Winter 2027",
-      "article_url": "https://myanimelist.net/news/75009240?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-12-02T05:08:55+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Manga 'Ao no Hako' Gets Live-Action Movie in Winter 2027 - MyAnimeList.net"
+      "page_title": "North American Anime & Manga Releases for December - MyAnimeList.net"
     },
     {
       "title": "Blue Box Live-Action Movie Announced for Winter 2027, Directed by Hiroki Kazama",
@@ -148,15 +100,6 @@
       "page_title": "'Girl Crush' Announces Main Staff - MyAnimeList.net"
     },
     {
-      "title": "Koe ga Dasenai Shojo wa \"Kanojo ga Yasashisugiru\" to Omotte Iru Anime Announced",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/1/koe-ga-dasenai-shojo-wa-kanojo-ga-yasashisugiru-to-omotte-iru-anime-announced",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-01T10:49:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
       "title": "Detective Conan the Movie: The Two Great Detectives Announced for April 16, 2027 Premiere",
       "article_url": "https://crunchyroll.com/news/latest/2026/12/1/detective-conan-the-movie-the-two-great-detectives-announcement-premiere-date-visual",
       "publisher": "Crunchyroll",
@@ -164,6 +107,31 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
+      "title": "Esper Mami Anime Announced for Fall 2027",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/3/esper-mami-anime-announced-for-fall-2027",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-03T13:14:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
+      "title": "'Toratsugumi: Tsugumi Project' Unveils Main Staff, Additional Cast, Opening Theme, First Promo",
+      "article_url": "https://myanimelist.net/news/75014609?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-03T10:32:08+00:00",
+      "official_evidence": [
+        {
+          "url": "https://www.kodansha.co.jp/comic/products/0000382080",
+          "domain": "www.kodansha.co.jp",
+          "link_text": "published",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        }
+      ],
+      "status": "lien de première partie repéré — contenu à contrôler",
+      "page_title": "'Toratsugumi: Tsugumi Project' Unveils Main Staff, Additional Cast, Opening Theme, First Promo - MyAnimeList.net"
     },
     {
       "title": "Fukakouryoku no I LOVE YOU Live-Action Movie Unveils Teaser Trailer, Visual, Additional Cast",
@@ -175,15 +143,6 @@
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
-      "title": "At 25:00, in Akasaka Anime Announced for 2027, Soma Saito and Takuya Sato to Reprise Roles",
-      "article_url": "https://us.oricon-group.com/news/9542/",
-      "publisher": "ORICON / Japan Anime News",
-      "published_at": "2026-11-26T02:00:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "At 25:00, in Akasaka Anime Announced for 2027, Soma Saito and Takuya Sato to Reprise Roles | Japan Anime News powered by ORICON NEWS"
-    },
-    {
       "title": "The Isekai Doctor Anime Announced for July 2027",
       "article_url": "https://crunchyroll.com/news/latest/2026/12/3/the-isekai-doctor-anime-announced-july-2027-teaser-trailer-visual-cast-staff",
       "publisher": "Crunchyroll",
@@ -191,14 +150,6 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "MangaPlaza Releases Even Though I'm a Super Timid Noble Girl Manga in English Digitally",
-      "article_url": "https://www.animenewsnetwork.com/news/2026-11-30/mangaplaza-releases-even-though-im-a-super-timid-noble-girl-manga-in-english-digitally/.244299",
-      "publisher": "Anime News Network",
-      "published_at": "2026-11-30T16:15:00+00:00",
-      "official_evidence": [],
-      "status": "page source inaccessible — vérification humaine requise"
     },
     {
       "title": "Oblivion Battery Season 2 Premieres in April 2027, MAPPA Returns as Teaser Trailer and New Cast Revealed",
@@ -219,22 +170,40 @@
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
-      "title": "'Yurayura Q' Reveals Main Cast, Staff, Teaser Promo for Spring 2027",
-      "article_url": "https://myanimelist.net/news/75009740?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-12-02T08:30:13+00:00",
+      "title": "Senren＊Banka TV Anime Set for April 2027, Teaser Visual and Staff Revealed",
+      "article_url": "https://us.oricon-group.com/news/9584/",
+      "publisher": "ORICON / Japan Anime News",
+      "published_at": "2026-12-04T07:00:00+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "'Yurayura Q' Reveals Main Cast, Staff, Teaser Promo for Spring 2027 - MyAnimeList.net"
+      "page_title": "Senren＊Banka TV Anime Set for April 2027, Teaser Visual and Staff Revealed | Japan Anime News powered by ORICON NEWS"
     },
     {
-      "title": "Kindergarten WARS Anime Premieres April 2027, Ado to Perform Opening Theme",
-      "article_url": "https://us.oricon-group.com/news/9541/",
-      "publisher": "ORICON / Japan Anime News",
-      "published_at": "2026-11-26T01:30:00+00:00",
+      "title": "'Senren*Banka' Reveals Production Staff, Spring 2027 Debut",
+      "article_url": "https://myanimelist.net/news/75017103?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-04T03:34:53+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Kindergarten WARS Anime Premieres April 2027, Ado to Perform Opening Theme | Japan Anime News powered by ORICON NEWS"
+      "page_title": "'Senren*Banka' Reveals Production Staff, Spring 2027 Debut - MyAnimeList.net"
+    },
+    {
+      "title": "Detective Conan the Movie: The Two Great Detectives Anime Film Reveals 1st Trailer",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/3/detective-conan-the-movie-the-two-great-detectives-anime-film-1st-trailer",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-03T16:25:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
+      "title": "'Uchuu Senkan Yamato' Remake Series Gets New Sequel Anime",
+      "article_url": "https://myanimelist.net/news/75015048?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-03T14:41:47+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "'Uchuu Senkan Yamato' Remake Series Gets New Sequel Anime - MyAnimeList.net"
     },
     {
       "title": "The Apothecary Diaries Movie Gets IMAX Release on December 11, Reveals Giveaway Schedule",
@@ -250,6 +219,40 @@
       "article_url": "https://crunchyroll.com/news/latest/2026/12/2/spice-and-wolf-merchant-meets-the-wise-wolf-season-2-anime-january-13-2027-release-date-theme-songs-trailer",
       "publisher": "Crunchyroll",
       "published_at": "2026-12-02T10:50:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
+      "title": "Manga 'Kemono Jihen' Ends in Two Chapters",
+      "article_url": "https://myanimelist.net/news/75017387?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-04T05:52:04+00:00",
+      "official_evidence": [
+        {
+          "url": "https://jumpsq.shueisha.co.jp/rensai/kemonojihen/",
+          "domain": "jumpsq.shueisha.co.jp",
+          "link_text": "https://jumpsq.shueisha.co.jp/rensai/kemonojihen/",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        }
+      ],
+      "status": "lien de première partie repéré — contenu à contrôler",
+      "page_title": "Manga 'Kemono Jihen' Ends in Two Chapters - MyAnimeList.net"
+    },
+    {
+      "title": "I Was Exiled as a Villainess! TV Anime Set for 2027, Starring Ikumi Hasegawa and Yohei Azakami",
+      "article_url": "https://us.oricon-group.com/news/9579/",
+      "publisher": "ORICON / Japan Anime News",
+      "published_at": "2026-12-04T03:45:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "I Was Exiled as a Villainess! TV Anime Set for 2027, Starring Ikumi Hasegawa and Yohei Azakami | Japan Anime News powered by ORICON NEWS"
+    },
+    {
+      "title": "Giant Ojo-sama Anime Premiere Date Set Alongside New Trailer and More",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/3/giant-ojo-sama-anime-premiere-date-trailer-visual-theme-song-cast",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-03T15:58:00+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
