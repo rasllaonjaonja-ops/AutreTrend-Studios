@@ -1,9 +1,18 @@
 {
-  "checked_at": "2026-12-04T07:58:51.498909+00:00",
+  "checked_at": "2026-12-04T20:55:18.729501+00:00",
   "checked_articles": 25,
   "official_link_found": 4,
   "errors": [],
   "checks": [
+    {
+      "title": "Manga 'Sotsugyou Album no Kanojo-tachi' Gets TV Anime",
+      "article_url": "https://myanimelist.net/news/75017986?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-04T11:16:58+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Manga 'Sotsugyou Album no Kanojo-tachi' Gets TV Anime - MyAnimeList.net"
+    },
     {
       "title": "Manga 'Kuru Hi mo Neko Me~waku' Gets TV Anime in Spring 2027",
       "article_url": "https://myanimelist.net/news/75010641?_location=rss",
@@ -100,15 +109,6 @@
       "page_title": "'Girl Crush' Announces Main Staff - MyAnimeList.net"
     },
     {
-      "title": "Detective Conan the Movie: The Two Great Detectives Announced for April 16, 2027 Premiere",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/1/detective-conan-the-movie-the-two-great-detectives-announcement-premiere-date-visual",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-01T18:17:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
       "title": "Esper Mami Anime Announced for Fall 2027",
       "article_url": "https://crunchyroll.com/news/latest/2026/12/3/esper-mami-anime-announced-for-fall-2027",
       "publisher": "Crunchyroll",
@@ -170,6 +170,15 @@
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
+      "title": "Sotsugyo Album no Kanojo-tachi Anime Adaptation Announced",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/4/sotsugyo-album-no-kanojotachi-anime-adaptation-announced",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-04T14:25:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
       "title": "Senren＊Banka TV Anime Set for April 2027, Teaser Visual and Staff Revealed",
       "article_url": "https://us.oricon-group.com/news/9584/",
       "publisher": "ORICON / Japan Anime News",
@@ -192,6 +201,15 @@
       "article_url": "https://crunchyroll.com/news/latest/2026/12/3/detective-conan-the-movie-the-two-great-detectives-anime-film-1st-trailer",
       "publisher": "Crunchyroll",
       "published_at": "2026-12-03T16:25:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
+      "title": "STEEL BALL RUN JoJo's Bizarre Adventure Anime Releases 4th STAGE Teaser Trailer",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/4/steel-ball-run-jojo-s-bizarre-adventure-4th-stage-anime-trailer",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-04T11:00:00+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
@@ -238,24 +256,6 @@
       ],
       "status": "lien de première partie repéré — contenu à contrôler",
       "page_title": "Manga 'Kemono Jihen' Ends in Two Chapters - MyAnimeList.net"
-    },
-    {
-      "title": "I Was Exiled as a Villainess! TV Anime Set for 2027, Starring Ikumi Hasegawa and Yohei Azakami",
-      "article_url": "https://us.oricon-group.com/news/9579/",
-      "publisher": "ORICON / Japan Anime News",
-      "published_at": "2026-12-04T03:45:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "I Was Exiled as a Villainess! TV Anime Set for 2027, Starring Ikumi Hasegawa and Yohei Azakami | Japan Anime News powered by ORICON NEWS"
-    },
-    {
-      "title": "Giant Ojo-sama Anime Premiere Date Set Alongside New Trailer and More",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/3/giant-ojo-sama-anime-premiere-date-trailer-visual-theme-song-cast",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-03T15:58:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     }
   ],
   "policy": "Le détecteur examine les liens HTML visibles vers une liste conservatrice de domaines de première partie, dont les portails KADOKAWA Animation japonais et international. ORICON / Japan Anime News est traité comme média professionnel de veille, pas comme source primaire officielle d'une annonce. L'absence de résultat ne prouve pas l'absence d'annonce officielle. Un lien repéré n'est jamais une validation automatique du fait : comparer séparément chaque date, format, studio, casting, nombre d'épisodes et territoire. Vérification humaine obligatoire."
