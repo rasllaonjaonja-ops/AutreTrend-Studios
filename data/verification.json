@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-04T20:55:18.729501+00:00",
+  "checked_at": "2026-12-05T07:54:52.109572+00:00",
   "checked_articles": 25,
-  "official_link_found": 4,
+  "official_link_found": 3,
   "errors": [],
   "checks": [
     {
@@ -109,6 +109,15 @@
       "page_title": "'Girl Crush' Announces Main Staff - MyAnimeList.net"
     },
     {
+      "title": "The Apothecary Diaries: The Late Lady’s Treasure Anime Film Releases Final Trailer",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/5/the-apothecary-diaries-the-late-ladys-treasure-anime-film-final-trailer",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-05T03:00:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
       "title": "Esper Mami Anime Announced for Fall 2027",
       "article_url": "https://crunchyroll.com/news/latest/2026/12/3/esper-mami-anime-announced-for-fall-2027",
       "publisher": "Crunchyroll",
@@ -159,6 +168,15 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Oblivion Battery Season 2 Premieres in April 2027, MAPPA Returns as Teaser Trailer and New Cast Revealed | Japan Anime News powered by ORICON NEWS"
+    },
+    {
+      "title": "Witch on the Holy Night Anime Film Releases New Trailer Featuring Original Game's Ending Theme",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/5/witch-on-the-holy-night-anime-film-new-trailer-original-game-ending-theme",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-05T00:56:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
       "title": "THE ONE PIECE Anime Sets Season 1 Premiere Date in New Trailer",
@@ -231,31 +249,6 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "The Apothecary Diaries Movie Gets IMAX Release on December 11, Reveals Giveaway Schedule | Japan Anime News powered by ORICON NEWS"
-    },
-    {
-      "title": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2 Anime Reveals Premiere Date, Theme Songs in New Trailer",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/2/spice-and-wolf-merchant-meets-the-wise-wolf-season-2-anime-january-13-2027-release-date-theme-songs-trailer",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-02T10:50:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "Manga 'Kemono Jihen' Ends in Two Chapters",
-      "article_url": "https://myanimelist.net/news/75017387?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-12-04T05:52:04+00:00",
-      "official_evidence": [
-        {
-          "url": "https://jumpsq.shueisha.co.jp/rensai/kemonojihen/",
-          "domain": "jumpsq.shueisha.co.jp",
-          "link_text": "https://jumpsq.shueisha.co.jp/rensai/kemonojihen/",
-          "evidence_type": "lien externe vers un domaine de première partie répertorié"
-        }
-      ],
-      "status": "lien de première partie repéré — contenu à contrôler",
-      "page_title": "Manga 'Kemono Jihen' Ends in Two Chapters - MyAnimeList.net"
     }
   ],
   "policy": "Le détecteur examine les liens HTML visibles vers une liste conservatrice de domaines de première partie, dont les portails KADOKAWA Animation japonais et international. ORICON / Japan Anime News est traité comme média professionnel de veille, pas comme source primaire officielle d'une annonce. L'absence de résultat ne prouve pas l'absence d'annonce officielle. Un lien repéré n'est jamais une validation automatique du fait : comparer séparément chaque date, format, studio, casting, nombre d'épisodes et territoire. Vérification humaine obligatoire."
