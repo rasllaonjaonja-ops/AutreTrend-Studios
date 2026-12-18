@@ -1,10 +1,28 @@
 {
-  "generated_at": "2026-12-17T22:09:49.084497+00:00",
-  "count": 5,
-  "rejected_count": 113,
+  "generated_at": "2026-12-18T05:29:31.661695+00:00",
+  "count": 4,
+  "rejected_count": 111,
   "rejected_sample": [
     {
+      "title": "One Piece Vol. 116 Holds No. 1 | Japan Weekly Manga Ranking",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
       "title": "Cherry and Virgin Anime Film Release Date Set in New Trailer and Visual",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "THE BEAT GARDEN Releases The Ramparts of Ice Season 2 Opening Song Anime Version Music Video",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "KING OF PRISM: Your Endless Call Anime Movie Shares New Route Trailer",
       "reasons": [
         "source unique sans lien officiel repéré"
       ]
@@ -28,38 +46,57 @@
       ]
     },
     {
+      "title": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut",
+      "reasons": [
+        "score éditorial inférieur à 45/100"
+      ]
+    },
+    {
       "title": "The Fable Season 2 Anime Trailer Previews OKAMOTO’s Ending Song",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
       "reasons": [
+        "score éditorial inférieur à 45/100",
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Hollywood Attack on Titan Film Taps Jurassic World: Fallen Kingdom’s J.A. Bayona to Direct",
+      "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "Mega Man: Dual Override Release Date Announced",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "MONOGATARI Series OFF & MONSTER Season Wazamonogatari Karen Ogre Anime Releases New Trailer",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "Cherry and Virgin Anime Film Reveals March 19 Opening in Trailer",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "'Omae, Tanuki ni Naranee ka?' Announces Main Cast Pair, Summer 2027 Premiere",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
@@ -165,41 +202,6 @@
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
-    },
-    {
-      "title": "Monogatari Off & Monster Season Anime's New Episode Previewed in Video",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "The Apothecary Diaries Anime Film Opens at #2, Godzilla Minus Zero Stays at #3",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "Makoto Shinkai Announces 'Mado' Anime Movie for 2027",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "[76話 後編]ONE PIECE学園",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "The Greatest Magicmaster’s Retirement Plan Anime Premieres in April 2027, Yuki Kuwahara Joins as Alice",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
     }
   ],
   "filter_policy": "Score minimum 45/100, actualité de moins de 7 jours, priorité aux sujets recoupés ou reliés à une source officielle. Les recaps/critiques et signaux isolés faibles sont écartés. Maximum 15 sujets.",
@@ -207,7 +209,7 @@
     {
       "trend_id": "https://us.oricon-group.com/news/9652/",
       "title": "Code Geass: Star Chaser Aspal Sets Four Theatrical Dates in Japan, Reveals New Cast and Trailer",
-      "score_indicatif": 62,
+      "score_indicatif": 59,
       "media_count": 3,
       "media": [
         "Anime News Network",
@@ -274,7 +276,7 @@
     {
       "trend_id": "https://myanimelist.net/news/75061644?_location=rss",
       "title": "Manga 'Midori no Makibao' Gets New Anime for Spring 2027",
-      "score_indicatif": 61,
+      "score_indicatif": 58,
       "media_count": 3,
       "media": [
         "Anime News Network",
@@ -341,7 +343,7 @@
     {
       "trend_id": "https://crunchyroll.com/news/latest/2026/12/17/the-wrong-way-to-use-healing-magic-season-2-anime-july-2027-release-date-teaser-trailer-visual",
       "title": "The Wrong Way to Use Healing Magic Season 2 Anime Premieres in July 2027",
-      "score_indicatif": 59,
+      "score_indicatif": 56,
       "media_count": 2,
       "media": [
         "Anime News Network",
@@ -398,7 +400,7 @@
     {
       "trend_id": "https://crunchyroll.com/news/latest/2026/12/17/bang-dream-mygo-ave-mujica-anime-main-trailer",
       "title": "BanG Dream! MyGO!!!!! // Ave Mujica Anime Reveals Main Trailer",
-      "score_indicatif": 56,
+      "score_indicatif": 53,
       "media_count": 2,
       "media": [
         "Anime News Network",
@@ -451,63 +453,6 @@
         }
       },
       "draft_fr": "BRIEF ÉDITORIAL — BROUILLON À VALIDER\n\nSujet : BanG Dream! MyGO!!!!! // Ave Mujica Anime Reveals Main Trailer\nExtrait RSS : Sequel series begins broadcasting on January 8\n\nÉtat : plusieurs médias — confirmation officielle requise\nSources médias : Anime News Network, Crunchyroll\nTitre ou résumé non francophone : traduction humaine/IA requise avant publication.\nNe pas publier avant contrôle des faits et de la traduction."
-    },
-    {
-      "trend_id": "https://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861",
-      "title": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut",
-      "score_indicatif": 47,
-      "media_count": 2,
-      "media": [
-        "Anime News Network",
-        "Crunchyroll"
-      ],
-      "articles": [
-        {
-          "title": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        },
-        {
-          "title": "The Greatest Magicmaster's Retirement Plan Anime Reveals April 2027 Broadcast in New Trailer",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/16/the-greatest-magicmasters-retirement-plan-anime-april-2027-release-date-trailer-alice-cast-visual",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ],
-      "official_evidence": [],
-      "editorial_status": "plusieurs médias — confirmation officielle requise",
-      "human_review_required": true,
-      "publication_allowed": false,
-      "title_language": "en",
-      "source_excerpt": "Yūki Kuwahara joins anime's cast as Alice Tilake",
-      "social_posts": {
-        "language_ready": false,
-        "translation_required": true,
-        "translation_note": "Titre ou résumé non francophone : traduction humaine/IA requise avant publication.",
-        "facebook": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nQu'en pensez-vous ? Donnez votre avis en commentaire !\n\n#Anime #Manga #Greatest #Magicmaster #Retirement\nSources à consulter : Anime News Network, Crunchyroll · recoupement officiel non établi\nhttps://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861",
-        "instagram": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nEnregistrez ce post et partagez votre avis !\n\n#Anime #Manga #Greatest #Magicmaster #Retirement\nhttps://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861",
-        "tiktok": "ACCROCHE : The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut\n\nSCRIPT À LIRE : [RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nQUESTION : Vous en pensez quoi ?\n#Anime #Manga #Greatest #Magicmaster #Retirement",
-        "x": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut — [RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE] #Anime #Manga #Greatest #Magicmaster #Retirement",
-        "threads": "On vient de repérer cette actualité : The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nVous suivez cette série ?",
-        "youtube": {
-          "title": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2",
-          "description": "[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nSources à consulter : Anime News Network, Crunchyroll · recoupement officiel non établi\nhttps://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861\n\n#Anime #Manga #Greatest #Magicmaster #Retirement"
-        },
-        "telegram": "📰 The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nSources à consulter : Anime News Network, Crunchyroll · recoupement officiel non établi\nhttps://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861",
-        "pinterest": {
-          "title": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 D",
-          "description": "[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n#Anime #Manga #Greatest #Magicmaster #Retirement\nhttps://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861"
-        }
-      },
-      "draft_fr": "BRIEF ÉDITORIAL — BROUILLON À VALIDER\n\nSujet : The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut\nExtrait RSS : Yūki Kuwahara joins anime's cast as Alice Tilake\n\nÉtat : plusieurs médias — confirmation officielle requise\nSources médias : Anime News Network, Crunchyroll\nTitre ou résumé non francophone : traduction humaine/IA requise avant publication.\nNe pas publier avant contrôle des faits et de la traduction."
     }
   ],
   "notice": "Déclinaisons sociales automatiques à partir des titres et extraits RSS. Pour les contenus non francophones, traduction requise. Contrôle humain obligatoire avant publication."
