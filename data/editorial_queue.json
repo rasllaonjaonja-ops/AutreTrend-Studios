@@ -1,8 +1,50 @@
 {
-  "generated_at": "2026-12-18T05:29:31.661695+00:00",
+  "generated_at": "2026-12-18T12:53:26.646648+00:00",
   "count": 4,
-  "rejected_count": 111,
+  "rejected_count": 116,
   "rejected_sample": [
+    {
+      "title": "'Everyday Host Season 2' Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "'7-nin no Nemurihime' Reveals Additional Cast, Staff, Teaser Promo",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Everyday HOST CLUB Season 2 Anime Reveals Premiere Date, New Trailer and Visual",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Seven Sleeping Beauties Anime Reveals April 2027 Broadcast in Teaser Trailer, Visual",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition Anime Previews Theme Songs in New Trailer",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Bride of the Barrier Master Anime Reveals New Trailer, Visual and Cast",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "'Kekkaishi no Ichirinka' Reveals Supporting Cast, Ending Theme, Second Promo",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
     {
       "title": "One Piece Vol. 116 Holds No. 1 | Japan Weekly Manga Ranking",
       "reasons": [
@@ -18,30 +60,35 @@
     {
       "title": "THE BEAT GARDEN Releases The Ramparts of Ice Season 2 Opening Song Anime Version Music Video",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "KING OF PRISM: Your Endless Call Anime Movie Shares New Route Trailer",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "Charisma Anime Shares Rikai Kusanagi Character Trailer",
       "reasons": [
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "Manga 'Hoshi Tabi Shounen' Gets TV Anime in 2027",
-      "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "Spirit Circle Anime Shares Opening Animation Sequence",
       "reasons": [
+        "score éditorial inférieur à 45/100",
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Manga 'Hoshi Tabi Shounen' Gets TV Anime in 2027",
+      "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
@@ -143,25 +190,6 @@
       ]
     },
     {
-      "title": "Heavily Armed High School Girls Anime Premieres in April 2027, Reveals Main Trailer and Cast",
-      "reasons": [
-        "score éditorial inférieur à 45/100"
-      ]
-    },
-    {
-      "title": "'Juuheisou-gata Joshikousei' Reveals Main Cast, Staff, Opening Theme, Promo, Spring 2027 Debut",
-      "reasons": [
-        "score éditorial inférieur à 45/100"
-      ]
-    },
-    {
-      "title": "Giant Ojosama Anime Reveals Cast Member, Ending Theme Song",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
       "title": "Reincarnated as a Sword Season 2 ‒ Episode 12",
       "reasons": [
         "score éditorial inférieur à 45/100",
@@ -174,34 +202,6 @@
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
-    },
-    {
-      "title": "This Week in Anime - Wizards 'n' Shit",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "Molotov Announces Dragon Ball Daima in French, Live and on Replay Through Gulli",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "Getting The Dub Cast Back Together For Gundam Seed FREEDOM ZERO",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "The World's Strongest Witch ‒ Episode 11",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
     }
   ],
   "filter_policy": "Score minimum 45/100, actualité de moins de 7 jours, priorité aux sujets recoupés ou reliés à une source officielle. Les recaps/critiques et signaux isolés faibles sont écartés. Maximum 15 sujets.",
@@ -209,7 +209,7 @@
     {
       "trend_id": "https://us.oricon-group.com/news/9652/",
       "title": "Code Geass: Star Chaser Aspal Sets Four Theatrical Dates in Japan, Reveals New Cast and Trailer",
-      "score_indicatif": 59,
+      "score_indicatif": 56,
       "media_count": 3,
       "media": [
         "Anime News Network",
@@ -276,7 +276,7 @@
     {
       "trend_id": "https://myanimelist.net/news/75061644?_location=rss",
       "title": "Manga 'Midori no Makibao' Gets New Anime for Spring 2027",
-      "score_indicatif": 58,
+      "score_indicatif": 55,
       "media_count": 3,
       "media": [
         "Anime News Network",
@@ -343,7 +343,7 @@
     {
       "trend_id": "https://crunchyroll.com/news/latest/2026/12/17/the-wrong-way-to-use-healing-magic-season-2-anime-july-2027-release-date-teaser-trailer-visual",
       "title": "The Wrong Way to Use Healing Magic Season 2 Anime Premieres in July 2027",
-      "score_indicatif": 56,
+      "score_indicatif": 53,
       "media_count": 2,
       "media": [
         "Anime News Network",
@@ -400,7 +400,7 @@
     {
       "trend_id": "https://crunchyroll.com/news/latest/2026/12/17/bang-dream-mygo-ave-mujica-anime-main-trailer",
       "title": "BanG Dream! MyGO!!!!! // Ave Mujica Anime Reveals Main Trailer",
-      "score_indicatif": 53,
+      "score_indicatif": 50,
       "media_count": 2,
       "media": [
         "Anime News Network",
