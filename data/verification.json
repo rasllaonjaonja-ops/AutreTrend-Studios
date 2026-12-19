@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-19T05:20:14.328641+00:00",
+  "checked_at": "2026-12-19T12:19:37.687356+00:00",
   "checked_articles": 25,
-  "official_link_found": 0,
+  "official_link_found": 1,
   "errors": [],
   "checks": [
     {
@@ -21,6 +21,15 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Web Manga 'Last Boss Shoujo Akari' Gets TV Anime - MyAnimeList.net"
+    },
+    {
+      "title": "New My Hero Academia Anime Film Announced",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/19/my-hero-academia-new-anime-film-announced-jump-festa-2027",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-19T08:01:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
       "title": "Phantom Busters Anime Shares New Character Voice Trailers and Visuals",
@@ -59,6 +68,15 @@
       "page_title": "Manga 'Midori no Makibao' Gets New Anime for Spring 2027 - MyAnimeList.net"
     },
     {
+      "title": "'Nue no Onmyouji' Reveals Additional Cast Pair, Teaser Promo",
+      "article_url": "https://myanimelist.net/news/75069499?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-19T07:07:18+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "'Nue no Onmyouji' Reveals Additional Cast Pair, Teaser Promo - MyAnimeList.net"
+    },
+    {
       "title": "'Everyday Host Season 2' Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
       "article_url": "https://myanimelist.net/news/75066938?_location=rss",
       "publisher": "MyAnimeList",
@@ -86,6 +104,37 @@
       "page_title": "Manga 'Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.' Gets Anime Adaptation - MyAnimeList.net"
     },
     {
+      "title": "Fifth 'Boku no Hero Academia' Anime Movie Announced",
+      "article_url": "https://myanimelist.net/news/75069606?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-19T08:18:52+00:00",
+      "official_evidence": [
+        {
+          "url": "https://www.viz.com/shonenjump/chapters/my-hero-academia",
+          "domain": "www.viz.com",
+          "link_text": "simulpublishes",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        },
+        {
+          "url": "https://mangaplus.shueisha.co.jp/titles/100017",
+          "domain": "mangaplus.shueisha.co.jp",
+          "link_text": "simulpublishes",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        }
+      ],
+      "status": "lien de première partie repéré — contenu à contrôler",
+      "page_title": "Fifth 'Boku no Hero Academia' Anime Movie Announced - MyAnimeList.net"
+    },
+    {
+      "title": "JUJUTSU KAISEN Season 4 Anime Premieres in October 2027",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/19/jujutsu-kaisen-season-4-anime-1st-trailer-october-2027-premiere",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-19T07:04:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
       "title": "SiM Releases Special Tank Chair Anime Opening Song Music Video",
       "article_url": "https://crunchyroll.com/news/latest/2026/12/18/tank-chair-anime-sim-special-opening-song-music-video",
       "publisher": "Crunchyroll",
@@ -102,6 +151,15 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Ultimate Exorcist Kiyoshi Gets TV Anime Adaptation, First Anime Teaser Set for December 19 | Japan Anime News powered by ORICON NEWS"
+    },
+    {
+      "title": "Nue's Exorcist Anime Reveals Teaser Trailer, More Cast",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/19/nues-exorcist-anime-teaser-trailer-shiroha-kyokotsu-cast",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-19T08:00:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
       "title": "TOUGEN ANKI: Nikko Kegon Falls Arc Anime Reveals New Visual & Cast",
@@ -140,15 +198,6 @@
       "page_title": "'7-nin no Nemurihime' Reveals Additional Cast, Staff, Teaser Promo - MyAnimeList.net"
     },
     {
-      "title": "The Wrong Way to Use Healing Magic Season 2 Anime Premieres in July 2027",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/17/the-wrong-way-to-use-healing-magic-season-2-anime-july-2027-release-date-teaser-trailer-visual",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-17T11:03:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
       "title": "The Wrong Way to Use Healing Magic Season 2 Anime Unveils Teaser Trailer, Visual, July 2027 Premiere",
       "article_url": "https://www.animenewsnetwork.com/news/2026-12-17/the-wrong-way-to-use-healing-magic-season-2-anime-unveils-teaser-trailer-visual-july-2027-premiere/.244870",
       "publisher": "Anime News Network",
@@ -156,6 +205,15 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "The Wrong Way to Use Healing Magic Season 2 Anime Unveils Teaser Trailer, Visual, July 2027 Premiere - News - Anime News Network"
+    },
+    {
+      "title": "Sakamoto Days Season 2 Anime Releases New Trailer Featuring WurtS Ending Song",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/19/sakamoto-days-season-2-anime-new-trailer-wurts-ending-song",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-19T06:56:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
       "title": "The Apothecary Diaries Season 3 Cour 2 Anime Premieres on April 2, 2027",
@@ -176,58 +234,13 @@
       "page_title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027 - MyAnimeList.net"
     },
     {
-      "title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
-      "article_url": "https://myanimelist.net/news/75069199?_location=rss",
+      "title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
+      "article_url": "https://myanimelist.net/news/75069736?_location=rss",
       "publisher": "MyAnimeList",
-      "published_at": "2026-12-19T03:56:20+00:00",
+      "published_at": "2026-12-19T09:22:56+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast - MyAnimeList.net"
-    },
-    {
-      "title": "Akari The Final Boss Girl TV Anime Adaptation Announced, Will Stream on Crunchyroll",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/19/akari-the-final-boss-girl-anime-stream-crunchyroll",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-19T00:01:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "Charisma Anime Shares Rikai Kusanagi Character Trailer",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/17/charisma-anime-rikai-kusanagi-character-trailer",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-17T16:46:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "Spirit Circle Anime Shares Opening Animation Sequence",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/17/spirit-circle-anime-opening-animation",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-17T14:25:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "GKIDS to Screen Chiikawa Anime Film in N. America on April 9",
-      "article_url": "https://www.animenewsnetwork.com/news/2026-12-15/gkids-to-screen-chiikawa-anime-film-in-n-america-on-april-9/.244815",
-      "publisher": "Anime News Network",
-      "published_at": "2026-12-15T17:45:32+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "GKIDS to Screen Chiikawa Anime Film in N. America on April 9 - News - Anime News Network"
-    },
-    {
-      "title": "Zeikin de Katta Hon Anime to Premiere in April 2027, Reveals Teaser Trailer and Main Cast",
-      "article_url": "https://us.oricon-group.com/news/9629/",
-      "publisher": "ORICON / Japan Anime News",
-      "published_at": "2026-12-14T02:30:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Zeikin de Katta Hon Anime to Premiere in April 2027, Reveals Teaser Trailer and Main Cast | Japan Anime News powered by ORICON NEWS"
+      "page_title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut - MyAnimeList.net"
     }
   ],
   "policy": "Le détecteur examine les liens HTML visibles vers une liste conservatrice de domaines de première partie, dont les portails KADOKAWA Animation japonais et international. ORICON / Japan Anime News est traité comme média professionnel de veille, pas comme source primaire officielle d'une annonce. L'absence de résultat ne prouve pas l'absence d'annonce officielle. Un lien repéré n'est jamais une validation automatique du fait : comparer séparément chaque date, format, studio, casting, nombre d'épisodes et territoire. Vérification humaine obligatoire."
