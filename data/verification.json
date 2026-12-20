@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-19T21:24:40.878025+00:00",
+  "checked_at": "2026-12-20T05:10:06.306350+00:00",
   "checked_articles": 25,
-  "official_link_found": 1,
+  "official_link_found": 2,
   "errors": [],
   "checks": [
     {
@@ -68,6 +68,15 @@
       "page_title": "Manga 'Midori no Makibao' Gets New Anime for Spring 2027 - MyAnimeList.net"
     },
     {
+      "title": "HAIKYU!!: VS The Little Giant Anime Film Reveals June 4, 2027 Japan Premiere in Teaser Trailer",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/20/haikyu-vs-the-little-giant-anime-film-haikyu-where-monsters-go-special-teaser-trailer-2027-release",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-20T03:46:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
       "title": "'Nue no Onmyouji' Reveals Additional Cast Pair, Teaser Promo",
       "article_url": "https://myanimelist.net/news/75069499?_location=rss",
       "publisher": "MyAnimeList",
@@ -86,22 +95,13 @@
       "page_title": "'Everyday Host Season 2' Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut - MyAnimeList.net"
     },
     {
-      "title": "Cherry and Virgin Anime Film Release Date Set in New Trailer and Visual",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/17/cherry-and-virgin-anime-film-release-date-trailer-visual",
+      "title": "Chainsaw Man Assassins Arc TV Anime Premieres in Summer 2027",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/20/chainsaw-man-assassins-arc-tv-anime-summer-2027-premiere-teaser-trailer",
       "publisher": "Crunchyroll",
-      "published_at": "2026-12-17T16:51:00+00:00",
+      "published_at": "2026-12-20T03:59:00+00:00",
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "Manga 'Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.' Gets Anime Adaptation",
-      "article_url": "https://myanimelist.net/news/75061030?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-12-16T09:32:39+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Manga 'Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.' Gets Anime Adaptation - MyAnimeList.net"
     },
     {
       "title": "Fifth 'Boku no Hero Academia' Anime Movie Announced",
@@ -133,6 +133,28 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
+      "title": "'Chainsaw Man: Shikaku-hen' Unveils Supporting Cast, Third Teaser Promo for Summer 2027",
+      "article_url": "https://myanimelist.net/news/75072092?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-20T03:50:25+00:00",
+      "official_evidence": [
+        {
+          "url": "https://www.viz.com/shonenjump/chapters/chainsaw-man",
+          "domain": "www.viz.com",
+          "link_text": "simulpublished",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        },
+        {
+          "url": "https://mangaplus.shueisha.co.jp/titles/100037",
+          "domain": "mangaplus.shueisha.co.jp",
+          "link_text": "simulpublished",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        }
+      ],
+      "status": "lien de première partie repéré — contenu à contrôler",
+      "page_title": "'Chainsaw Man: Shikaku-hen' Unveils Supporting Cast, Third Teaser Promo for Summer 2027 - MyAnimeList.net"
     },
     {
       "title": "SiM Releases Special Tank Chair Anime Opening Song Music Video",
@@ -207,6 +229,15 @@
       "page_title": "The Wrong Way to Use Healing Magic Season 2 Anime Unveils Teaser Trailer, Visual, July 2027 Premiere - News - Anime News Network"
     },
     {
+      "title": "Manga 'Katekyou Hitman Reborn!' Gets New Anime Project",
+      "article_url": "https://myanimelist.net/news/75072027?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-20T03:16:43+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Manga 'Katekyou Hitman Reborn!' Gets New Anime Project - MyAnimeList.net"
+    },
+    {
       "title": "Sakamoto Days Season 2 Anime Releases New Trailer Featuring WurtS Ending Song",
       "article_url": "https://crunchyroll.com/news/latest/2026/12/19/sakamoto-days-season-2-anime-new-trailer-wurts-ending-song",
       "publisher": "Crunchyroll",
@@ -223,24 +254,6 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
-      "article_url": "https://myanimelist.net/news/75063997?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-12-17T11:45:17+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027 - MyAnimeList.net"
-    },
-    {
-      "title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
-      "article_url": "https://myanimelist.net/news/75069736?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-12-19T09:22:56+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut - MyAnimeList.net"
     }
   ],
   "policy": "Le détecteur examine les liens HTML visibles vers une liste conservatrice de domaines de première partie, dont les portails KADOKAWA Animation japonais et international. ORICON / Japan Anime News est traité comme média professionnel de veille, pas comme source primaire officielle d'une annonce. L'absence de résultat ne prouve pas l'absence d'annonce officielle. Un lien repéré n'est jamais une validation automatique du fait : comparer séparément chaque date, format, studio, casting, nombre d'épisodes et territoire. Vérification humaine obligatoire."
