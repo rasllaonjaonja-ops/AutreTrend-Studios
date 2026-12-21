@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T21:40:23.230641+00:00",
+  "checked_at": "2026-12-21T05:47:18.400427+00:00",
   "checked_articles": 25,
   "official_link_found": 2,
   "errors": [],
@@ -30,6 +30,15 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
+      "title": "DAN DA DAN Season 3 to Air in July 2027, Movie Set for 2028 With Zuma Arc",
+      "article_url": "https://us.oricon-group.com/news/9666/",
+      "publisher": "ORICON / Japan Anime News",
+      "published_at": "2026-12-21T03:00:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "DAN DA DAN Season 3 to Air in July 2027, Movie Set for 2028 With Zuma Arc | Japan Anime News powered by ORICON NEWS"
     },
     {
       "title": "'One Piece Film: God Valley' Reveals Main Staff, Teaser Trailer for August 6 Opening",
@@ -245,15 +254,6 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Manga 'Katekyou Hitman Reborn!' Gets New Anime Project - MyAnimeList.net"
-    },
-    {
-      "title": "Sakamoto Days Season 2 Anime Releases New Trailer Featuring WurtS Ending Song",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/19/sakamoto-days-season-2-anime-new-trailer-wurts-ending-song",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-19T06:56:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     }
   ],
   "policy": "Le détecteur examine les liens HTML visibles vers une liste conservatrice de domaines de première partie, dont les portails KADOKAWA Animation japonais et international. ORICON / Japan Anime News est traité comme média professionnel de veille, pas comme source primaire officielle d'une annonce. L'absence de résultat ne prouve pas l'absence d'annonce officielle. Un lien repéré n'est jamais une validation automatique du fait : comparer séparément chaque date, format, studio, casting, nombre d'épisodes et territoire. Vérification humaine obligatoire."
