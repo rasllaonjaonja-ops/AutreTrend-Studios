@@ -1,18 +1,9 @@
 {
-  "checked_at": "2026-12-22T00:42:14.725938+00:00",
+  "checked_at": "2026-12-22T14:11:04.072204+00:00",
   "checked_articles": 25,
-  "official_link_found": 2,
+  "official_link_found": 3,
   "errors": [],
   "checks": [
-    {
-      "title": "Girl meets Rock! TV Anime Releases Teaser Trailer",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/19/girl-meets-rock-tv-anime-teaser-trailer",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-19T04:38:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
     {
       "title": "Web Manga 'Last Boss Shoujo Akari' Gets TV Anime",
       "article_url": "https://myanimelist.net/news/75068788?_location=rss",
@@ -93,6 +84,22 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
+      "title": "Webtoon 'Not Your Typical Reincarnation Story' Gets TV Anime",
+      "article_url": "https://myanimelist.net/news/75080522?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-22T10:29:20+00:00",
+      "official_evidence": [
+        {
+          "url": "https://c2-localize.kadokawa.co.jp/product/series/yokuaru/",
+          "domain": "c2-localize.kadokawa.co.jp",
+          "link_text": "published",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        }
+      ],
+      "status": "lien de première partie repéré — contenu à contrôler",
+      "page_title": "Webtoon 'Not Your Typical Reincarnation Story' Gets TV Anime - MyAnimeList.net"
     },
     {
       "title": "Fifth 'Boku no Hero Academia' Anime Movie Announced",
@@ -229,6 +236,15 @@
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
+      "title": "Not Your Typical Reincarnation Story Anime Adaptation Announced",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/22/not-your-typical-reincarnation-story-anime-adaptation-announced",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-22T10:04:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
       "title": "'Black Torch' Creator Launches New Manga 'VATZ'",
       "article_url": "https://myanimelist.net/news/75073547?_location=rss",
       "publisher": "MyAnimeList",
@@ -245,15 +261,6 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Spy×Family Anime Reveals Season 4 October 2027 Debut; 2nd Anime Film's Winter 2027 Release - News - Anime News Network"
-    },
-    {
-      "title": "SPY x FAMILY Anime Reveals Season 4's October 2027, New Film's Winter 2027 Premieres",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/20/spy-x-family-anime-season-4-october-2027-movie-2-winter-2027-release",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-20T05:40:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     }
   ],
   "policy": "Le détecteur examine les liens HTML visibles vers une liste conservatrice de domaines de première partie, dont les portails KADOKAWA Animation japonais et international. ORICON / Japan Anime News est traité comme média professionnel de veille, pas comme source primaire officielle d'une annonce. L'absence de résultat ne prouve pas l'absence d'annonce officielle. Un lien repéré n'est jamais une validation automatique du fait : comparer séparément chaque date, format, studio, casting, nombre d'épisodes et territoire. Vérification humaine obligatoire."
