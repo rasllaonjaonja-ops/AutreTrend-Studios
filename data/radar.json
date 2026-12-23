@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:12:31.142739+00:00",
+  "updated_at": "2026-12-23T06:07:32.877373+00:00",
   "source_count": 6,
   "sources": [
     "Anime News Network – News",
@@ -41,8 +41,27 @@
       "unique_items": 40
     }
   },
-  "item_count": 194,
+  "item_count": 191,
   "items": [
+    {
+      "id": "https://myanimelist.net/news/75083946?_location=rss",
+      "title": "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://myanimelist.net/news/75083946?_location=rss",
+      "summary": "The official website of the Ikkitousen (Ikki Tousen: Battle Vixens) franchise announced a new anime titled Ikkitousen: Archetype Advent on Wednesday, revealing the main cast, staff, a teaser visual (pictured), and teaser promotional video. The new anime will premiere in 2027. The four-episode anime will adapt the original manga's Dong Zhuo (Chuuei Toutaku) arc, reimagined with a new interpretation by the original creator Yuji Shiozaki. The new anime is commemorating the 20th anniversary of...",
+      "published_at": "2026-12-23T03:01:32+00:00",
+      "source": "MyAnimeList News – RSS",
+      "publisher": "MyAnimeList",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 33,
+      "verification": "à vérifier",
+      "canonical_url": "https://myanimelist.net/news/75083946",
+      "feed_sources": [
+        "MyAnimeList News – RSS"
+      ]
+    },
     {
       "id": "https://us.oricon-group.com/news/9666/",
       "title": "DAN DA DAN Season 3 to Air in July 2027, Movie Set for 2028 With Zuma Arc",
@@ -120,44 +139,6 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/haikyu-vs-the-little-giant-anime-film-haikyu-where-monsters-go-special-teaser-trailer-2027-release",
-      "title": "HAIKYU!!: VS The Little Giant Anime Film Reveals June 4, 2027 Japan Premiere in Teaser Trailer",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://crunchyroll.com/news/latest/2026/12/20/haikyu-vs-the-little-giant-anime-film-haikyu-where-monsters-go-special-teaser-trailer-2027-release",
-      "summary": "HAIKYU!!: Where Monsters Go special anime also got a new teaser trailer",
-      "published_at": "2026-12-20T03:46:00+00:00",
-      "source": "Crunchyroll News – RSS",
-      "publisher": "Crunchyroll",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 32,
-      "verification": "à vérifier",
-      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/20/haikyu-vs-the-little-giant-anime-film-haikyu-where-monsters-go-special-teaser-trailer-2027-release",
-      "feed_sources": [
-        "Crunchyroll News – RSS"
-      ]
-    },
-    {
-      "id": "https://myanimelist.net/news/75069499?_location=rss",
-      "title": "'Nue no Onmyouji' Reveals Additional Cast Pair, Teaser Promo",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://myanimelist.net/news/75069499?_location=rss",
-      "summary": "The Nue no Onmyouji (Nue's Exorcist) presentation at Jump Festa 2027's Jump Studio stage revealed an additional cast pair and a teaser promotional video on Saturday. The anime series adapting Kouta Kawae's supernatural action manga is scheduled to premiere on TV Asahi's nationwide network in Summer 2027. Voice actors Shuu Uchida (Asobi Aso-base) and Youhei Azakami (Bungou Stray Dogs 4th Season) are joining the cast as Shiroha Fujino and Kyoukotsu, respectively. Hiroyuki Hash...",
-      "published_at": "2026-12-19T07:07:18+00:00",
-      "source": "MyAnimeList News – RSS",
-      "publisher": "MyAnimeList",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 32,
-      "verification": "à vérifier",
-      "canonical_url": "https://myanimelist.net/news/75069499",
-      "feed_sources": [
-        "MyAnimeList News – RSS"
-      ]
-    },
-    {
       "id": "https://crunchyroll.com/news/latest/2026/12/20/chainsaw-man-assassins-arc-tv-anime-summer-2027-premiere-teaser-trailer",
       "title": "Chainsaw Man Assassins Arc TV Anime Premieres in Summer 2027",
       "title_language": "en",
@@ -212,6 +193,25 @@
       "canonical_url": "https://myanimelist.net/news/75069606",
       "feed_sources": [
         "MyAnimeList News – RSS"
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/23/kuru-hi-mo-neko-mewaku-tv-anime-spring-2027-premiere",
+      "title": "Kuru Hi mo Neko Me~waku TV Anime Announced for Spring 2027 Premiere",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://crunchyroll.com/news/latest/2026/12/23/kuru-hi-mo-neko-mewaku-tv-anime-spring-2027-premiere",
+      "summary": "The manga's second volume hits Japanese stores today",
+      "published_at": "2026-12-23T05:20:00+00:00",
+      "source": "Crunchyroll News – RSS",
+      "publisher": "Crunchyroll",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 29,
+      "verification": "à vérifier",
+      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/23/kuru-hi-mo-neko-mewaku-tv-anime-spring-2027-premiere",
+      "feed_sources": [
+        "Crunchyroll News – RSS"
       ]
     },
     {
@@ -372,7 +372,7 @@
       "title_language": "en",
       "translation_status": "à traduire si japonais",
       "url": "https://myanimelist.net/news/75081559?_location=rss",
-      "summary": "The official X account for Azusa Izumi, Rin Natsukawa, and Aile's My Bias is Obsessed with Me (Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai) webtoon announced a television anime adaptation on Wednesday, revealing a key visual (pictured). The anime series will premiere on MBS and Tokyo MX in April 2027. Izumi originally wrote the fantasy romance story, which was adapted into a webtoon by Natsukawa, with character designs by Aile and artwork by Creative House Pocket. The serie...",
+      "summary": "The official X account for Azusa Izumi, Rin Natsukawa, and Aile's My Bias is Obsessed with Me (Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai) webtoon announced a television anime adaptation on Wednesday, revealing the main staff and a key visual (pictured). The anime series will premiere on MBS and Tokyo MX in April 2027. Staff Director: Yuuji_Umoto (Maarui Kanojo to Zannen na Kareshi) Music: Shin Kawamoto (#Kanagawa ni Sunderu Elf) Sound Director: Daiki Yamaki (Otome Kaijuu...",
       "published_at": "2026-12-22T16:46:33+00:00",
       "source": "MyAnimeList News – RSS",
       "publisher": "MyAnimeList",
@@ -462,6 +462,44 @@
       ]
     },
     {
+      "id": "https://crunchyroll.com/news/latest/2026/12/23/that-time-i-got-reincarnated-as-a-slime-season-4-cour-3-4-back-to-back-broadcast-clayman-s-revenge-tv-anime-1st-trailer",
+      "title": "That Time I Got Reincarnated as a Slime Season 4 Cour 3 and 4 Reveals Back-to-Back Broadcast, Clayman’s Revenge TV Anime Gets 1st Trailer",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://crunchyroll.com/news/latest/2026/12/23/that-time-i-got-reincarnated-as-a-slime-season-4-cour-3-4-back-to-back-broadcast-clayman-s-revenge-tv-anime-1st-trailer",
+      "summary": "The third cour is set to premiere in July 2027",
+      "published_at": "2026-12-23T03:50:00+00:00",
+      "source": "Crunchyroll News – RSS",
+      "publisher": "Crunchyroll",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 22,
+      "verification": "à vérifier",
+      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/23/that-time-i-got-reincarnated-as-a-slime-season-4-cour-3-4-back-to-back-broadcast-clayman-s-revenge-tv-anime-1st-trailer",
+      "feed_sources": [
+        "Crunchyroll News – RSS"
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/23/aoharu-once-more-light-anime-teaser-trailer-2-ending-song",
+      "title": "Aoharu Once More Light Anime Releases New Trailer Featuring Ending Song",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://crunchyroll.com/news/latest/2026/12/23/aoharu-once-more-light-anime-teaser-trailer-2-ending-song",
+      "summary": "The boys' love series will premiere on January 7, 2027",
+      "published_at": "2026-12-23T01:30:00+00:00",
+      "source": "Crunchyroll News – RSS",
+      "publisher": "Crunchyroll",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 22,
+      "verification": "à vérifier",
+      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/23/aoharu-once-more-light-anime-teaser-trailer-2-ending-song",
+      "feed_sources": [
+        "Crunchyroll News – RSS"
+      ]
+    },
+    {
       "id": "https://us.oricon-group.com/news/9662/",
       "title": "Chainsaw Man: Assassins Arc TV Anime to Air in Summer 2027, New Cast and Trailer Revealed",
       "title_language": "en",
@@ -538,20 +576,20 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/19/naruto-shadow-rising-manga-2027-release-trailer",
-      "title": "Naruto Shadow Rising Manga Reveals 2027 Release in Weekly Shonen Jump",
+      "id": "https://crunchyroll.com/news/latest/2026/12/22/my-bias-is-obsessed-with-me-tv-anime-announced-april-2027",
+      "title": "My Bias is Obsessed with Me TV Anime Announced for April 2027",
       "title_language": "en",
       "translation_status": "à traduire si japonais",
-      "url": "https://crunchyroll.com/news/latest/2026/12/19/naruto-shadow-rising-manga-2027-release-trailer",
-      "summary": "A trailer for the manga series was shown at Jump Festa 2027",
-      "published_at": "2026-12-19T08:58:00+00:00",
+      "url": "https://crunchyroll.com/news/latest/2026/12/22/my-bias-is-obsessed-with-me-tv-anime-announced-april-2027",
+      "summary": "The series debuted on Line Manga in September 2024",
+      "published_at": "2026-12-22T23:15:00+00:00",
       "source": "Crunchyroll News – RSS",
       "publisher": "Crunchyroll",
       "category": "anime-manga",
       "language": "en",
       "score": 21,
       "verification": "à vérifier",
-      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/19/naruto-shadow-rising-manga-2027-release-trailer",
+      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/22/my-bias-is-obsessed-with-me-tv-anime-announced-april-2027",
       "feed_sources": [
         "Crunchyroll News – RSS"
       ]
@@ -628,25 +666,6 @@
       "score": 20,
       "verification": "à vérifier",
       "canonical_url": "https://us.oricon-group.com/news/9651",
-      "feed_sources": [
-        "Japan Anime News – ORICON RSS"
-      ]
-    },
-    {
-      "id": "https://us.oricon-group.com/news/9641/",
-      "title": "Nippon Sangoku Manga to Resume After Hiatus, Fan Work Guidelines Released for Manga and Anime",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://us.oricon-group.com/news/9641/",
-      "summary": "The Nippon Sangoku manga will resume on December 16 after a hiatus that began in June. Separate fan work guidelines for the manga and anime have also been released.",
-      "published_at": "2026-12-15T07:45:00+00:00",
-      "source": "Japan Anime News – ORICON RSS",
-      "publisher": "ORICON / Japan Anime News",
-      "category": "japan-anime-manga-media",
-      "language": "en",
-      "score": 20,
-      "verification": "à vérifier",
-      "canonical_url": "https://us.oricon-group.com/news/9641",
       "feed_sources": [
         "Japan Anime News – ORICON RSS"
       ]
@@ -729,44 +748,6 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/reborn-new-anime-project-announced",
-      "title": "New REBORN! Anime Project Announced",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://crunchyroll.com/news/latest/2026/12/20/reborn-new-anime-project-announced",
-      "summary": "The latest REBORN! announcement was made at Jump Festa 2027",
-      "published_at": "2026-12-20T03:17:00+00:00",
-      "source": "Crunchyroll News – RSS",
-      "publisher": "Crunchyroll",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 18,
-      "verification": "à vérifier",
-      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/20/reborn-new-anime-project-announced",
-      "feed_sources": [
-        "Crunchyroll News – RSS"
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/19/gokigenyo-ikkyoku-ikaga-anime-2027-release-date-teaser-trailer-visual-cast",
-      "title": "Gokigenyo, Ikkyoku Ikaga? Anime Reveals 2027 Broadcast, Teaser Trailer and Visual",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://crunchyroll.com/news/latest/2026/12/19/gokigenyo-ikkyoku-ikaga-anime-2027-release-date-teaser-trailer-visual-cast",
-      "summary": "The slice-of-life series' main cast was also revealed",
-      "published_at": "2026-12-19T09:30:00+00:00",
-      "source": "Crunchyroll News – RSS",
-      "publisher": "Crunchyroll",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 18,
-      "verification": "à vérifier",
-      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/19/gokigenyo-ikkyoku-ikaga-anime-2027-release-date-teaser-trailer-visual-cast",
-      "feed_sources": [
-        "Crunchyroll News – RSS"
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9653/",
       "title": "The Greatest Magicmaster’s Retirement Plan Anime Premieres in April 2027, Yuki Kuwahara Joins as Alice",
       "title_language": "en",
@@ -802,6 +783,25 @@
       "canonical_url": "https://us.oricon-group.com/news/9646",
       "feed_sources": [
         "Japan Anime News – ORICON RSS"
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/23/aikatsu-stars-anime-film-anna-nagase-new-character-supika",
+      "title": "Aikatsu Stars! Anime Film Casts Anna Nagase as New Character Supika",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://crunchyroll.com/news/latest/2026/12/23/aikatsu-stars-anime-film-anna-nagase-new-character-supika",
+      "summary": "The 10th anniversary film opens in Japan on January 22, 2027",
+      "published_at": "2026-12-23T02:19:00+00:00",
+      "source": "Crunchyroll News – RSS",
+      "publisher": "Crunchyroll",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 17,
+      "verification": "à vérifier",
+      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/23/aikatsu-stars-anime-film-anna-nagase-new-character-supika",
+      "feed_sources": [
+        "Crunchyroll News – RSS"
       ]
     },
     {
@@ -900,6 +900,26 @@
       ]
     },
     {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
+      "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
+      "summary": "Anime reinterprets \"Toutaku Arc,\" 1st arc of series covered by original Ikki Tousen anime",
+      "published_at": "2026-12-23T03:57:02+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 16,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
+      ]
+    },
+    {
       "id": "https://us.oricon-group.com/news/9674/",
       "title": "ABEMA Announces Free JUJUTSU KAISEN Anime Marathon to Mark the Night Parade of a Hundred Demons",
       "title_language": "en",
@@ -954,6 +974,45 @@
       "canonical_url": "https://us.oricon-group.com/news/9645",
       "feed_sources": [
         "Japan Anime News – ORICON RSS"
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/23/suikoden-the-anime-new-trailer-cour-2-theme-songs",
+      "title": "Suikoden: The Anime New Trailer Reveals Cour 2 Theme Songs",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://crunchyroll.com/news/latest/2026/12/23/suikoden-the-anime-new-trailer-cour-2-theme-songs",
+      "summary": "The next cour kicks off with Episode 13 on January 5",
+      "published_at": "2026-12-23T03:15:00+00:00",
+      "source": "Crunchyroll News – RSS",
+      "publisher": "Crunchyroll",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 15,
+      "verification": "à vérifier",
+      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/23/suikoden-the-anime-new-trailer-cour-2-theme-songs",
+      "feed_sources": [
+        "Crunchyroll News – RSS"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/haruto-shiota-launches-new-kokyu-no-choki-historical-fantasy-manga/.245105",
+      "title": "Haruto Shiota Launches New Kōkyū no Chōki Historical Fantasy Manga",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/haruto-shiota-launches-new-kokyu-no-choki-historical-fantasy-manga/.245105",
+      "summary": "Manga adaptation of Rin Touma's novels launched on December 21",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 15,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2026-12-22/haruto-shiota-launches-new-kokyu-no-choki-historical-fantasy-manga/.245105",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
       ]
     },
     {
@@ -1072,25 +1131,6 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-11/.245064",
-      "title": "Blue Box Season 2 ‒ Episode 11",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-11/.245064",
-      "summary": "Hina had to confront what is going on between Taiki and Chinatsu sooner or later, though, if for no other reason than to provide a narrative justification for Hina to keep showing up in the anime.",
-      "published_at": "2026-12-21T15:30:00+00:00",
-      "source": "Anime News Network – All Articles",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 14,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/review/blue-box-season-2/episode-11/.245064",
-      "feed_sources": [
-        "Anime News Network – All Articles"
-      ]
-    },
-    {
       "id": "https://crunchyroll.com/news/guides/2026/12/20/anime-watch-order-arc-hub",
       "title": "All Anime Watch Order and Episode Guides (Full List)",
       "title_language": "en",
@@ -1107,25 +1147,6 @@
       "canonical_url": "https://crunchyroll.com/news/guides/2026/12/20/anime-watch-order-arc-hub",
       "feed_sources": [
         "Crunchyroll News – RSS"
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-20/tank-chair-anime-gets-2nd-season-in-2027/.245024",
-      "title": "Tank Chair Anime Gets 2nd Season in 2027",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-20/tank-chair-anime-gets-2nd-season-in-2027/.245024",
-      "summary": "Final episode of season 1 aired on Sunday",
-      "published_at": "2026-12-20T14:30:00+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 14,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-20/tank-chair-anime-gets-2nd-season-in-2027/.245024",
-      "feed_sources": [
-        "Anime News Network – News"
       ]
     },
     {
@@ -1150,7 +1171,7 @@
     },
     {
       "id": "https://myanimelist.net/news/75081533?_location=rss",
-      "title": "'Gensou Suikoden' Reveals Additional Cast Pair",
+      "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
       "title_language": "en",
       "translation_status": "à traduire si japonais",
       "url": "https://myanimelist.net/news/75081533?_location=rss",
@@ -1244,6 +1265,26 @@
       ]
     },
     {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127",
+      "title": "That Time I Got Reincarnated as a Slime Anime Season 4 Reveals Debuts for Parts 4-5; Clayman's Revenge Spinoff Anime Reveals 1st Video, More Cast",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127",
+      "summary": "Kazuya Nakai, Aki Toyosaki, Kaede Hondo return in Clayman's Revenge",
+      "published_at": "2026-12-23T03:00:00+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 12,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
+      ]
+    },
+    {
       "id": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
       "title": "RisingJoy, Sockets Partner to Create ‘Micro-Anime’",
       "title_language": "en",
@@ -1302,25 +1343,6 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/19/black-clover-season-2-anime-yami-nacht-fierce-battle-visual",
-      "title": "Black Clover Season 2 Anime Visual Puts Yami and Nacht in the Fierce Battle Spotlight",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://crunchyroll.com/news/latest/2026/12/19/black-clover-season-2-anime-yami-nacht-fierce-battle-visual",
-      "summary": "You can also see Season 2 battle highlights in a new video",
-      "published_at": "2026-12-19T15:20:00+00:00",
-      "source": "Crunchyroll News – RSS",
-      "publisher": "Crunchyroll",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 12,
-      "verification": "à vérifier",
-      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/19/black-clover-season-2-anime-yami-nacht-fierce-battle-visual",
-      "feed_sources": [
-        "Crunchyroll News – RSS"
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9659/",
       "title": "New NARUTO Manga SHADOW RISING to Begin Weekly Serialization in 2027 After 12 Years",
       "title_language": "en",
@@ -1356,6 +1378,46 @@
       "canonical_url": "https://us.oricon-group.com/news/9654",
       "feed_sources": [
         "Japan Anime News – ORICON RSS"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/norifusa-mita-osamu-uoto-makai-no-gijo-manga-ends-in-next-chapter/.245121",
+      "title": "Norifusa Mita, Osamu Uoto's Makai no Gijō Manga Ends in Next Chapter",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/norifusa-mita-osamu-uoto-makai-no-gijo-manga-ends-in-next-chapter/.245121",
+      "summary": "Manga about shut-in man who entered politics for revenge launched in 2025",
+      "published_at": "2026-12-23T04:00:00+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 11,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2026-12-22/norifusa-mita-osamu-uoto-makai-no-gijo-manga-ends-in-next-chapter/.245121",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/daruma-matsuura-steel-of-the-celestial-shadows-manga-resumes-after-8-months/.245112",
+      "title": "Daruma Matsuura's Steel of the Celestial Shadows Manga Resumes After 8 Months",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/daruma-matsuura-steel-of-the-celestial-shadows-manga-resumes-after-8-months/.245112",
+      "summary": "Manga went on hiatus after 87th chapter on April 24",
+      "published_at": "2026-12-23T02:00:00+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 11,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2026-12-22/daruma-matsuura-steel-of-the-celestial-shadows-manga-resumes-after-8-months/.245112",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
       ]
     },
     {
@@ -1395,6 +1457,26 @@
       "canonical_url": "https://crunchyroll.com/news/latest/2026/12/20/jump-festa-2027-anime-manga-news-recap",
       "feed_sources": [
         "Crunchyroll News – RSS"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
+      "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
+      "summary": "Imagica Infos/Imageworks Studio animate story of fan who enters dating sim's world, tries to change favorite character's fate",
+      "published_at": "2026-12-23T00:46:39+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 10,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
       ]
     },
     {
@@ -1532,25 +1614,6 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/19/shirobako-live-action-film-cast-nogizaka46-premiere-date",
-      "title": "SHIROBAKO Live-Action Film Casts Nogizaka46 Members in Lead Roles",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://crunchyroll.com/news/latest/2026/12/19/shirobako-live-action-film-cast-nogizaka46-premiere-date",
-      "summary": "Adaptation opens in Japan on April 23, 2027",
-      "published_at": "2026-12-19T13:38:00+00:00",
-      "source": "Crunchyroll News – RSS",
-      "publisher": "Crunchyroll",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 10,
-      "verification": "à vérifier",
-      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/19/shirobako-live-action-film-cast-nogizaka46-premiere-date",
-      "feed_sources": [
-        "Crunchyroll News – RSS"
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9658/",
       "title": "Ranma1/2 Season 3 Episode 36 Story & Preview Stills Released: HOLD ME CLOSE",
       "title_language": "en",
@@ -1624,6 +1687,46 @@
       "canonical_url": "https://us.oricon-group.com/news/9634",
       "feed_sources": [
         "Japan Anime News – ORICON RSS"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
+      "title": "Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
+      "summary": "FictionJunction performs new opening, Reini perform new ending by Kōji Nakamura",
+      "published_at": "2026-12-23T03:00:00+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 8,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
+      "title": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
+      "summary": "School rom-com manga debuts on December 29",
+      "published_at": "2026-12-23T01:00:00+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 8,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
       ]
     },
     {
@@ -1878,7 +1981,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1898,7 +2000,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-21/japanese-animation-tv-ranking-december-7-13/.245079",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1918,7 +2019,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-21/magic-knight-rayearth-anime-2nd-part-reveals-promo-video-cast-theme-songs-by-fictionjunction-yuuka-/.245068",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1980,44 +2080,6 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-21/the-fledgling-demon-lord-starter-shop-anime-reveals-4-new-cast-members-december-31-advance-streaming/.245091",
-      "title": "The Fledgling Demon Lord's Starter Shop Anime Reveals 4 New Cast Members, December 31 Advance Streaming",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-21/the-fledgling-demon-lord-starter-shop-anime-reveals-4-new-cast-members-december-31-advance-streaming/.245091",
-      "summary": "Taiten Kusunoki, Nobuyuki Hiyama, Mariya Ise, Minori Fujidera join anime's cast",
-      "published_at": "2026-12-21T11:36:13+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 8,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-21/the-fledgling-demon-lord-starter-shop-anime-reveals-4-new-cast-members-december-31-advance-streaming/.245091",
-      "feed_sources": [
-        "Anime News Network – News"
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-21/yang-cant-live-alone-manga-moves-to-kodansha/.245062",
-      "title": "Yang Can't Live Alone Manga Moves to Kodansha",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-21/yang-cant-live-alone-manga-moves-to-kodansha/.245062",
-      "summary": "Series switches publishers from Square Enix following \"breakdown in relationship\"",
-      "published_at": "2026-12-21T10:48:33+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 8,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-21/yang-cant-live-alone-manga-moves-to-kodansha/.245062",
-      "feed_sources": [
-        "Anime News Network – News"
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9671/",
       "title": "Orb Creator Uoto Launches Hallucination Meat, a Manga About Food in a World Ravaged by Climate Change",
       "title_language": "en",
@@ -2034,63 +2096,6 @@
       "canonical_url": "https://us.oricon-group.com/news/9671",
       "feed_sources": [
         "Japan Anime News – ORICON RSS"
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-20/pui-pui-molcar-anime-special-video-reveals-title-january-10-debut/.245073",
-      "title": "Pui Pui Molcar Anime Special's Video Reveals Title, January 10 Debut",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-20/pui-pui-molcar-anime-special-video-reveals-title-january-10-debut/.245073",
-      "summary": "5th anniversary special is titled \"Special Cake wa Doko?\"",
-      "published_at": "2026-12-21T03:31:03+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 8,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-20/pui-pui-molcar-anime-special-video-reveals-title-january-10-debut/.245073",
-      "feed_sources": [
-        "Anime News Network – News"
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-20/yu-yu-hakusho-anime-gets-new-mobile-game/.245060",
-      "title": "Yu Yu Hakusho Anime Gets New Mobile Game",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-20/yu-yu-hakusho-anime-gets-new-mobile-game/.245060",
-      "summary": "Yu Yu Hakusho Chōjō Bujutsu-kai -Burning Spirit- opens for pre-registration",
-      "published_at": "2026-12-21T03:24:00+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 8,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-20/yu-yu-hakusho-anime-gets-new-mobile-game/.245060",
-      "feed_sources": [
-        "Anime News Network – News"
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-20/though-i-am-an-inept-villainess-tv-anime-new-video-unveils-next-ending-song/.245061",
-      "title": "Though I Am an Inept Villainess TV Anime's New Video Unveils Next Ending Song",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-20/though-i-am-an-inept-villainess-tv-anime-new-video-unveils-next-ending-song/.245061",
-      "summary": "Ren Gochō performs \"Enbu\" which debuts in anime on January 10",
-      "published_at": "2026-12-20T17:10:38+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 8,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-20/though-i-am-an-inept-villainess-tv-anime-new-video-unveils-next-ending-song/.245061",
-      "feed_sources": [
-        "Anime News Network – News"
       ]
     },
     {
@@ -2209,6 +2214,25 @@
       ]
     },
     {
+      "id": "https://us.oricon-group.com/news/9676/",
+      "title": "A Certain Dark Item Episode 11 Story & Preview Stills Released: Shizuri Mugino (Meltdowner)",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://us.oricon-group.com/news/9676/",
+      "summary": "With each attack and counter, Mugino tests one theory after another until she figures out exactly how Ibotanokikouji’s ability, Killer Press, works.",
+      "published_at": "2026-12-22T23:30:00+00:00",
+      "source": "Japan Anime News – ORICON RSS",
+      "publisher": "ORICON / Japan Anime News",
+      "category": "japan-anime-manga-media",
+      "language": "en",
+      "score": 6,
+      "verification": "à vérifier",
+      "canonical_url": "https://us.oricon-group.com/news/9676",
+      "feed_sources": [
+        "Japan Anime News – ORICON RSS"
+      ]
+    },
+    {
       "id": "https://us.oricon-group.com/news/9668/",
       "title": "Nia Liston: The Merciless Maiden Episode 12 Story & Preview Stills Released: Adventurer Debut",
       "title_language": "en",
@@ -2244,25 +2268,6 @@
       "canonical_url": "https://crunchyroll.com/news/features/2026/12/21/the-apothecary-diaries-season-3-episode-12-recap",
       "feed_sources": [
         "Crunchyroll News – RSS"
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-12/.245074",
-      "title": "Ranma ½ Season 3 ‒ Episode 12",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-12/.245074",
-      "summary": "Bringing Shampoo back into the mix only multiplies the insanity tenfold.",
-      "published_at": "2026-12-21T17:30:00+00:00",
-      "source": "Anime News Network – All Articles",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 6,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/review/ranma-season-3/episode-12/.245074",
-      "feed_sources": [
-        "Anime News Network – All Articles"
       ]
     },
     {
@@ -2400,25 +2405,6 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-20/live-action-the-long-summer-of-august-31-series-teaser-unveils-more-cast/.245069",
-      "title": "Live-Action 'The Long Summer of August 31' Series' Teaser Unveils More Cast",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-20/live-action-the-long-summer-of-august-31-series-teaser-unveils-more-cast/.245069",
-      "summary": "Akiko Hinagata, Rio Teramoto, Ayumu Mochizuki, Nene Shida, 4 more cast members join",
-      "published_at": "2026-12-21T03:51:02+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 5,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-20/live-action-the-long-summer-of-august-31-series-teaser-unveils-more-cast/.245069",
-      "feed_sources": [
-        "Anime News Network – News"
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9652/",
       "title": "Code Geass: Star Chaser Aspal Sets Four Theatrical Dates in Japan, Reveals New Cast and Trailer",
       "title_language": "en",
@@ -2435,6 +2421,26 @@
       "canonical_url": "https://us.oricon-group.com/news/9652",
       "feed_sources": [
         "Japan Anime News – ORICON RSS"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-midnight-diner-series-gets-7th-season-in-2027/.245144",
+      "title": "Live-Action Midnight Diner Series Gets 7th Season in 2027",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-midnight-diner-series-gets-7th-season-in-2027/.245144",
+      "summary": "Kaoru Kobayashi returns as Master after season 6 ended on Tuesday",
+      "published_at": "2026-12-23T01:22:02+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 4,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2026-12-22/live-action-midnight-diner-series-gets-7th-season-in-2027/.245144",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
       ]
     },
     {
@@ -2572,44 +2578,6 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/review/mushoku-tensei/jobless-reincarnation/volumes-7-9/.243824",
-      "title": "Mushoku Tensei: Jobless Reincarnation Volumes 7-9 Light Novel Review",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/review/mushoku-tensei/jobless-reincarnation/volumes-7-9/.243824",
-      "summary": "I can’t think of any other isekai fantasy series that spends three entire novel volumes exploring the consequences of non-functional genitalia.",
-      "published_at": "2026-12-21T17:00:00+00:00",
-      "source": "Anime News Network – All Articles",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 3,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/review/mushoku-tensei/jobless-reincarnation/volumes-7-9/.243824",
-      "feed_sources": [
-        "Anime News Network – All Articles"
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-20/madoka-magica-the-movie-part-3-rebellion-returns-to-u.s-theaters-on-january-2-3-6/.245052",
-      "title": "Madoka Magica The Movie Part 3: Rebellion Returns to U.S. Theaters on January 2, 3, 6",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-20/madoka-magica-the-movie-part-3-rebellion-returns-to-u.s-theaters-on-january-2-3-6/.245052",
-      "summary": "Screenings to include \"exclusive\" clip",
-      "published_at": "2026-12-21T04:15:00+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 3,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-20/madoka-magica-the-movie-part-3-rebellion-returns-to-u.s-theaters-on-january-2-3-6/.245052",
-      "feed_sources": [
-        "Anime News Network – News"
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9656/",
       "title": "Makoto Shinkai Announces New Film Window between us for 2027, Starring Kurumi Inagaki",
       "title_language": "en",
@@ -2724,20 +2692,20 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/review/devils-crest/episode-8/.245071",
-      "title": "Devils' Crest ‒ Episode 8",
+      "id": "https://www.animenewsnetwork.com/interest/2026-12-22/dress-up-diana-in-nissin-cup-noodles-in-new-pragmata-collaboration/.245126",
+      "title": "Dress Up Diana in Nissin Cup Noodles in New Pragmata Collaboration",
       "title_language": "en",
       "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/review/devils-crest/episode-8/.245071",
-      "summary": "From the moment our heroes were unable to log out, what was going on was pretty obvious.",
-      "published_at": "2026-12-21T16:30:00+00:00",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-22/dress-up-diana-in-nissin-cup-noodles-in-new-pragmata-collaboration/.245126",
+      "summary": "Relive your favorite moments wearing Cup Noodles outfits in Regular or Seafood",
+      "published_at": "2026-12-23T04:59:00+00:00",
       "source": "Anime News Network – All Articles",
       "publisher": "Anime News Network",
       "category": "anime-manga",
       "language": "en",
-      "score": 2,
+      "score": 0,
       "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/review/devils-crest/episode-8/.245071",
+      "canonical_url": "https://animenewsnetwork.com/interest/2026-12-22/dress-up-diana-in-nissin-cup-noodles-in-new-pragmata-collaboration/.245126",
       "feed_sources": [
         "Anime News Network – All Articles"
       ]
@@ -3008,7 +2976,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -3028,7 +2995,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-21/voice-actor-keiichi-noda-dies-at-83/.245086",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -3048,7 +3014,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-21/korean-webtoon-industry-revenue-rises-8.3-percent-in-2025/.245075",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -3680,25 +3645,6 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-20/otaku-usa-magazine-formally-discontinues-publication/.245059",
-      "title": "Otaku USA Magazine Formally Discontinues Publication",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-20/otaku-usa-magazine-formally-discontinues-publication/.245059",
-      "summary": "Magazine debuted in June 2007",
-      "published_at": "2026-12-21T00:59:08+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 0,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-20/otaku-usa-magazine-formally-discontinues-publication/.245059",
-      "feed_sources": [
-        "Anime News Network – News"
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9655/",
       "title": "The Apothecary Diaries: The Late Lady’s Treasure Takes No. 1 | Japan Weekly Light Novel Ranking",
       "title_language": "en",
@@ -3756,17 +3702,17 @@
       ]
     }
   ],
-  "trend_count": 118,
+  "trend_count": 119,
   "trends": [
     {
       "id": "https://myanimelist.net/news/75080522?_location=rss",
       "title": "Webtoon 'Not Your Typical Reincarnation Story' Gets TV Anime",
       "title_language": "en",
-      "score": 67,
+      "score": 64,
       "priority": "à examiner",
       "score_breakdown": {
         "relevance": 30,
-        "freshness": 82,
+        "freshness": 73,
         "independent_sources": 3,
         "article_volume": 3
       },
@@ -3814,11 +3760,11 @@
       "id": "https://crunchyroll.com/news/latest/2026/12/22/the-legend-of-zelda-live-action-movie-1st-trailer",
       "title": "Live-Action Legend of Zelda Movie Reveals 1st Trailer with More Cast",
       "title_language": "en",
-      "score": 57,
+      "score": 54,
       "priority": "à examiner",
       "score_breakdown": {
         "relevance": 15,
-        "freshness": 90,
+        "freshness": 80,
         "independent_sources": 2,
         "article_volume": 2
       },
@@ -3856,11 +3802,11 @@
       "id": "https://www.animenewsnetwork.com/news/2026-12-22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-continues-with-thug-arc/.245133",
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Anime Continues With 'THUG Arc'",
       "title_language": "en",
-      "score": 55,
+      "score": 53,
       "priority": "à examiner",
       "score_breakdown": {
         "relevance": 10,
-        "freshness": 91,
+        "freshness": 82,
         "independent_sources": 2,
         "article_volume": 2
       },
@@ -3895,52 +3841,386 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/tank-chair-season-2-anime-announced-for-2027",
-      "title": "Tank Chair Season 2 Anime Announced for 2027",
+      "id": "https://myanimelist.net/news/75083946?_location=rss",
+      "title": "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027",
       "title_language": "en",
-      "score": 50,
+      "score": 53,
       "priority": "à examiner",
       "score_breakdown": {
-        "relevance": 32,
-        "freshness": 22,
-        "independent_sources": 3,
-        "article_volume": 3
+        "relevance": 33,
+        "freshness": 96,
+        "independent_sources": 1,
+        "article_volume": 1
       },
-      "article_count": 3,
-      "source_count": 3,
+      "article_count": 1,
+      "source_count": 1,
       "sources": [
-        "Anime News Network",
-        "Crunchyroll",
         "MyAnimeList"
       ],
-      "published_at": "2026-12-20T15:04:00+00:00",
-      "status": "multi-source à confirmer",
+      "published_at": "2026-12-23T03:01:32+00:00",
+      "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Tank Chair Season 2 Anime Announced for 2027",
+          "title": "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027",
           "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/20/tank-chair-season-2-anime-announced-for-2027",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        },
-        {
-          "title": "'Tank Chair' Gets Second Season in 2027",
-          "title_language": "en",
-          "url": "https://myanimelist.net/news/75073450?_location=rss",
+          "url": "https://myanimelist.net/news/75083946?_location=rss",
           "source": "MyAnimeList News – RSS",
           "feed_sources": [
             "MyAnimeList News – RSS"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/23/kuru-hi-mo-neko-mewaku-tv-anime-spring-2027-premiere",
+      "title": "Kuru Hi mo Neko Me~waku TV Anime Announced for Spring 2027 Premiere",
+      "title_language": "en",
+      "score": 52,
+      "priority": "à examiner",
+      "score_breakdown": {
+        "relevance": 29,
+        "freshness": 99,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-23T05:20:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
         {
-          "title": "Tank Chair Anime Gets 2nd Season in 2027",
+          "title": "Kuru Hi mo Neko Me~waku TV Anime Announced for Spring 2027 Premiere",
           "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-20/tank-chair-anime-gets-2nd-season-in-2027/.245024",
+          "url": "https://crunchyroll.com/news/latest/2026/12/23/kuru-hi-mo-neko-mewaku-tv-anime-spring-2027-premiere",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/23/that-time-i-got-reincarnated-as-a-slime-season-4-cour-3-4-back-to-back-broadcast-clayman-s-revenge-tv-anime-1st-trailer",
+      "title": "That Time I Got Reincarnated as a Slime Season 4 Cour 3 and 4 Reveals Back-to-Back Broadcast, Clayman’s Revenge TV Anime Gets 1st Trailer",
+      "title_language": "en",
+      "score": 49,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 22,
+        "freshness": 97,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-23T03:50:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "That Time I Got Reincarnated as a Slime Season 4 Cour 3 and 4 Reveals Back-to-Back Broadcast, Clayman’s Revenge TV Anime Gets 1st Trailer",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/23/that-time-i-got-reincarnated-as-a-slime-season-4-cour-3-4-back-to-back-broadcast-clayman-s-revenge-tv-anime-1st-trailer",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/23/aoharu-once-more-light-anime-teaser-trailer-2-ending-song",
+      "title": "Aoharu Once More Light Anime Releases New Trailer Featuring Ending Song",
+      "title_language": "en",
+      "score": 48,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 22,
+        "freshness": 94,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-23T01:30:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Aoharu Once More Light Anime Releases New Trailer Featuring Ending Song",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/23/aoharu-once-more-light-anime-teaser-trailer-2-ending-song",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
+      "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
+      "title_language": "en",
+      "score": 47,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 16,
+        "freshness": 97,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-23T03:57:02+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
           "source": "Anime News Network – News",
           "feed_sources": [
+            "Anime News Network – All Articles",
             "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/23/aikatsu-stars-anime-film-anna-nagase-new-character-supika",
+      "title": "Aikatsu Stars! Anime Film Casts Anna Nagase as New Character Supika",
+      "title_language": "en",
+      "score": 47,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 17,
+        "freshness": 95,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-23T02:19:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Aikatsu Stars! Anime Film Casts Anna Nagase as New Character Supika",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/23/aikatsu-stars-anime-film-anna-nagase-new-character-supika",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/22/my-bias-is-obsessed-with-me-tv-anime-announced-april-2027",
+      "title": "My Bias is Obsessed with Me TV Anime Announced for April 2027",
+      "title_language": "en",
+      "score": 47,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 21,
+        "freshness": 90,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-22T23:15:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "My Bias is Obsessed with Me TV Anime Announced for April 2027",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/22/my-bias-is-obsessed-with-me-tv-anime-announced-april-2027",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/23/suikoden-the-anime-new-trailer-cour-2-theme-songs",
+      "title": "Suikoden: The Anime New Trailer Reveals Cour 2 Theme Songs",
+      "title_language": "en",
+      "score": 46,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 15,
+        "freshness": 96,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-23T03:15:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Suikoden: The Anime New Trailer Reveals Cour 2 Theme Songs",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/23/suikoden-the-anime-new-trailer-cour-2-theme-songs",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/norifusa-mita-osamu-uoto-makai-no-gijo-manga-ends-in-next-chapter/.245121",
+      "title": "Norifusa Mita, Osamu Uoto's Makai no Gijō Manga Ends in Next Chapter",
+      "title_language": "en",
+      "score": 45,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 11,
+        "freshness": 97,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-23T04:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Norifusa Mita, Osamu Uoto's Makai no Gijō Manga Ends in Next Chapter",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-22/norifusa-mita-osamu-uoto-makai-no-gijo-manga-ends-in-next-chapter/.245121",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – All Articles",
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127",
+      "title": "That Time I Got Reincarnated as a Slime Anime Season 4 Reveals Debuts for Parts 4-5; Clayman's Revenge Spinoff Anime Reveals 1st Video, More Cast",
+      "title_language": "en",
+      "score": 45,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 12,
+        "freshness": 96,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-23T03:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "That Time I Got Reincarnated as a Slime Anime Season 4 Reveals Debuts for Parts 4-5; Clayman's Revenge Spinoff Anime Reveals 1st Video, More Cast",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – All Articles",
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/haruto-shiota-launches-new-kokyu-no-choki-historical-fantasy-manga/.245105",
+      "title": "Haruto Shiota Launches New Kōkyū no Chōki Historical Fantasy Manga",
+      "title_language": "en",
+      "score": 45,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 15,
+        "freshness": 91,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Haruto Shiota Launches New Kōkyū no Chōki Historical Fantasy Manga",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-22/haruto-shiota-launches-new-kokyu-no-choki-historical-fantasy-manga/.245105",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – All Articles",
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://us.oricon-group.com/news/9676/",
+      "title": "A Certain Dark Item Episode 11 Story & Preview Stills Released: Shizuri Mugino (Meltdowner)",
+      "title_language": "en",
+      "score": 45,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 6,
+        "freshness": 91,
+        "independent_sources": 1,
+        "article_volume": 2
+      },
+      "article_count": 2,
+      "source_count": 1,
+      "sources": [
+        "ORICON / Japan Anime News"
+      ],
+      "published_at": "2026-12-22T23:30:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "A Certain Dark Item Episode 11 Story & Preview Stills Released: Shizuri Mugino (Meltdowner)",
+          "title_language": "en",
+          "url": "https://us.oricon-group.com/news/9676/",
+          "source": "Japan Anime News – ORICON RSS",
+          "feed_sources": [
+            "Japan Anime News – ORICON RSS"
+          ]
+        },
+        {
+          "title": "A Certain Dark Item Episode 10 Story & Preview Stills Released: Kaede Ibutanokikoji",
+          "title_language": "en",
+          "url": "https://us.oricon-group.com/news/9638/",
+          "source": "Japan Anime News – ORICON RSS",
+          "feed_sources": [
+            "Japan Anime News – ORICON RSS"
           ]
         }
       ]
@@ -3949,11 +4229,11 @@
       "id": "https://myanimelist.net/news/75081559?_location=rss",
       "title": "Webtoon 'My Bias is Obsessed with Me' Gets TV Anime in Spring 2027",
       "title_language": "en",
-      "score": 48,
+      "score": 45,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 25,
-        "freshness": 91,
+        "freshness": 81,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -3980,11 +4260,11 @@
       "id": "https://crunchyroll.com/news/features/2026/12/21/the-apothecary-diaries-season-3-episode-12-recap",
       "title": "The Apothecary Diaries Season 3, Episode 12 Recap, “The Imperial Brother and the Princess of La”",
       "title_language": "fr",
-      "score": 47,
+      "score": 44,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 10,
-        "freshness": 64,
+        "freshness": 55,
         "independent_sources": 2,
         "article_volume": 2
       },
@@ -4018,55 +4298,14 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/21/the-fledgling-demon-lords-starter-shop-additional-cast-members",
-      "title": "The Fledgling Demon Lord's Starter Shop Adds 4 Additional Cast Members",
-      "title_language": "en",
-      "score": 47,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 17,
-        "freshness": 54,
-        "independent_sources": 2,
-        "article_volume": 2
-      },
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Anime News Network",
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-21T14:01:00+00:00",
-      "status": "multi-source à confirmer",
-      "articles": [
-        {
-          "title": "The Fledgling Demon Lord's Starter Shop Adds 4 Additional Cast Members",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/21/the-fledgling-demon-lords-starter-shop-additional-cast-members",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        },
-        {
-          "title": "The Fledgling Demon Lord's Starter Shop Anime Reveals 4 New Cast Members, December 31 Advance Streaming",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-21/the-fledgling-demon-lord-starter-shop-anime-reveals-4-new-cast-members-december-31-advance-streaming/.245091",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9662/",
       "title": "Chainsaw Man: Assassins Arc TV Anime to Air in Summer 2027, New Cast and Trailer Revealed",
       "title_language": "en",
-      "score": 47,
+      "score": 44,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 31,
-        "freshness": 38,
+        "freshness": 28,
         "independent_sources": 2,
         "article_volume": 2
       },
@@ -4100,14 +4339,110 @@
       ]
     },
     {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
+      "title": "Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs",
+      "title_language": "en",
+      "score": 44,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 8,
+        "freshness": 96,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-23T03:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – All Articles",
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/daruma-matsuura-steel-of-the-celestial-shadows-manga-resumes-after-8-months/.245112",
+      "title": "Daruma Matsuura's Steel of the Celestial Shadows Manga Resumes After 8 Months",
+      "title_language": "en",
+      "score": 44,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 11,
+        "freshness": 94,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-23T02:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Daruma Matsuura's Steel of the Celestial Shadows Manga Resumes After 8 Months",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-22/daruma-matsuura-steel-of-the-celestial-shadows-manga-resumes-after-8-months/.245112",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – All Articles",
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
+      "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
+      "title_language": "en",
+      "score": 44,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 10,
+        "freshness": 93,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-23T00:46:39+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – All Articles",
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
       "id": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
       "title": "Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15",
       "title_language": "en",
-      "score": 47,
+      "score": 44,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 18,
-        "freshness": 95,
+        "freshness": 85,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4135,11 +4470,11 @@
       "id": "https://us.oricon-group.com/news/9665/",
       "title": "WITCH WATCH Season 2 to Air in October 2027, New Teaser Trailer Released",
       "title_language": "en",
-      "score": 46,
+      "score": 43,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 27,
-        "freshness": 39,
+        "freshness": 29,
         "independent_sources": 2,
         "article_volume": 2
       },
@@ -4173,14 +4508,78 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-22/misuho-kobota-launches-new-isekai-fire-fantasy-manga/.245138",
-      "title": "Misuho Kobota Launches New Isekai FIRE Fantasy Manga",
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
+      "title": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
       "title_language": "en",
-      "score": 45,
+      "score": 43,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 100,
+        "freshness": 93,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-23T01:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – All Articles",
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-midnight-diner-series-gets-7th-season-in-2027/.245144",
+      "title": "Live-Action Midnight Diner Series Gets 7th Season in 2027",
+      "title_language": "en",
+      "score": 42,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 4,
+        "freshness": 93,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-23T01:22:02+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Live-Action Midnight Diner Series Gets 7th Season in 2027",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-midnight-diner-series-gets-7th-season-in-2027/.245144",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – All Articles",
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-22/misuho-kobota-launches-new-isekai-fire-fantasy-manga/.245138",
+      "title": "Misuho Kobota Launches New Isekai FIRE Fantasy Manga",
+      "title_language": "en",
+      "score": 42,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 8,
+        "freshness": 90,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4208,11 +4607,11 @@
       "id": "https://www.animenewsnetwork.com/news/2026-12-22/aoharu-once-more-light-anime-2nd-teaser-promo-video-reveals-ending-theme-song/.245132",
       "title": "Aoharu Once More Light Anime's 2nd Teaser Promo Video Reveals Ending Theme Song",
       "title_language": "en",
-      "score": 45,
+      "score": 42,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 13,
-        "freshness": 93,
+        "freshness": 83,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4237,14 +4636,45 @@
       ]
     },
     {
+      "id": "https://myanimelist.net/news/75081350?_location=rss",
+      "title": "'Cheat Fuyo' Sequel Anime in Production",
+      "title_language": "en",
+      "score": 42,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 15,
+        "freshness": 80,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "MyAnimeList"
+      ],
+      "published_at": "2026-12-22T15:56:48+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "'Cheat Fuyo' Sequel Anime in Production",
+          "title_language": "en",
+          "url": "https://myanimelist.net/news/75081350?_location=rss",
+          "source": "MyAnimeList News – RSS",
+          "feed_sources": [
+            "MyAnimeList News – RSS"
+          ]
+        }
+      ]
+    },
+    {
       "id": "https://us.oricon-group.com/news/9675/",
       "title": "Black Clover Season 2 Episode 13 Story & Preview Stills Released: Final Declaration",
       "title_language": "en",
-      "score": 45,
+      "score": 42,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 10,
-        "freshness": 86,
+        "freshness": 76,
         "independent_sources": 1,
         "article_volume": 2
       },
@@ -4280,11 +4710,11 @@
       "id": "https://www.animenewsnetwork.com/news/2026-12-22/inio-asano-yoshikazu-yasuhiko-launch-new-manga-on-march-23/.245109",
       "title": "Inio Asano, Yoshikazu Yasuhiko Launch New Manga on March 23",
       "title_language": "en",
-      "score": 44,
+      "score": 41,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 98,
+        "freshness": 88,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4312,11 +4742,11 @@
       "id": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
       "title": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
       "title_language": "en",
-      "score": 44,
+      "score": 41,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 96,
+        "freshness": 86,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4342,13 +4772,13 @@
     },
     {
       "id": "https://myanimelist.net/news/75081533?_location=rss",
-      "title": "'Gensou Suikoden' Reveals Additional Cast Pair",
+      "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
       "title_language": "en",
-      "score": 44,
+      "score": 41,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 13,
-        "freshness": 91,
+        "freshness": 81,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4361,7 +4791,7 @@
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "'Gensou Suikoden' Reveals Additional Cast Pair",
+          "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
           "title_language": "en",
           "url": "https://myanimelist.net/news/75081533?_location=rss",
           "source": "MyAnimeList News – RSS",
@@ -4375,11 +4805,11 @@
       "id": "https://crunchyroll.com/news/latest/2026/12/22/chitose-is-in-the-ramune-bottle-anime-kiseki-cover-song-video",
       "title": "Chitose Is in the Ramune Bottle Anime Shares New \"Kiseki\" Cover Song Video",
       "title_language": "en",
-      "score": 44,
+      "score": 41,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 14,
-        "freshness": 91,
+        "freshness": 81,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4406,11 +4836,11 @@
       "id": "https://crunchyroll.com/news/features/2026/12/22/anime-holiday-episodes",
       "title": "Which Recent Anime Episodes Are Perfect for the Holidays?",
       "title_language": "en",
-      "score": 44,
+      "score": 41,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 14,
-        "freshness": 90,
+        "freshness": 80,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4434,45 +4864,14 @@
       ]
     },
     {
-      "id": "https://myanimelist.net/news/75081350?_location=rss",
-      "title": "'Cheat Fuyo' Sequel Anime in Production",
-      "title_language": "en",
-      "score": 44,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 15,
-        "freshness": 90,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MyAnimeList"
-      ],
-      "published_at": "2026-12-22T15:56:48+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "'Cheat Fuyo' Sequel Anime in Production",
-          "title_language": "en",
-          "url": "https://myanimelist.net/news/75081350?_location=rss",
-          "source": "MyAnimeList News – RSS",
-          "feed_sources": [
-            "MyAnimeList News – RSS"
-          ]
-        }
-      ]
-    },
-    {
       "id": "https://www.animenewsnetwork.com/review/a-livid-lady-guide-to-getting-even/anime-series/.243962",
       "title": "A Livid Lady's Guide to Getting Even Anime Series Review",
       "title_language": "en",
-      "score": 42,
+      "score": 40,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 91,
+        "freshness": 82,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4496,14 +4895,55 @@
       ]
     },
     {
+      "id": "https://crunchyroll.com/news/latest/2026/12/20/tank-chair-season-2-anime-announced-for-2027",
+      "title": "Tank Chair Season 2 Anime Announced for 2027",
+      "title_language": "en",
+      "score": 39,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 32,
+        "freshness": 12,
+        "independent_sources": 2,
+        "article_volume": 2
+      },
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Crunchyroll",
+        "MyAnimeList"
+      ],
+      "published_at": "2026-12-20T15:04:00+00:00",
+      "status": "multi-source à confirmer",
+      "articles": [
+        {
+          "title": "Tank Chair Season 2 Anime Announced for 2027",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/20/tank-chair-season-2-anime-announced-for-2027",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        },
+        {
+          "title": "'Tank Chair' Gets Second Season in 2027",
+          "title_language": "en",
+          "url": "https://myanimelist.net/news/75073450?_location=rss",
+          "source": "MyAnimeList News – RSS",
+          "feed_sources": [
+            "MyAnimeList News – RSS"
+          ]
+        }
+      ]
+    },
+    {
       "id": "https://crunchyroll.com/news/latest/2026/12/22/nia-liston-the-merciless-maiden-anime-second-cour-visual",
       "title": "Nia Liston: The Merciless Maiden Anime Shares High-Flying Second Cour Visual",
       "title_language": "en",
-      "score": 42,
+      "score": 39,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 91,
+        "freshness": 81,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4530,11 +4970,11 @@
       "id": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-22/.245088",
       "title": "This Week in Anime - Ghosts of TWIA Past Stave One",
       "title_language": "en",
-      "score": 42,
+      "score": 39,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 89,
+        "freshness": 79,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4561,11 +5001,11 @@
       "id": "https://www.animenewsnetwork.com/news/2026-12-22/nano-machine-webtoon-wins-comics-category-president-award-at-2026-korea-content-awards/.245076",
       "title": "Nano Machine Webtoon Wins Comics Category's President's Award at 2026 Korea Content Awards",
       "title_language": "en",
-      "score": 41,
+      "score": 38,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 5,
-        "freshness": 89,
+        "freshness": 79,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4593,11 +5033,11 @@
       "id": "https://www.animenewsnetwork.com/news/2026-12-22/ai-generated-live-action-series-of-the-long-way-of-the-warrior-webtoon-to-launch-globally-on-/.245050",
       "title": "AI-Generated Live-Action Series of The Long Way of the Warrior Webtoon to Launch Globally on December 24",
       "title_language": "en",
-      "score": 41,
+      "score": 38,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 7,
-        "freshness": 86,
+        "freshness": 77,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4625,11 +5065,11 @@
       "id": "https://crunchyroll.com/news/latest/2026/12/22/the-crow-donghua-japanese-dub-cast-spring-2027-release-date",
       "title": "THE CROW Donghua Reveals Simultaneous Japanese Dub Release for Spring 2027",
       "title_language": "en",
-      "score": 39,
+      "score": 36,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 4,
-        "freshness": 83,
+        "freshness": 73,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4656,11 +5096,11 @@
       "id": "https://us.oricon-group.com/news/9674/",
       "title": "ABEMA Announces Free JUJUTSU KAISEN Anime Marathon to Mark the Night Parade of a Hundred Demons",
       "title_language": "en",
-      "score": 39,
+      "score": 36,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 16,
-        "freshness": 71,
+        "freshness": 62,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4687,11 +5127,11 @@
       "id": "https://us.oricon-group.com/news/9677/",
       "title": "Firefly Wedding Creator Draws Maomao from The Apothecary Diaries, Delighting Fans",
       "title_language": "en",
-      "score": 37,
+      "score": 34,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 4,
-        "freshness": 77,
+        "freshness": 68,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4718,11 +5158,11 @@
       "id": "https://www.animenewsnetwork.com/news/2026-12-21/madoka-kashihara-roku-tachibana-monthly-trilemma-manga-ends/.245066",
       "title": "Madoka Kashihara, Roku Tachibana's Monthly Trilemma Manga Ends",
       "title_language": "en",
-      "score": 37,
+      "score": 34,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 11,
-        "freshness": 69,
+        "freshness": 60,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4750,11 +5190,11 @@
       "id": "https://us.oricon-group.com/news/9672/",
       "title": "CoroCoro Ichiban! Manga Magazine to End Publication in February 2027 After 22 Years",
       "title_language": "en",
-      "score": 36,
+      "score": 33,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 71,
+        "freshness": 61,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4781,11 +5221,11 @@
       "id": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
       "title": "RisingJoy, Sockets Partner to Create ‘Micro-Anime’",
       "title_language": "en",
-      "score": 36,
+      "score": 33,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 12,
-        "freshness": 64,
+        "freshness": 54,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4810,14 +5250,45 @@
       ]
     },
     {
+      "id": "https://crunchyroll.com/news/latest/2026/12/21/from-far-away-anime-second-cour-premiere-date",
+      "title": "From Far Away Anime's Second Cour to Start on January 3",
+      "title_language": "en",
+      "score": 33,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 17,
+        "freshness": 48,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-21T16:42:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "From Far Away Anime's Second Cour to Start on January 3",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/21/from-far-away-anime-second-cour-premiere-date",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
       "id": "https://crunchyroll.com/news/latest/2026/12/21/magic-knight-rayearth-cour-2-anime-trailer-visual-cast-theme-songs",
       "title": "Magic Knight Rayearth Cour 2 Anime Trailer, Visual, Cast Additions and Theme Songs Revealed",
       "title_language": "en",
-      "score": 36,
+      "score": 33,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 20,
-        "freshness": 55,
+        "freshness": 45,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4844,11 +5315,11 @@
       "id": "https://myanimelist.net/news/75076478?_location=rss",
       "title": "'Sudachi no Maoujou' Reveals Additional Cast",
       "title_language": "en",
-      "score": 36,
+      "score": 33,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 28,
-        "freshness": 48,
+        "freshness": 38,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4875,11 +5346,11 @@
       "id": "https://us.oricon-group.com/news/9673/",
       "title": "Magic Knight Rayearth Second Cour Reveals New Trailer, Visual and Cast, With Yuki Ono in Dual Roles",
       "title_language": "en",
-      "score": 35,
+      "score": 32,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 5,
-        "freshness": 71,
+        "freshness": 62,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4906,11 +5377,11 @@
       "id": "https://www.animenewsnetwork.com/news/2026-12-21/the-moon-on-a-rainy-night-a-mangaka-weirdly-wonderful-workplace-manga-both-go-on-hiatus-due-to-/.245070",
       "title": "The Moon on a Rainy Night, A Mangaka's Weirdly Wonderful Workplace Manga Both Go on Hiatus Due to Author Kuzushiro's Health",
       "title_language": "en",
-      "score": 35,
+      "score": 32,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 68,
+        "freshness": 58,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4935,14 +5406,45 @@
       ]
     },
     {
+      "id": "https://us.oricon-group.com/news/9668/",
+      "title": "Nia Liston: The Merciless Maiden Episode 12 Story & Preview Stills Released: Adventurer Debut",
+      "title_language": "en",
+      "score": 32,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 6,
+        "freshness": 57,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "ORICON / Japan Anime News"
+      ],
+      "published_at": "2026-12-21T23:30:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Nia Liston: The Merciless Maiden Episode 12 Story & Preview Stills Released: Adventurer Debut",
+          "title_language": "en",
+          "url": "https://us.oricon-group.com/news/9668/",
+          "source": "Japan Anime News – ORICON RSS",
+          "feed_sources": [
+            "Japan Anime News – ORICON RSS"
+          ]
+        }
+      ]
+    },
+    {
       "id": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
       "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
       "title_language": "en",
-      "score": 35,
+      "score": 32,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 66,
+        "freshness": 57,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4970,11 +5472,11 @@
       "id": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-12/.245097",
       "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episode 12",
       "title_language": "en",
-      "score": 35,
+      "score": 32,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 10,
-        "freshness": 63,
+        "freshness": 53,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4998,139 +5500,14 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/21/from-far-away-anime-second-cour-premiere-date",
-      "title": "From Far Away Anime's Second Cour to Start on January 3",
-      "title_language": "en",
-      "score": 35,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 17,
-        "freshness": 58,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-21T16:42:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "From Far Away Anime's Second Cour to Start on January 3",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/21/from-far-away-anime-second-cour-premiere-date",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://us.oricon-group.com/news/9666/",
-      "title": "DAN DA DAN Season 3 to Air in July 2027, Movie Set for 2028 With Zuma Arc",
-      "title_language": "en",
-      "score": 35,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 33,
-        "freshness": 39,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "ORICON / Japan Anime News"
-      ],
-      "published_at": "2026-12-21T03:00:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "DAN DA DAN Season 3 to Air in July 2027, Movie Set for 2028 With Zuma Arc",
-          "title_language": "en",
-          "url": "https://us.oricon-group.com/news/9666/",
-          "source": "Japan Anime News – ORICON RSS",
-          "feed_sources": [
-            "Japan Anime News – ORICON RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://us.oricon-group.com/news/9668/",
-      "title": "Nia Liston: The Merciless Maiden Episode 12 Story & Preview Stills Released: Adventurer Debut",
-      "title_language": "en",
-      "score": 34,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 6,
-        "freshness": 67,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "ORICON / Japan Anime News"
-      ],
-      "published_at": "2026-12-21T23:30:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Nia Liston: The Merciless Maiden Episode 12 Story & Preview Stills Released: Adventurer Debut",
-          "title_language": "en",
-          "url": "https://us.oricon-group.com/news/9668/",
-          "source": "Japan Anime News – ORICON RSS",
-          "feed_sources": [
-            "Japan Anime News – ORICON RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101",
-      "title": "Kadokawa Partners with Mantra for Manga AI Translation Tool",
-      "title_language": "en",
-      "score": 34,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 64,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-21T21:30:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Kadokawa Partners with Mantra for Manga AI Translation Tool",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
       "id": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
       "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
       "title_language": "en",
-      "score": 34,
+      "score": 32,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 10,
-        "freshness": 62,
+        "freshness": 53,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5155,14 +5532,45 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-11/.245064",
-      "title": "Blue Box Season 2 ‒ Episode 11",
+      "id": "https://us.oricon-group.com/news/9666/",
+      "title": "DAN DA DAN Season 3 to Air in July 2027, Movie Set for 2028 With Zuma Arc",
       "title_language": "en",
-      "score": 34,
+      "score": 32,
       "priority": "veille",
       "score_breakdown": {
-        "relevance": 14,
-        "freshness": 56,
+        "relevance": 33,
+        "freshness": 29,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "ORICON / Japan Anime News"
+      ],
+      "published_at": "2026-12-21T03:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "DAN DA DAN Season 3 to Air in July 2027, Movie Set for 2028 With Zuma Arc",
+          "title_language": "en",
+          "url": "https://us.oricon-group.com/news/9666/",
+          "source": "Japan Anime News – ORICON RSS",
+          "feed_sources": [
+            "Japan Anime News – ORICON RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101",
+      "title": "Kadokawa Partners with Mantra for Manga AI Translation Tool",
+      "title_language": "en",
+      "score": 31,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 8,
+        "freshness": 55,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5171,16 +5579,48 @@
       "sources": [
         "Anime News Network"
       ],
-      "published_at": "2026-12-21T15:30:00+00:00",
+      "published_at": "2026-12-21T21:30:00+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Blue Box Season 2 ‒ Episode 11",
+          "title": "Kadokawa Partners with Mantra for Manga AI Translation Tool",
           "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-11/.245064",
-          "source": "Anime News Network – All Articles",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101",
+          "source": "Anime News Network – News",
           "feed_sources": [
-            "Anime News Network – All Articles"
+            "Anime News Network – All Articles",
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/21/the-fledgling-demon-lords-starter-shop-additional-cast-members",
+      "title": "The Fledgling Demon Lord's Starter Shop Adds 4 Additional Cast Members",
+      "title_language": "en",
+      "score": 31,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 17,
+        "freshness": 44,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-21T14:01:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "The Fledgling Demon Lord's Starter Shop Adds 4 Additional Cast Members",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/21/the-fledgling-demon-lords-starter-shop-additional-cast-members",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
           ]
         }
       ]
@@ -5189,11 +5629,11 @@
       "id": "https://crunchyroll.com/news/latest/2026/12/21/magical-buffs-anime-adds-cast-additions",
       "title": "Magical Buffs: The Support Caster is Stronger Than He Realized! Anime Adds 3 More Cast Members",
       "title_language": "en",
-      "score": 34,
+      "score": 31,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 17,
-        "freshness": 54,
+        "freshness": 44,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5220,11 +5660,11 @@
       "id": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
       "title": "Ryōichi Ikegami Launches New Manga",
       "title_language": "en",
-      "score": 33,
+      "score": 30,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 60,
+        "freshness": 50,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5242,7 +5682,6 @@
           "url": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
           "source": "Anime News Network – News",
           "feed_sources": [
-            "Anime News Network – All Articles",
             "Anime News Network – News"
           ]
         }
@@ -5252,11 +5691,11 @@
       "id": "https://crunchyroll.com/news/latest/2026/12/21/pui-pui-molcar-fifth-anniversary-special-visual-teaser",
       "title": "Pui Pui Molcar Shares New Trailer and Visual for Fifth Anniversary Special",
       "title_language": "en",
-      "score": 32,
+      "score": 29,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 5,
-        "freshness": 59,
+        "freshness": 49,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5280,45 +5719,14 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-12/.245074",
-      "title": "Ranma ½ Season 3 ‒ Episode 12",
-      "title_language": "en",
-      "score": 32,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 6,
-        "freshness": 59,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-21T17:30:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Ranma ½ Season 3 ‒ Episode 12",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-12/.245074",
-          "source": "Anime News Network – All Articles",
-          "feed_sources": [
-            "Anime News Network – All Articles"
-          ]
-        }
-      ]
-    },
-    {
       "id": "https://www.animenewsnetwork.com/news/2026-12-21/japanese-animation-tv-ranking-december-7-13/.245079",
       "title": "Japanese Animation TV Ranking, December 7-13",
       "title_language": "en",
-      "score": 32,
+      "score": 29,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 57,
+        "freshness": 47,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5336,7 +5744,6 @@
           "url": "https://www.animenewsnetwork.com/news/2026-12-21/japanese-animation-tv-ranking-december-7-13/.245079",
           "source": "Anime News Network – News",
           "feed_sources": [
-            "Anime News Network – All Articles",
             "Anime News Network – News"
           ]
         }
@@ -5346,11 +5753,11 @@
       "id": "https://www.animenewsnetwork.com/news/2026-12-21/magic-knight-rayearth-anime-2nd-part-reveals-promo-video-cast-theme-songs-by-fictionjunction-yuuka-/.245068",
       "title": "Magic Knight Rayearth Anime's 2nd Part Reveals Promo Video, Cast, Theme Songs by FictionJunction YUUKA, Polkadot Stingray",
       "title_language": "en",
-      "score": 32,
+      "score": 29,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 57,
+        "freshness": 47,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5368,7 +5775,6 @@
           "url": "https://www.animenewsnetwork.com/news/2026-12-21/magic-knight-rayearth-anime-2nd-part-reveals-promo-video-cast-theme-songs-by-fictionjunction-yuuka-/.245068",
           "source": "Anime News Network – News",
           "feed_sources": [
-            "Anime News Network – All Articles",
             "Anime News Network – News"
           ]
         }
@@ -5378,11 +5784,11 @@
       "id": "https://crunchyroll.com/news/quizzes/2026/12/21/anime-crosswords-puzzles-vol-86",
       "title": "Crunchyroll News Puzzles Vol. 86: Blackmail Order and Silver Bells",
       "title_language": "en",
-      "score": 32,
+      "score": 29,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 10,
-        "freshness": 55,
+        "freshness": 46,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5406,45 +5812,14 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-21/sales-of-gifted-webtoon-increase-27-fold-following-live-action-adaptation-debut/.244965",
-      "title": "Sales of Gifted Webtoon Increase 27-Fold Following Live-Action Adaptation's Debut",
-      "title_language": "en",
-      "score": 31,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 7,
-        "freshness": 54,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-21T14:15:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Sales of Gifted Webtoon Increase 27-Fold Following Live-Action Adaptation's Debut",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-21/sales-of-gifted-webtoon-increase-27-fold-following-live-action-adaptation-debut/.244965",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9669/",
       "title": "Dragon Ball Super: Beerus Episode 11 Story & Stills Released: Climax 'F'",
       "title_language": "en",
-      "score": 31,
+      "score": 29,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 10,
-        "freshness": 52,
+        "freshness": 43,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5468,14 +5843,45 @@
       ]
     },
     {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-21/sales-of-gifted-webtoon-increase-27-fold-following-live-action-adaptation-debut/.244965",
+      "title": "Sales of Gifted Webtoon Increase 27-Fold Following Live-Action Adaptation's Debut",
+      "title_language": "en",
+      "score": 28,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 7,
+        "freshness": 45,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-21T14:15:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Sales of Gifted Webtoon Increase 27-Fold Following Live-Action Adaptation's Debut",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-21/sales-of-gifted-webtoon-increase-27-fold-following-live-action-adaptation-debut/.244965",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
       "id": "https://myanimelist.net/news/75076797?_location=rss",
       "title": "New 'Magic Knight Rayearth' TV Anime Unveils Supporting Cast, Main Promo, Theme Songs for Second Cour",
       "title_language": "en",
-      "score": 31,
+      "score": 28,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 52,
+        "freshness": 43,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5499,45 +5905,14 @@
       ]
     },
     {
-      "id": "https://myanimelist.net/news/75073792?_location=rss",
-      "title": "'One Piece Film: God Valley' Reveals Main Staff, Teaser Trailer for August 6 Opening",
-      "title_language": "en",
-      "score": 31,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 33,
-        "freshness": 25,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MyAnimeList"
-      ],
-      "published_at": "2026-12-20T17:06:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "'One Piece Film: God Valley' Reveals Main Staff, Teaser Trailer for August 6 Opening",
-          "title_language": "en",
-          "url": "https://myanimelist.net/news/75073792?_location=rss",
-          "source": "MyAnimeList News – RSS",
-          "feed_sources": [
-            "MyAnimeList News – RSS"
-          ]
-        }
-      ]
-    },
-    {
       "id": "https://www.animenewsnetwork.com/news/2026-12-21/from-far-away-anime-announces-start-of-2nd-part-on-january-3/.245094",
       "title": "From Far Away Anime Announces Start of 2nd Part on January 3",
       "title_language": "en",
-      "score": 30,
+      "score": 28,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 51,
+        "freshness": 42,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5561,14 +5936,45 @@
       ]
     },
     {
+      "id": "https://myanimelist.net/news/75073792?_location=rss",
+      "title": "'One Piece Film: God Valley' Reveals Main Staff, Teaser Trailer for August 6 Opening",
+      "title_language": "en",
+      "score": 28,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 33,
+        "freshness": 15,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "MyAnimeList"
+      ],
+      "published_at": "2026-12-20T17:06:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "'One Piece Film: God Valley' Reveals Main Staff, Teaser Trailer for August 6 Opening",
+          "title_language": "en",
+          "url": "https://myanimelist.net/news/75073792?_location=rss",
+          "source": "MyAnimeList News – RSS",
+          "feed_sources": [
+            "MyAnimeList News – RSS"
+          ]
+        }
+      ]
+    },
+    {
       "id": "https://www.animenewsnetwork.com/news/2026-12-21/magical-buffs-anime-unveils-3-more-cast-members/.245093",
       "title": "Magical Buffs Anime Unveils 3 More Cast Members",
       "title_language": "en",
-      "score": 30,
+      "score": 27,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 51,
+        "freshness": 41,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5592,45 +5998,14 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-21/yang-cant-live-alone-manga-moves-to-kodansha/.245062",
-      "title": "Yang Can't Live Alone Manga Moves to Kodansha",
-      "title_language": "en",
-      "score": 30,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 49,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-21T10:48:33+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Yang Can't Live Alone Manga Moves to Kodansha",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-21/yang-cant-live-alone-manga-moves-to-kodansha/.245062",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9667/",
       "title": "Blue Box Season 2 Episode 36 Story & Preview Stills Released: As Time Goes By",
       "title_language": "en",
-      "score": 30,
+      "score": 27,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 10,
-        "freshness": 47,
+        "freshness": 37,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5657,11 +6032,11 @@
       "id": "https://us.oricon-group.com/news/9664/",
       "title": "ONE PIECE FILM GOD VALLEY Opens August 6, 2027, New Teaser Revealed",
       "title_language": "en",
-      "score": 30,
+      "score": 27,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 17,
-        "freshness": 39,
+        "freshness": 29,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5688,11 +6063,11 @@
       "id": "https://us.oricon-group.com/news/9671/",
       "title": "Orb Creator Uoto Launches Hallucination Meat, a Manga About Food in a World Ravaged by Climate Change",
       "title_language": "en",
-      "score": 29,
+      "score": 26,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 46,
+        "freshness": 37,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5719,11 +6094,11 @@
       "id": "https://us.oricon-group.com/news/9663/",
       "title": "New REBORN! Anime Project Announced Over 16 Years After Original TV Series Ended",
       "title_language": "en",
-      "score": 28,
+      "score": 25,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 13,
-        "freshness": 39,
+        "freshness": 29,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5750,11 +6125,11 @@
       "id": "https://myanimelist.net/news/75073547?_location=rss",
       "title": "'Black Torch' Creator Launches New Manga 'VATZ'",
       "title_language": "en",
-      "score": 28,
+      "score": 25,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 25,
-        "freshness": 23,
+        "freshness": 13,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5781,11 +6156,11 @@
       "id": "https://crunchyroll.com/news/latest/2026/12/20/aoashi-season-2-part-2-anime-april-2027",
       "title": "Aoashi Season 2 Part 2 Anime Broadcasts in April 2027",
       "title_language": "en",
-      "score": 28,
+      "score": 25,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 29,
-        "freshness": 19,
+        "freshness": 9,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5812,11 +6187,11 @@
       "id": "https://crunchyroll.com/news/latest/2026/12/20/one-piece-film-god-valley-anime-film-august-6-2027-release-japan-teaser-trailer-visual",
       "title": "ONE PIECE FILM GOD VALLEY Anime Movie Announces August 6, 2027 Release in Japan",
       "title_language": "en",
-      "score": 28,
+      "score": 25,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 32,
-        "freshness": 14,
+        "freshness": 5,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5840,76 +6215,14 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-20/pui-pui-molcar-anime-special-video-reveals-title-january-10-debut/.245073",
-      "title": "Pui Pui Molcar Anime Special's Video Reveals Title, January 10 Debut",
-      "title_language": "en",
-      "score": 27,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 39,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-21T03:31:03+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Pui Pui Molcar Anime Special's Video Reveals Title, January 10 Debut",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-20/pui-pui-molcar-anime-special-video-reveals-title-january-10-debut/.245073",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-20/yu-yu-hakusho-anime-gets-new-mobile-game/.245060",
-      "title": "Yu Yu Hakusho Anime Gets New Mobile Game",
-      "title_language": "en",
-      "score": 27,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 39,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-21T03:24:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Yu Yu Hakusho Anime Gets New Mobile Game",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-20/yu-yu-hakusho-anime-gets-new-mobile-game/.245060",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9670/",
       "title": "Voice Actor Keiichi Noda Dies at 83, Known for Cyborg 009 and Great Mazinger",
       "title_language": "en",
-      "score": 26,
+      "score": 23,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 5,
-        "freshness": 41,
+        "freshness": 31,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -5933,107 +6246,14 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-20/live-action-the-long-summer-of-august-31-series-teaser-unveils-more-cast/.245069",
-      "title": "Live-Action 'The Long Summer of August 31' Series' Teaser Unveils More Cast",
-      "title_language": "en",
-      "score": 26,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 5,
-        "freshness": 40,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-21T03:51:02+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Live-Action 'The Long Summer of August 31' Series' Teaser Unveils More Cast",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-20/live-action-the-long-summer-of-august-31-series-teaser-unveils-more-cast/.245069",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/love-live-hasunosora-jyogakuin-school-idol-club-anime-story-teaser",
-      "title": "Love Live! Hasunosora Jyogakuin School Idol Club Anime Shares Story Teaser",
-      "title_language": "en",
-      "score": 25,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 18,
-        "freshness": 20,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-20T13:30:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Love Live! Hasunosora Jyogakuin School Idol Club Anime Shares Story Teaser",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/20/love-live-hasunosora-jyogakuin-school-idol-club-anime-story-teaser",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/though-i-am-an-inept-villainess-cour-2-anime-trailer-new-ending-song",
-      "title": "Though I Am an Inept Villainess Cour 2 Anime Trailer Reveals New Ending Theme",
-      "title_language": "en",
-      "score": 25,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 20,
-        "freshness": 20,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-20T13:27:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Though I Am an Inept Villainess Cour 2 Anime Trailer Reveals New Ending Theme",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/20/though-i-am-an-inept-villainess-cour-2-anime-trailer-new-ending-song",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
       "id": "https://crunchyroll.com/news/latest/2026/12/20/dark-gathering-season-2-kyoto-operation-bellflower-regicide-arc-anime-july-2027-premiere-teaser-trailer",
       "title": "Dark Gathering Season 2 Kyoto Operation Bellflower Regicide Arc Anime Announces July 2027 Premiere in Teaser Trailer",
       "title_language": "en",
-      "score": 25,
+      "score": 23,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 27,
-        "freshness": 13,
+        "freshness": 3,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -6052,316 +6272,6 @@
           "source": "Crunchyroll News – RSS",
           "feed_sources": [
             "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/dandadan-season-3-anime-july-2027-movie-2028-teaser-visuals",
-      "title": "DAN DA DAN Season 3 Anime Reveals July 2027 Premiere, Film Announced for 2028",
-      "title_language": "en",
-      "score": 25,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 29,
-        "freshness": 8,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-20T05:19:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "DAN DA DAN Season 3 Anime Reveals July 2027 Premiere, Film Announced for 2028",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/20/dandadan-season-3-anime-july-2027-movie-2028-teaser-visuals",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://myanimelist.net/news/75072236?_location=rss",
-      "title": "'Dandadan' Gets Movie in 2028, 3rd Season Airs in Summer 2027",
-      "title_language": "en",
-      "score": 25,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 28,
-        "freshness": 8,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MyAnimeList"
-      ],
-      "published_at": "2026-12-20T05:06:24+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "'Dandadan' Gets Movie in 2028, 3rd Season Airs in Summer 2027",
-          "title_language": "en",
-          "url": "https://myanimelist.net/news/75072236?_location=rss",
-          "source": "MyAnimeList News – RSS",
-          "feed_sources": [
-            "MyAnimeList News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/haikyu-vs-the-little-giant-anime-film-haikyu-where-monsters-go-special-teaser-trailer-2027-release",
-      "title": "HAIKYU!!: VS The Little Giant Anime Film Reveals June 4, 2027 Japan Premiere in Teaser Trailer",
-      "title_language": "en",
-      "score": 25,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 32,
-        "freshness": 6,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-20T03:46:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "HAIKYU!!: VS The Little Giant Anime Film Reveals June 4, 2027 Japan Premiere in Teaser Trailer",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/20/haikyu-vs-the-little-giant-anime-film-haikyu-where-monsters-go-special-teaser-trailer-2027-release",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/21/voice-actor-tasuku-hatanaka-10th-anniversary-artist-debut-video",
-      "title": "Voice Actor Tasuku Hatanaka Releases 10th Anniversary Artist Debut Video",
-      "title_language": "en",
-      "score": 24,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 4,
-        "freshness": 35,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-21T00:44:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Voice Actor Tasuku Hatanaka Releases 10th Anniversary Artist Debut Video",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/21/voice-actor-tasuku-hatanaka-10th-anniversary-artist-debut-video",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/jump-festa-2027-anime-manga-news-recap",
-      "title": "Jump Festa 2027: All the Big News from the Event!",
-      "title_language": "en",
-      "score": 24,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 11,
-        "freshness": 25,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-20T17:00:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Jump Festa 2027: All the Big News from the Event!",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/20/jump-festa-2027-anime-manga-news-recap",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/guides/2026/12/20/anime-watch-order-arc-hub",
-      "title": "All Anime Watch Order and Episode Guides (Full List)",
-      "title_language": "en",
-      "score": 24,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 14,
-        "freshness": 23,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-20T16:00:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "All Anime Watch Order and Episode Guides (Full List)",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/guides/2026/12/20/anime-watch-order-arc-hub",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/spy-x-family-anime-season-4-october-2027-movie-2-winter-2027-release",
-      "title": "SPY x FAMILY Anime Reveals Season 4's October 2027, New Film's Winter 2027 Premieres",
-      "title_language": "en",
-      "score": 24,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 25,
-        "freshness": 9,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-20T05:40:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "SPY x FAMILY Anime Reveals Season 4's October 2027, New Film's Winter 2027 Premieres",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/20/spy-x-family-anime-season-4-october-2027-movie-2-winter-2027-release",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://myanimelist.net/news/75072092?_location=rss",
-      "title": "'Chainsaw Man: Shikaku-hen' Unveils Supporting Cast, Third Teaser Promo for Summer 2027",
-      "title_language": "en",
-      "score": 24,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 29,
-        "freshness": 6,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MyAnimeList"
-      ],
-      "published_at": "2026-12-20T03:50:25+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "'Chainsaw Man: Shikaku-hen' Unveils Supporting Cast, Third Teaser Promo for Summer 2027",
-          "title_language": "en",
-          "url": "https://myanimelist.net/news/75072092?_location=rss",
-          "source": "MyAnimeList News – RSS",
-          "feed_sources": [
-            "MyAnimeList News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-20/though-i-am-an-inept-villainess-tv-anime-new-video-unveils-next-ending-song/.245061",
-      "title": "Though I Am an Inept Villainess TV Anime's New Video Unveils Next Ending Song",
-      "title_language": "en",
-      "score": 23,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 25,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-20T17:10:38+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Though I Am an Inept Villainess TV Anime's New Video Unveils Next Ending Song",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-20/though-i-am-an-inept-villainess-tv-anime-new-video-unveils-next-ending-song/.245061",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://myanimelist.net/news/75072027?_location=rss",
-      "title": "Manga 'Katekyou Hitman Reborn!' Gets New Anime Project",
-      "title_language": "en",
-      "score": 23,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 26,
-        "freshness": 6,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MyAnimeList"
-      ],
-      "published_at": "2026-12-20T03:16:43+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Manga 'Katekyou Hitman Reborn!' Gets New Anime Project",
-          "title_language": "en",
-          "url": "https://myanimelist.net/news/75072027?_location=rss",
-          "source": "MyAnimeList News – RSS",
-          "feed_sources": [
-            "MyAnimeList News – RSS"
           ]
         }
       ]
@@ -6398,13 +6308,106 @@
       ]
     },
     {
-      "id": "https://myanimelist.net/news/75069499?_location=rss",
-      "title": "'Nue no Onmyouji' Reveals Additional Cast Pair, Teaser Promo",
+      "id": "https://crunchyroll.com/news/latest/2026/12/20/love-live-hasunosora-jyogakuin-school-idol-club-anime-story-teaser",
+      "title": "Love Live! Hasunosora Jyogakuin School Idol Club Anime Shares Story Teaser",
       "title_language": "en",
-      "score": 23,
+      "score": 22,
       "priority": "veille",
       "score_breakdown": {
-        "relevance": 32,
+        "relevance": 18,
+        "freshness": 10,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-20T13:30:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Love Live! Hasunosora Jyogakuin School Idol Club Anime Shares Story Teaser",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/20/love-live-hasunosora-jyogakuin-school-idol-club-anime-story-teaser",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/20/though-i-am-an-inept-villainess-cour-2-anime-trailer-new-ending-song",
+      "title": "Though I Am an Inept Villainess Cour 2 Anime Trailer Reveals New Ending Theme",
+      "title_language": "en",
+      "score": 22,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 20,
+        "freshness": 10,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-20T13:27:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Though I Am an Inept Villainess Cour 2 Anime Trailer Reveals New Ending Theme",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/20/though-i-am-an-inept-villainess-cour-2-anime-trailer-new-ending-song",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/20/dandadan-season-3-anime-july-2027-movie-2028-teaser-visuals",
+      "title": "DAN DA DAN Season 3 Anime Reveals July 2027 Premiere, Film Announced for 2028",
+      "title_language": "en",
+      "score": 22,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 29,
+        "freshness": 0,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-20T05:19:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "DAN DA DAN Season 3 Anime Reveals July 2027 Premiere, Film Announced for 2028",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/20/dandadan-season-3-anime-july-2027-movie-2028-teaser-visuals",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://myanimelist.net/news/75072236?_location=rss",
+      "title": "'Dandadan' Gets Movie in 2028, 3rd Season Airs in Summer 2027",
+      "title_language": "en",
+      "score": 22,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 28,
         "freshness": 0,
         "independent_sources": 1,
         "article_volume": 1
@@ -6414,13 +6417,13 @@
       "sources": [
         "MyAnimeList"
       ],
-      "published_at": "2026-12-19T07:07:18+00:00",
+      "published_at": "2026-12-20T05:06:24+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "'Nue no Onmyouji' Reveals Additional Cast Pair, Teaser Promo",
+          "title": "'Dandadan' Gets Movie in 2028, 3rd Season Airs in Summer 2027",
           "title_language": "en",
-          "url": "https://myanimelist.net/news/75069499?_location=rss",
+          "url": "https://myanimelist.net/news/75072236?_location=rss",
           "source": "MyAnimeList News – RSS",
           "feed_sources": [
             "MyAnimeList News – RSS"
@@ -6429,14 +6432,14 @@
       ]
     },
     {
-      "id": "https://myanimelist.net/news/75072631?_location=rss",
-      "title": "'Dark Gathering: Kyoto - Shiigyaku Kikyou-hen' Reveals Additional Cast, Staff, Teaser Promo for Summer 2027",
+      "id": "https://myanimelist.net/news/75072092?_location=rss",
+      "title": "'Chainsaw Man: Shikaku-hen' Unveils Supporting Cast, Third Teaser Promo for Summer 2027",
       "title_language": "en",
       "score": 22,
       "priority": "veille",
       "score_breakdown": {
-        "relevance": 16,
-        "freshness": 13,
+        "relevance": 29,
+        "freshness": 0,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -6445,13 +6448,13 @@
       "sources": [
         "MyAnimeList"
       ],
-      "published_at": "2026-12-20T08:18:19+00:00",
+      "published_at": "2026-12-20T03:50:25+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "'Dark Gathering: Kyoto - Shiigyaku Kikyou-hen' Reveals Additional Cast, Staff, Teaser Promo for Summer 2027",
+          "title": "'Chainsaw Man: Shikaku-hen' Unveils Supporting Cast, Third Teaser Promo for Summer 2027",
           "title_language": "en",
-          "url": "https://myanimelist.net/news/75072631?_location=rss",
+          "url": "https://myanimelist.net/news/75072092?_location=rss",
           "source": "MyAnimeList News – RSS",
           "feed_sources": [
             "MyAnimeList News – RSS"
@@ -6460,14 +6463,14 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/mashle-magic-and-muscles-season-3-anime-trailer-2-opening-ending-theme-song",
-      "title": "MASHLE: MAGIC AND MUSCLES Season 3 Anime Shares New Trailer, Theme Song News",
+      "id": "https://crunchyroll.com/news/latest/2026/12/21/voice-actor-tasuku-hatanaka-10th-anniversary-artist-debut-video",
+      "title": "Voice Actor Tasuku Hatanaka Releases 10th Anniversary Artist Debut Video",
       "title_language": "en",
-      "score": 22,
+      "score": 21,
       "priority": "veille",
       "score_breakdown": {
-        "relevance": 22,
-        "freshness": 7,
+        "relevance": 4,
+        "freshness": 26,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -6476,13 +6479,13 @@
       "sources": [
         "Crunchyroll"
       ],
-      "published_at": "2026-12-20T04:33:00+00:00",
+      "published_at": "2026-12-21T00:44:00+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "MASHLE: MAGIC AND MUSCLES Season 3 Anime Shares New Trailer, Theme Song News",
+          "title": "Voice Actor Tasuku Hatanaka Releases 10th Anniversary Artist Debut Video",
           "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/20/mashle-magic-and-muscles-season-3-anime-trailer-2-opening-ending-theme-song",
+          "url": "https://crunchyroll.com/news/latest/2026/12/21/voice-actor-tasuku-hatanaka-10th-anniversary-artist-debut-video",
           "source": "Crunchyroll News – RSS",
           "feed_sources": [
             "Crunchyroll News – RSS"
@@ -6491,44 +6494,13 @@
       ]
     },
     {
-      "id": "https://myanimelist.net/news/75072040?_location=rss",
-      "title": "'Haikyuu!! Bakemono-tachi no Iku Tokoro' Reveals Cast Pair, Teaser Promo",
-      "title_language": "en",
-      "score": 22,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 22,
-        "freshness": 6,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MyAnimeList"
-      ],
-      "published_at": "2026-12-20T03:25:59+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "'Haikyuu!! Bakemono-tachi no Iku Tokoro' Reveals Cast Pair, Teaser Promo",
-          "title_language": "en",
-          "url": "https://myanimelist.net/news/75072040?_location=rss",
-          "source": "MyAnimeList News – RSS",
-          "feed_sources": [
-            "MyAnimeList News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://myanimelist.net/news/75072839?_location=rss",
-      "title": "Manga 'Egao no Taenai Shokuba desu.', 'Amayo no Tsuki' Enter Hiatus",
+      "id": "https://crunchyroll.com/news/latest/2026/12/20/jump-festa-2027-anime-manga-news-recap",
+      "title": "Jump Festa 2027: All the Big News from the Event!",
       "title_language": "en",
       "score": 21,
       "priority": "veille",
       "score_breakdown": {
-        "relevance": 13,
+        "relevance": 11,
         "freshness": 15,
         "independent_sources": 1,
         "article_volume": 1
@@ -6536,80 +6508,111 @@
       "article_count": 1,
       "source_count": 1,
       "sources": [
-        "MyAnimeList"
+        "Crunchyroll"
       ],
-      "published_at": "2026-12-20T09:49:57+00:00",
+      "published_at": "2026-12-20T17:00:00+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Manga 'Egao no Taenai Shokuba desu.', 'Amayo no Tsuki' Enter Hiatus",
+          "title": "Jump Festa 2027: All the Big News from the Event!",
           "title_language": "en",
-          "url": "https://myanimelist.net/news/75072839?_location=rss",
+          "url": "https://crunchyroll.com/news/latest/2026/12/20/jump-festa-2027-anime-manga-news-recap",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/guides/2026/12/20/anime-watch-order-arc-hub",
+      "title": "All Anime Watch Order and Episode Guides (Full List)",
+      "title_language": "en",
+      "score": 21,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 14,
+        "freshness": 14,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-20T16:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "All Anime Watch Order and Episode Guides (Full List)",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/guides/2026/12/20/anime-watch-order-arc-hub",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/20/spy-x-family-anime-season-4-october-2027-movie-2-winter-2027-release",
+      "title": "SPY x FAMILY Anime Reveals Season 4's October 2027, New Film's Winter 2027 Premieres",
+      "title_language": "en",
+      "score": 21,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 25,
+        "freshness": 0,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-20T05:40:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "SPY x FAMILY Anime Reveals Season 4's October 2027, New Film's Winter 2027 Premieres",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/20/spy-x-family-anime-season-4-october-2027-movie-2-winter-2027-release",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://myanimelist.net/news/75072027?_location=rss",
+      "title": "Manga 'Katekyou Hitman Reborn!' Gets New Anime Project",
+      "title_language": "en",
+      "score": 21,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 26,
+        "freshness": 0,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "MyAnimeList"
+      ],
+      "published_at": "2026-12-20T03:16:43+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Manga 'Katekyou Hitman Reborn!' Gets New Anime Project",
+          "title_language": "en",
+          "url": "https://myanimelist.net/news/75072027?_location=rss",
           "source": "MyAnimeList News – RSS",
           "feed_sources": [
             "MyAnimeList News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/bleach-spin-off-dont-bleach-my-fist-manga-adaptation-spring-2027",
-      "title": "Bleach Spin-Off Novel \"DON'T BLEACH MY FIST\" Gets Manga Adaptation in Spring 2027",
-      "title_language": "en",
-      "score": 21,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 15,
-        "freshness": 11,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-20T07:10:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Bleach Spin-Off Novel \"DON'T BLEACH MY FIST\" Gets Manga Adaptation in Spring 2027",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/20/bleach-spin-off-dont-bleach-my-fist-manga-adaptation-spring-2027",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/akane-banashi-season-2-anime-main-trailer-natsuki-hanae-cast-opening-ending-theme-songs",
-      "title": "Akane-banashi Season 2 Anime Reveals Opening, Ending Theme Songs in Main Trailer",
-      "title_language": "en",
-      "score": 21,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 17,
-        "freshness": 11,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-20T07:02:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Akane-banashi Season 2 Anime Reveals Opening, Ending Theme Songs in Main Trailer",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/20/akane-banashi-season-2-anime-main-trailer-natsuki-hanae-cast-opening-ending-theme-songs",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
           ]
         }
       ]
@@ -6646,44 +6649,13 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/reborn-new-anime-project-announced",
-      "title": "New REBORN! Anime Project Announced",
+      "id": "https://crunchyroll.com/news/latest/2026/12/20/mashle-magic-and-muscles-season-3-anime-trailer-2-opening-ending-theme-song",
+      "title": "MASHLE: MAGIC AND MUSCLES Season 3 Anime Shares New Trailer, Theme Song News",
       "title_language": "en",
       "score": 20,
       "priority": "veille",
       "score_breakdown": {
-        "relevance": 18,
-        "freshness": 6,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-20T03:17:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "New REBORN! Anime Project Announced",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/20/reborn-new-anime-project-announced",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/19/naruto-shadow-rising-manga-2027-release-trailer",
-      "title": "Naruto Shadow Rising Manga Reveals 2027 Release in Weekly Shonen Jump",
-      "title_language": "en",
-      "score": 20,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 21,
+        "relevance": 22,
         "freshness": 0,
         "independent_sources": 1,
         "article_volume": 1
@@ -6693,13 +6665,13 @@
       "sources": [
         "Crunchyroll"
       ],
-      "published_at": "2026-12-19T08:58:00+00:00",
+      "published_at": "2026-12-20T04:33:00+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Naruto Shadow Rising Manga Reveals 2027 Release in Weekly Shonen Jump",
+          "title": "MASHLE: MAGIC AND MUSCLES Season 3 Anime Shares New Trailer, Theme Song News",
           "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/19/naruto-shadow-rising-manga-2027-release-trailer",
+          "url": "https://crunchyroll.com/news/latest/2026/12/20/mashle-magic-and-muscles-season-3-anime-trailer-2-opening-ending-theme-song",
           "source": "Crunchyroll News – RSS",
           "feed_sources": [
             "Crunchyroll News – RSS"
@@ -6708,137 +6680,13 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/jujutsu-kaisen-rumble-survivaton-game-panda-aoi",
-      "title": "JUJUTSU KAISEN RUMBLE: SURVIVATON Game Adds Panda and Aoi",
+      "id": "https://myanimelist.net/news/75072040?_location=rss",
+      "title": "'Haikyuu!! Bakemono-tachi no Iku Tokoro' Reveals Cast Pair, Teaser Promo",
       "title_language": "en",
-      "score": 19,
+      "score": 20,
       "priority": "veille",
       "score_breakdown": {
-        "relevance": 4,
-        "freshness": 19,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-20T13:11:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "JUJUTSU KAISEN RUMBLE: SURVIVATON Game Adds Panda and Aoi",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/20/jujutsu-kaisen-rumble-survivaton-game-panda-aoi",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/mr-clice-anime-new-visual",
-      "title": "Mr. Clice Anime Releases New Visual",
-      "title_language": "en",
-      "score": 19,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 12,
-        "freshness": 10,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-20T06:20:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Mr. Clice Anime Releases New Visual",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/20/mr-clice-anime-new-visual",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/20/chained-soldier-season-3-anime-yui-ishikawa-waruwala-piripenko-cast",
-      "title": "Chained Soldier Season 3 Anime Casts Yui Ishikawa as Waruwala Piripenko",
-      "title_language": "en",
-      "score": 19,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 12,
-        "freshness": 8,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-20T04:58:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Chained Soldier Season 3 Anime Casts Yui Ishikawa as Waruwala Piripenko",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/20/chained-soldier-season-3-anime-yui-ishikawa-waruwala-piripenko-cast",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://us.oricon-group.com/news/9661/",
-      "title": "HAIKYU!!: VS The Little Giant Movie Opens June 4, 2027; Where Monsters Go Gets New Trailer",
-      "title_language": "en",
-      "score": 19,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 13,
-        "freshness": 6,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "ORICON / Japan Anime News"
-      ],
-      "published_at": "2026-12-20T03:23:01+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "HAIKYU!!: VS The Little Giant Movie Opens June 4, 2027; Where Monsters Go Gets New Trailer",
-          "title_language": "en",
-          "url": "https://us.oricon-group.com/news/9661/",
-          "source": "Japan Anime News – ORICON RSS",
-          "feed_sources": [
-            "Japan Anime News – ORICON RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/19/gokigenyo-ikkyoku-ikaga-anime-2027-release-date-teaser-trailer-visual-cast",
-      "title": "Gokigenyo, Ikkyoku Ikaga? Anime Reveals 2027 Broadcast, Teaser Trailer and Visual",
-      "title_language": "en",
-      "score": 19,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 18,
+        "relevance": 22,
         "freshness": 0,
         "independent_sources": 1,
         "article_volume": 1
@@ -6846,15 +6694,77 @@
       "article_count": 1,
       "source_count": 1,
       "sources": [
-        "Crunchyroll"
+        "MyAnimeList"
       ],
-      "published_at": "2026-12-19T09:30:00+00:00",
+      "published_at": "2026-12-20T03:25:59+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Gokigenyo, Ikkyoku Ikaga? Anime Reveals 2027 Broadcast, Teaser Trailer and Visual",
+          "title": "'Haikyuu!! Bakemono-tachi no Iku Tokoro' Reveals Cast Pair, Teaser Promo",
           "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/19/gokigenyo-ikkyoku-ikaga-anime-2027-release-date-teaser-trailer-visual-cast",
+          "url": "https://myanimelist.net/news/75072040?_location=rss",
+          "source": "MyAnimeList News – RSS",
+          "feed_sources": [
+            "MyAnimeList News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://myanimelist.net/news/75072631?_location=rss",
+      "title": "'Dark Gathering: Kyoto - Shiigyaku Kikyou-hen' Reveals Additional Cast, Staff, Teaser Promo for Summer 2027",
+      "title_language": "en",
+      "score": 19,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 16,
+        "freshness": 3,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "MyAnimeList"
+      ],
+      "published_at": "2026-12-20T08:18:19+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "'Dark Gathering: Kyoto - Shiigyaku Kikyou-hen' Reveals Additional Cast, Staff, Teaser Promo for Summer 2027",
+          "title_language": "en",
+          "url": "https://myanimelist.net/news/75072631?_location=rss",
+          "source": "MyAnimeList News – RSS",
+          "feed_sources": [
+            "MyAnimeList News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/20/akane-banashi-season-2-anime-main-trailer-natsuki-hanae-cast-opening-ending-theme-songs",
+      "title": "Akane-banashi Season 2 Anime Reveals Opening, Ending Theme Songs in Main Trailer",
+      "title_language": "en",
+      "score": 19,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 17,
+        "freshness": 1,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-20T07:02:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Akane-banashi Season 2 Anime Reveals Opening, Ending Theme Songs in Main Trailer",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/20/akane-banashi-season-2-anime-main-trailer-natsuki-hanae-cast-opening-ending-theme-songs",
           "source": "Crunchyroll News – RSS",
           "feed_sources": [
             "Crunchyroll News – RSS"
@@ -7018,45 +6928,14 @@
       ]
     },
     {
-      "id": "https://us.oricon-group.com/news/9641/",
-      "title": "Nippon Sangoku Manga to Resume After Hiatus, Fan Work Guidelines Released for Manga and Anime",
-      "title_language": "en",
-      "score": 19,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 20,
-        "freshness": 0,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "ORICON / Japan Anime News"
-      ],
-      "published_at": "2026-12-15T07:45:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Nippon Sangoku Manga to Resume After Hiatus, Fan Work Guidelines Released for Manga and Anime",
-          "title_language": "en",
-          "url": "https://us.oricon-group.com/news/9641/",
-          "source": "Japan Anime News – ORICON RSS",
-          "feed_sources": [
-            "Japan Anime News – ORICON RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://myanimelist.net/news/75072432?_location=rss",
-      "title": "'Haikyuu!! Movie: vs. Chiisana Kyojin' Announces Additional Cast",
+      "id": "https://myanimelist.net/news/75072839?_location=rss",
+      "title": "Manga 'Egao no Taenai Shokuba desu.', 'Amayo no Tsuki' Enter Hiatus",
       "title_language": "en",
       "score": 18,
       "priority": "veille",
       "score_breakdown": {
-        "relevance": 8,
-        "freshness": 11,
+        "relevance": 13,
+        "freshness": 5,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -7065,16 +6944,47 @@
       "sources": [
         "MyAnimeList"
       ],
-      "published_at": "2026-12-20T06:51:10+00:00",
+      "published_at": "2026-12-20T09:49:57+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "'Haikyuu!! Movie: vs. Chiisana Kyojin' Announces Additional Cast",
+          "title": "Manga 'Egao no Taenai Shokuba desu.', 'Amayo no Tsuki' Enter Hiatus",
           "title_language": "en",
-          "url": "https://myanimelist.net/news/75072432?_location=rss",
+          "url": "https://myanimelist.net/news/75072839?_location=rss",
           "source": "MyAnimeList News – RSS",
           "feed_sources": [
             "MyAnimeList News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/20/bleach-spin-off-dont-bleach-my-fist-manga-adaptation-spring-2027",
+      "title": "Bleach Spin-Off Novel \"DON'T BLEACH MY FIST\" Gets Manga Adaptation in Spring 2027",
+      "title_language": "en",
+      "score": 18,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 15,
+        "freshness": 1,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-20T07:10:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Bleach Spin-Off Novel \"DON'T BLEACH MY FIST\" Gets Manga Adaptation in Spring 2027",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/20/bleach-spin-off-dont-bleach-my-fist-manga-adaptation-spring-2027",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
           ]
         }
       ]
@@ -7103,6 +7013,99 @@
           "title": "HAIKYU!!: VS The Little Giant Movie Unveils Teaser Visual Featuring Five New Characters",
           "title_language": "en",
           "url": "https://us.oricon-group.com/news/9645/",
+          "source": "Japan Anime News – ORICON RSS",
+          "feed_sources": [
+            "Japan Anime News – ORICON RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/20/jujutsu-kaisen-rumble-survivaton-game-panda-aoi",
+      "title": "JUJUTSU KAISEN RUMBLE: SURVIVATON Game Adds Panda and Aoi",
+      "title_language": "en",
+      "score": 17,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 4,
+        "freshness": 10,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-20T13:11:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "JUJUTSU KAISEN RUMBLE: SURVIVATON Game Adds Panda and Aoi",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/20/jujutsu-kaisen-rumble-survivaton-game-panda-aoi",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/20/mr-clice-anime-new-visual",
+      "title": "Mr. Clice Anime Releases New Visual",
+      "title_language": "en",
+      "score": 17,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 12,
+        "freshness": 0,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-20T06:20:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Mr. Clice Anime Releases New Visual",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/20/mr-clice-anime-new-visual",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://us.oricon-group.com/news/9661/",
+      "title": "HAIKYU!!: VS The Little Giant Movie Opens June 4, 2027; Where Monsters Go Gets New Trailer",
+      "title_language": "en",
+      "score": 17,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 13,
+        "freshness": 0,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "ORICON / Japan Anime News"
+      ],
+      "published_at": "2026-12-20T03:23:01+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "HAIKYU!!: VS The Little Giant Movie Opens June 4, 2027; Where Monsters Go Gets New Trailer",
+          "title_language": "en",
+          "url": "https://us.oricon-group.com/news/9661/",
           "source": "Japan Anime News – ORICON RSS",
           "feed_sources": [
             "Japan Anime News – ORICON RSS"
@@ -7142,8 +7145,8 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/19/black-clover-season-2-anime-yami-nacht-fierce-battle-visual",
-      "title": "Black Clover Season 2 Anime Visual Puts Yami and Nacht in the Fierce Battle Spotlight",
+      "id": "https://crunchyroll.com/news/latest/2026/12/20/chained-soldier-season-3-anime-yui-ishikawa-waruwala-piripenko-cast",
+      "title": "Chained Soldier Season 3 Anime Casts Yui Ishikawa as Waruwala Piripenko",
       "title_language": "en",
       "score": 16,
       "priority": "veille",
@@ -7158,44 +7161,13 @@
       "sources": [
         "Crunchyroll"
       ],
-      "published_at": "2026-12-19T15:20:00+00:00",
+      "published_at": "2026-12-20T04:58:00+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Black Clover Season 2 Anime Visual Puts Yami and Nacht in the Fierce Battle Spotlight",
+          "title": "Chained Soldier Season 3 Anime Casts Yui Ishikawa as Waruwala Piripenko",
           "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/19/black-clover-season-2-anime-yami-nacht-fierce-battle-visual",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/19/shirobako-live-action-film-cast-nogizaka46-premiere-date",
-      "title": "SHIROBAKO Live-Action Film Casts Nogizaka46 Members in Lead Roles",
-      "title_language": "en",
-      "score": 16,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 10,
-        "freshness": 0,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-19T13:38:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "SHIROBAKO Live-Action Film Casts Nogizaka46 Members in Lead Roles",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/19/shirobako-live-action-film-cast-nogizaka46-premiere-date",
+          "url": "https://crunchyroll.com/news/latest/2026/12/20/chained-soldier-season-3-anime-yui-ishikawa-waruwala-piripenko-cast",
           "source": "Crunchyroll News – RSS",
           "feed_sources": [
             "Crunchyroll News – RSS"
@@ -7323,6 +7295,37 @@
           "source": "Japan Anime News – ORICON RSS",
           "feed_sources": [
             "Japan Anime News – ORICON RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://myanimelist.net/news/75072432?_location=rss",
+      "title": "'Haikyuu!! Movie: vs. Chiisana Kyojin' Announces Additional Cast",
+      "title_language": "en",
+      "score": 15,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 8,
+        "freshness": 1,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "MyAnimeList"
+      ],
+      "published_at": "2026-12-20T06:51:10+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "'Haikyuu!! Movie: vs. Chiisana Kyojin' Announces Additional Cast",
+          "title_language": "en",
+          "url": "https://myanimelist.net/news/75072432?_location=rss",
+          "source": "MyAnimeList News – RSS",
+          "feed_sources": [
+            "MyAnimeList News – RSS"
           ]
         }
       ]
@@ -7506,37 +7509,6 @@
           "title": "Tokyo Revengers: War of the Three Titans Arc Episode 62 Story & Preview Stills Released: Inherit the crown",
           "title_language": "en",
           "url": "https://us.oricon-group.com/news/9640/",
-          "source": "Japan Anime News – ORICON RSS",
-          "feed_sources": [
-            "Japan Anime News – ORICON RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://us.oricon-group.com/news/9638/",
-      "title": "A Certain Dark Item Episode 10 Story & Preview Stills Released: Kaede Ibutanokikoji",
-      "title_language": "en",
-      "score": 14,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 6,
-        "freshness": 0,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "ORICON / Japan Anime News"
-      ],
-      "published_at": "2026-12-15T23:30:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "A Certain Dark Item Episode 10 Story & Preview Stills Released: Kaede Ibutanokikoji",
-          "title_language": "en",
-          "url": "https://us.oricon-group.com/news/9638/",
           "source": "Japan Anime News – ORICON RSS",
           "feed_sources": [
             "Japan Anime News – ORICON RSS"
