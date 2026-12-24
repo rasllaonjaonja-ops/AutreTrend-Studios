@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T14:03:24.439861+00:00",
+  "generated_at": "2026-12-24T22:59:41.388244+00:00",
   "count": 6,
-  "rejected_count": 116,
+  "rejected_count": 118,
   "rejected_sample": [
     {
       "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
@@ -24,36 +24,64 @@
     {
       "title": "Firefly Wedding Episode 12 Story & Preview Stills Released: The One I Want to Make Happy",
       "reasons": [
+        "score éditorial inférieur à 45/100",
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "A Lullaby from Hell Manga Review",
+      "reasons": [
+        "format critique/recap écarté du flux prioritaire",
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "ARCANADEA Anime Unveils Main Trailer",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "The Demons Are Planning Something Good Anime Reveals April 2027 Broadcast in Teaser Trailer",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
-      "title": "The Demons Are Planning Something Good Anime's Teaser Unveils More Cast & Staff, April Debut",
+      "title": "This Week in Anime - Ghosts of TWIA Past Stave Two",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "2 Jujutsu Kaisen, Chainsaw Man Animators Discuss Making Anime in Generative AI Era",
       "reasons": [
+        "score éditorial inférieur à 45/100",
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "The Demons Are Planning Something Good Anime's Teaser Unveils More Cast & Staff, April Debut",
+      "reasons": [
+        "score éditorial inférieur à 45/100",
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "SEKIRO: NO DEFEAT TV Anime Sets January 6 Premiere, Reveals Main Trailer and Opening Theme",
+      "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "'Tensei shitara Ken deshita' Third Season in Production",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
@@ -85,13 +113,6 @@
       ]
     },
     {
-      "title": "SEKIRO: NO DEFEAT TV Anime Sets January 6 Premiere, Reveals Main Trailer and Opening Theme",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
       "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Posts 3rd Video",
       "reasons": [
         "score éditorial inférieur à 45/100",
@@ -100,6 +121,13 @@
     },
     {
       "title": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa",
+      "reasons": [
+        "score éditorial inférieur à 45/100",
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Fumika Minami's Kawaii Dōmei Manga Ends in 2 Chapters",
       "reasons": [
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
@@ -148,7 +176,7 @@
       ]
     },
     {
-      "title": "Fumika Minami's Kawaii Dōmei Manga Ends in 2 Chapters",
+      "title": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
       "reasons": [
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
@@ -169,13 +197,6 @@
       ]
     },
     {
-      "title": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
       "title": "Tsunomaki Watame Releases Nia Liston: The Merciless Maiden Anime Collab Song Music Video",
       "reasons": [
         "score éditorial inférieur à 45/100",
@@ -188,20 +209,6 @@
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
-    },
-    {
-      "title": "Shiki Yamori, Nana Sorano Launch New Messhing App Manga",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "Good Smile Company's The God of Combined Series Gets 2nd TV Anime in 2027",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
     }
   ],
   "filter_policy": "Score minimum 45/100, actualité de moins de 7 jours, priorité aux sujets recoupés ou reliés à une source officielle. Les recaps/critiques et signaux isolés faibles sont écartés. Maximum 15 sujets.",
@@ -209,7 +216,7 @@
     {
       "trend_id": "https://us.oricon-group.com/news/9682/",
       "title": "Medalist Anime Film Reveals Main Trailer and Key Visual, With Theme Song by Tatsuya Kitani",
-      "score_indicatif": 67,
+      "score_indicatif": 63,
       "media_count": 3,
       "media": [
         "Anime News Network",
@@ -276,7 +283,7 @@
     {
       "trend_id": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
       "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
-      "score_indicatif": 55,
+      "score_indicatif": 51,
       "media_count": 2,
       "media": [
         "Anime News Network",
@@ -333,7 +340,7 @@
     {
       "trend_id": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
       "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
-      "score_indicatif": 54,
+      "score_indicatif": 50,
       "media_count": 2,
       "media": [
         "Anime News Network",
@@ -390,7 +397,7 @@
     {
       "trend_id": "https://www.animenewsnetwork.com/news/2026-12-23/isshiki-san-wants-to-know-about-love-anime-2nd-promo-video-previews-ending-theme-song-new-cast-/.245170",
       "title": "Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member",
-      "score_indicatif": 52,
+      "score_indicatif": 48,
       "media_count": 2,
       "media": [
         "Anime News Network",
@@ -447,7 +454,7 @@
     {
       "trend_id": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
       "title": "Reincarnated as a Sword Anime Gets 3rd Season",
-      "score_indicatif": 52,
+      "score_indicatif": 48,
       "media_count": 2,
       "media": [
         "Anime News Network",
@@ -504,7 +511,7 @@
     {
       "trend_id": "https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164",
       "title": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
-      "score_indicatif": 52,
+      "score_indicatif": 48,
       "media_count": 2,
       "media": [
         "Anime News Network",
