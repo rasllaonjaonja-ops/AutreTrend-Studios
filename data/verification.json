@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-25T06:11:52.150609+00:00",
+  "checked_at": "2026-12-25T13:56:26.819410+00:00",
   "checked_articles": 25,
-  "official_link_found": 1,
+  "official_link_found": 2,
   "errors": [],
   "checks": [
     {
@@ -183,6 +183,22 @@
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
+      "title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume",
+      "article_url": "https://myanimelist.net/news/75093902?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-25T12:12:17+00:00",
+      "official_evidence": [
+        {
+          "url": "https://promo.kadokawa.co.jp/mfbunkoj/rookie/18th-project/shibouyugi/",
+          "domain": "promo.kadokawa.co.jp",
+          "link_text": "https://promo.kadokawa.co.jp/mfbunkoj/rookie/18th-project/shibouyugi/",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        }
+      ],
+      "status": "lien de première partie repéré — contenu à contrôler",
+      "page_title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume - MyAnimeList.net"
+    },
+    {
       "title": "Mera × Death: The Strange Love Between Me and the Reaper Anime Releases New Trailer Featuring Theme Songs",
       "article_url": "https://crunchyroll.com/news/latest/2026/12/25/mera-death-the-strange-love-between-me-and-the-reaper-anime-trailer-3-theme-songs",
       "publisher": "Crunchyroll",
@@ -226,15 +242,6 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Medalist Anime Film's Full Trailer Unveils Tatsuya Kitani's Theme Song - News - Anime News Network"
-    },
-    {
-      "title": "That Time I Got Reincarnated as a Slime Season 4 Cour 3 and 4 Reveals Back-to-Back Broadcast, Clayman’s Revenge TV Anime Gets 1st Trailer",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/23/that-time-i-got-reincarnated-as-a-slime-season-4-cour-3-4-back-to-back-broadcast-clayman-s-revenge-tv-anime-1st-trailer",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-23T03:50:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     }
   ],
   "policy": "Le détecteur examine les liens HTML visibles vers une liste conservatrice de domaines de première partie, dont les portails KADOKAWA Animation japonais et international. ORICON / Japan Anime News est traité comme média professionnel de veille, pas comme source primaire officielle d'une annonce. L'absence de résultat ne prouve pas l'absence d'annonce officielle. Un lien repéré n'est jamais une validation automatique du fait : comparer séparément chaque date, format, studio, casting, nombre d'épisodes et territoire. Vérification humaine obligatoire."
