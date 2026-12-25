@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-24T22:59:41.388244+00:00",
-  "count": 6,
-  "rejected_count": 118,
+  "generated_at": "2026-12-25T06:11:52.150609+00:00",
+  "count": 7,
+  "rejected_count": 115,
   "rejected_sample": [
+    {
+      "title": "One Piece Vol. 116 Holds No. 1 | Japan Weekly Manga Ranking",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Mera × Death: The Strange Love Between Me and the Reaper Anime Releases New Trailer Featuring Theme Songs",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Manga 'Ninja to Koroshiya no Futarigurashi' Concludes Serialization",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Blue Box Season 2 Episode 37 Story & Preview Stills Released: My Boyfriend Is...",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
     {
       "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
       "reasons": [
@@ -10,14 +34,42 @@
       ]
     },
     {
+      "title": "Merry Christmas 2026 From Around the Anime World, Part I",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "The Apothecary Diaries: The Late Lady's Treasure Releases New Trailer Highlighting Parent-Child Bonds",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Seven Seas Entertainment Reveals New Manga, Light Novels and More in Licensing Event",
+      "reasons": [
+        "score éditorial inférieur à 45/100",
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Promise Me the Spotlight Anime Streams 1st Promo Video",
+      "reasons": [
+        "score éditorial inférieur à 45/100",
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
       "title": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP! Anime Adds 2 New Cast Members",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "'Ma no Mono-tachi wa Kuwadateru' Reveals Additional Cast, Staff, Teaser Promo for Spring 2027",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
@@ -153,70 +205,81 @@
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
-    },
-    {
-      "title": "North American Anime, Manga Releases, December 20-26",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "'Kikansha no Mahou wa Tokubetsu desu' Third Season in Production",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "I Was Sacrificed to a Vampire, But He Spoils Me Instead! Manga to End",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "'Gattai-shin Series' Announces Second Installment for 2027",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "Tsunomaki Watame Releases Nia Liston: The Merciless Maiden Anime Collab Song Music Video",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "Latair the Earth Short Anime Season 2 Slated for March 2027",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
     }
   ],
   "filter_policy": "Score minimum 45/100, actualité de moins de 7 jours, priorité aux sujets recoupés ou reliés à une source officielle. Les recaps/critiques et signaux isolés faibles sont écartés. Maximum 15 sujets.",
   "items": [
     {
+      "trend_id": "https://us.oricon-group.com/news/9687/",
+      "title": "Fall in Love, You False Angels Anime Sets April 2027 Premiere, Reveals Christmas Visual and New Voice Recordings",
+      "score_indicatif": 66,
+      "media_count": 3,
+      "media": [
+        "Anime News Network",
+        "Crunchyroll",
+        "ORICON / Japan Anime News"
+      ],
+      "articles": [
+        {
+          "title": "Fall in Love, You False Angels Anime Sets April 2027 Premiere, Reveals Christmas Visual and New Voice Recordings",
+          "title_language": "en",
+          "url": "https://us.oricon-group.com/news/9687/",
+          "source": "Japan Anime News – ORICON RSS",
+          "feed_sources": [
+            "Japan Anime News – ORICON RSS"
+          ]
+        },
+        {
+          "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – All Articles",
+            "Anime News Network – News"
+          ]
+        },
+        {
+          "title": "Fall in Love, You False Angels Anime Confirms April 2027 Premiere",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/24/fall-in-love-you-false-angels-anime-april-2027-premiere",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ],
+      "official_evidence": [],
+      "editorial_status": "plusieurs médias — confirmation officielle requise",
+      "human_review_required": true,
+      "publication_allowed": false,
+      "title_language": "en",
+      "source_excerpt": "The Fall in Love, You False Angels TV anime will begin airing in Japan in April 2027, with a Christmas visual and new voice recordings released.",
+      "social_posts": {
+        "language_ready": false,
+        "translation_required": true,
+        "translation_note": "Titre ou résumé non francophone : traduction humaine/IA requise avant publication.",
+        "facebook": "Fall in Love, You False Angels Anime Sets April 2027 Premiere, Reveals Christmas Visual and New Voice Recordings\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nQu'en pensez-vous ? Donnez votre avis en commentaire !\n\n#Anime #Manga #Fall #Love #You\nSources à consulter : Anime News Network, Crunchyroll, ORICON / Japan Anime News · recoupement officiel non établi\nhttps://us.oricon-group.com/news/9687/",
+        "instagram": "Fall in Love, You False Angels Anime Sets April 2027 Premiere, Reveals Christmas Visual and New Voice Recordings\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nEnregistrez ce post et partagez votre avis !\n\n#Anime #Manga #Fall #Love #You\nhttps://us.oricon-group.com/news/9687/",
+        "tiktok": "ACCROCHE : Fall in Love, You False Angels Anime Sets April 2027 Premiere, Reveals Christmas Visual and New Voice Recordings\n\nSCRIPT À LIRE : [RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nQUESTION : Vous en pensez quoi ?\n#Anime #Manga #Fall #Love #You",
+        "x": "Fall in Love, You False Angels Anime Sets April 2027 Premiere, Reveals Christmas Visual and New Voice Recordings — [RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE] #Anime #Manga #Fall #Love #You",
+        "threads": "On vient de repérer cette actualité : Fall in Love, You False Angels Anime Sets April 2027 Premiere, Reveals Christmas Visual and New Voice Recordings\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nVous suivez cette série ?",
+        "youtube": {
+          "title": "Fall in Love, You False Angels Anime Sets April 2027 Premiere, Reveals Christmas Visual and New",
+          "description": "[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nSources à consulter : Anime News Network, Crunchyroll, ORICON / Japan Anime News · recoupement officiel non établi\nhttps://us.oricon-group.com/news/9687/\n\n#Anime #Manga #Fall #Love #You"
+        },
+        "telegram": "📰 Fall in Love, You False Angels Anime Sets April 2027 Premiere, Reveals Christmas Visual and New Voice Recordings\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nSources à consulter : Anime News Network, Crunchyroll, ORICON / Japan Anime News · recoupement officiel non établi\nhttps://us.oricon-group.com/news/9687/",
+        "pinterest": {
+          "title": "Fall in Love, You False Angels Anime Sets April 2027 Premiere, Reveals Christmas Visual and New Voic",
+          "description": "[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n#Anime #Manga #Fall #Love #You\nhttps://us.oricon-group.com/news/9687/"
+        }
+      },
+      "draft_fr": "BRIEF ÉDITORIAL — BROUILLON À VALIDER\n\nSujet : Fall in Love, You False Angels Anime Sets April 2027 Premiere, Reveals Christmas Visual and New Voice Recordings\nExtrait RSS : The Fall in Love, You False Angels TV anime will begin airing in Japan in April 2027, with a Christmas visual and new voice recordings released.\n\nÉtat : plusieurs médias — confirmation officielle requise\nSources médias : Anime News Network, Crunchyroll, ORICON / Japan Anime News\nTitre ou résumé non francophone : traduction humaine/IA requise avant publication.\nNe pas publier avant contrôle des faits et de la traduction."
+    },
+    {
       "trend_id": "https://us.oricon-group.com/news/9682/",
       "title": "Medalist Anime Film Reveals Main Trailer and Key Visual, With Theme Song by Tatsuya Kitani",
-      "score_indicatif": 63,
+      "score_indicatif": 60,
       "media_count": 3,
       "media": [
         "Anime News Network",
@@ -248,7 +311,6 @@
           "url": "https://www.animenewsnetwork.com/news/2026-12-23/medalist-anime-film-full-trailer-unveils-tatsuya-kitani-theme-song/.245161",
           "source": "Anime News Network – News",
           "feed_sources": [
-            "Anime News Network – All Articles",
             "Anime News Network – News"
           ]
         }
@@ -281,9 +343,9 @@
       "draft_fr": "BRIEF ÉDITORIAL — BROUILLON À VALIDER\n\nSujet : Medalist Anime Film Reveals Main Trailer and Key Visual, With Theme Song by Tatsuya Kitani\nExtrait RSS : The Medalist anime film reveals its main trailer, key visual and theme song by Tatsuya Kitani ahead of its February 19, 2027 release in Japan.\n\nÉtat : plusieurs médias — confirmation officielle requise\nSources médias : Anime News Network, Crunchyroll, ORICON / Japan Anime News\nTitre ou résumé non francophone : traduction humaine/IA requise avant publication.\nNe pas publier avant contrôle des faits et de la traduction."
     },
     {
-      "trend_id": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
-      "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
-      "score_indicatif": 51,
+      "trend_id": "https://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210",
+      "title": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose",
+      "score_indicatif": 58,
       "media_count": 2,
       "media": [
         "Anime News Network",
@@ -291,9 +353,9 @@
       ],
       "articles": [
         {
-          "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
+          "title": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose",
           "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210",
           "source": "Anime News Network – News",
           "feed_sources": [
             "Anime News Network – All Articles",
@@ -301,9 +363,9 @@
           ]
         },
         {
-          "title": "Fall in Love, You False Angels Anime Confirms April 2027 Premiere",
+          "title": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose as Hina Alucard",
           "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/24/fall-in-love-you-false-angels-anime-april-2027-premiere",
+          "url": "https://crunchyroll.com/news/latest/2026/12/25/otaku-vampires-love-bite-anime-kana-ichinose-hina-alucard-cast",
           "source": "Crunchyroll News – RSS",
           "feed_sources": [
             "Crunchyroll News – RSS"
@@ -315,32 +377,32 @@
       "human_review_required": true,
       "publication_allowed": false,
       "title_language": "en",
-      "source_excerpt": "New Christmas visual for anime also unveiled",
+      "source_excerpt": "Ichinose plays protagonist Hina Arukado",
       "social_posts": {
         "language_ready": false,
         "translation_required": true,
         "translation_note": "Titre ou résumé non francophone : traduction humaine/IA requise avant publication.",
-        "facebook": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nQu'en pensez-vous ? Donnez votre avis en commentaire !\n\n#Anime #Manga #Fall #Love #You\nSources à consulter : Anime News Network, Crunchyroll · recoupement officiel non établi\nhttps://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
-        "instagram": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nEnregistrez ce post et partagez votre avis !\n\n#Anime #Manga #Fall #Love #You\nhttps://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
-        "tiktok": "ACCROCHE : 'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut\n\nSCRIPT À LIRE : [RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nQUESTION : Vous en pensez quoi ?\n#Anime #Manga #Fall #Love #You",
-        "x": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut — [RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE] #Anime #Manga #Fall #Love #You",
-        "threads": "On vient de repérer cette actualité : 'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nVous suivez cette série ?",
+        "facebook": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nQu'en pensez-vous ? Donnez votre avis en commentaire !\n\n#Anime #Manga #Otaku #Vampire #Love\nSources à consulter : Anime News Network, Crunchyroll · recoupement officiel non établi\nhttps://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210",
+        "instagram": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nEnregistrez ce post et partagez votre avis !\n\n#Anime #Manga #Otaku #Vampire #Love\nhttps://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210",
+        "tiktok": "ACCROCHE : Otaku Vampire's Love Bite Anime Casts Kana Ichinose\n\nSCRIPT À LIRE : [RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nQUESTION : Vous en pensez quoi ?\n#Anime #Manga #Otaku #Vampire #Love",
+        "x": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose — [RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE] #Anime #Manga #Otaku #Vampire #Love",
+        "threads": "On vient de repérer cette actualité : Otaku Vampire's Love Bite Anime Casts Kana Ichinose\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nVous suivez cette série ?",
         "youtube": {
-          "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
-          "description": "[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nSources à consulter : Anime News Network, Crunchyroll · recoupement officiel non établi\nhttps://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192\n\n#Anime #Manga #Fall #Love #You"
+          "title": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose",
+          "description": "[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nSources à consulter : Anime News Network, Crunchyroll · recoupement officiel non établi\nhttps://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210\n\n#Anime #Manga #Otaku #Vampire #Love"
         },
-        "telegram": "📰 'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nSources à consulter : Anime News Network, Crunchyroll · recoupement officiel non établi\nhttps://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
+        "telegram": "📰 Otaku Vampire's Love Bite Anime Casts Kana Ichinose\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nSources à consulter : Anime News Network, Crunchyroll · recoupement officiel non établi\nhttps://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210",
         "pinterest": {
-          "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
-          "description": "[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n#Anime #Manga #Fall #Love #You\nhttps://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192"
+          "title": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose",
+          "description": "[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n#Anime #Manga #Otaku #Vampire #Love\nhttps://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210"
         }
       },
-      "draft_fr": "BRIEF ÉDITORIAL — BROUILLON À VALIDER\n\nSujet : 'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut\nExtrait RSS : New Christmas visual for anime also unveiled\n\nÉtat : plusieurs médias — confirmation officielle requise\nSources médias : Anime News Network, Crunchyroll\nTitre ou résumé non francophone : traduction humaine/IA requise avant publication.\nNe pas publier avant contrôle des faits et de la traduction."
+      "draft_fr": "BRIEF ÉDITORIAL — BROUILLON À VALIDER\n\nSujet : Otaku Vampire's Love Bite Anime Casts Kana Ichinose\nExtrait RSS : Ichinose plays protagonist Hina Arukado\n\nÉtat : plusieurs médias — confirmation officielle requise\nSources médias : Anime News Network, Crunchyroll\nTitre ou résumé non francophone : traduction humaine/IA requise avant publication.\nNe pas publier avant contrôle des faits et de la traduction."
     },
     {
       "trend_id": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
       "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
-      "score_indicatif": 50,
+      "score_indicatif": 47,
       "media_count": 2,
       "media": [
         "Anime News Network",
@@ -397,7 +459,7 @@
     {
       "trend_id": "https://www.animenewsnetwork.com/news/2026-12-23/isshiki-san-wants-to-know-about-love-anime-2nd-promo-video-previews-ending-theme-song-new-cast-/.245170",
       "title": "Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member",
-      "score_indicatif": 48,
+      "score_indicatif": 45,
       "media_count": 2,
       "media": [
         "Anime News Network",
@@ -454,7 +516,7 @@
     {
       "trend_id": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
       "title": "Reincarnated as a Sword Anime Gets 3rd Season",
-      "score_indicatif": 48,
+      "score_indicatif": 45,
       "media_count": 2,
       "media": [
         "Anime News Network",
@@ -511,7 +573,7 @@
     {
       "trend_id": "https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164",
       "title": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
-      "score_indicatif": 48,
+      "score_indicatif": 45,
       "media_count": 2,
       "media": [
         "Anime News Network",
