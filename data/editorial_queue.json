@@ -1,8 +1,14 @@
 {
-  "generated_at": "2026-12-25T22:59:36.128794+00:00",
-  "count": 5,
-  "rejected_count": 119,
+  "generated_at": "2026-12-26T06:00:19.037026+00:00",
+  "count": 4,
+  "rejected_count": 120,
   "rejected_sample": [
+    {
+      "title": "Ghost Meets Gal! Season 2 Anime Announced for 2027",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
     {
       "title": "Merry Christmas 2026 From Around the Anime World, Part V",
       "reasons": [
@@ -10,7 +16,19 @@
       ]
     },
     {
+      "title": "Spira Spica Shares My Dress-Up Darling Season 2 Anime Opening Song Collab Music Video",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
       "title": "Sometimes Even Reality Is a Lie! Anime Reveals Teaser Visual",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Are You a Jirai Girl, Chihara-san? Anime Music Project Releases 6th Music Video \"Sayonara Princess\"",
       "reasons": [
         "source unique sans lien officiel repéré"
       ]
@@ -24,19 +42,28 @@
     {
       "title": "A Certain Scientific Railgun Gun Season 4 Anime Reveals Official Title in Special Video",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "The Vermilion Mask Anime Shares Collaboration Music Video",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume",
+      "reasons": [
+        "score éditorial inférieur à 45/100"
       ]
     },
     {
@@ -75,14 +102,14 @@
       ]
     },
     {
-      "title": "The Cat and the Dragon Season 2 Anime Releases New Key Visual",
+      "title": "Promise Me the Spotlight Anime Takes Center Stage in New Trailer",
       "reasons": [
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
-      "title": "Promise Me the Spotlight Anime Takes Center Stage in New Trailer",
+      "title": "The Cat and the Dragon Season 2 Anime Releases New Key Visual",
       "reasons": [
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
@@ -137,14 +164,14 @@
       ]
     },
     {
-      "title": "Chiikawa Anime to Resume New Episodes on January 5, 2027; New Year's Episode Stills Revealed",
+      "title": "Blue Box Season 2 Episode 37 Story & Preview Stills Released: My Boyfriend Is...",
       "reasons": [
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
-      "title": "Blue Box Season 2 Episode 37 Story & Preview Stills Released: My Boyfriend Is...",
+      "title": "Chiikawa Anime to Resume New Episodes on January 5, 2027; New Year's Episode Stills Revealed",
       "reasons": [
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
@@ -174,95 +201,14 @@
       "reasons": [
         "score éditorial inférieur à 45/100"
       ]
-    },
-    {
-      "title": "The Apothecary Diaries: The Late Lady's Treasure Releases New Trailer Highlighting Parent-Child Bonds",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "McDonald's Japan to Launch Second Wave of Its Demon Slayer: Kimetsu no Yaiba Collaboration With Six Menu Items on January 6",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "Seven Seas Entertainment Reveals New Manga, Light Novels and More in Licensing Event",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "Promise Me the Spotlight Anime Streams 1st Promo Video",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
     }
   ],
   "filter_policy": "Score minimum 45/100, actualité de moins de 7 jours, priorité aux sujets recoupés ou reliés à une source officielle. Les recaps/critiques et signaux isolés faibles sont écartés. Maximum 15 sujets.",
   "items": [
     {
-      "trend_id": "https://myanimelist.net/news/75093902?_location=rss",
-      "title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume",
-      "score_indicatif": 45,
-      "media_count": 1,
-      "media": [
-        "MyAnimeList"
-      ],
-      "articles": [
-        {
-          "title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume",
-          "title_language": "en",
-          "url": "https://myanimelist.net/news/75093902?_location=rss",
-          "source": "MyAnimeList News – RSS",
-          "feed_sources": [
-            "MyAnimeList News – RSS"
-          ]
-        }
-      ],
-      "official_evidence": [
-        {
-          "url": "https://promo.kadokawa.co.jp/mfbunkoj/rookie/18th-project/shibouyugi/",
-          "domain": "promo.kadokawa.co.jp",
-          "link_text": "https://promo.kadokawa.co.jp/mfbunkoj/rookie/18th-project/shibouyugi/",
-          "evidence_type": "lien externe vers un domaine de première partie répertorié"
-        }
-      ],
-      "editorial_status": "lien officiel repéré — détails à relire",
-      "human_review_required": true,
-      "publication_allowed": false,
-      "title_language": "en",
-      "source_excerpt": "Yuushi Ukai's Shibou Yuugi de Meshi wo Kuu. (Playing Death Games to Put Food on the Table) light novel ended its main story with 11th volume on Friday. Ukai began penning the action suspense novel under the MF Bunko J imprint with illustrations by Necometal in November 2022. Kadokawa published the tenth volume on June 25. Monthly Comp Ace began serializing a manga adaptation by Banzai Kotobuki Daienkai in April 2023. Kadokawa released the sixth volume on July 23. Yen Press licensed the ligh...",
-      "social_posts": {
-        "language_ready": false,
-        "translation_required": true,
-        "translation_note": "Titre ou résumé non francophone : traduction humaine/IA requise avant publication.",
-        "facebook": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nQu'en pensez-vous ? Donnez votre avis en commentaire !\n\n#Anime #Manga #Light #Novel #Shibou\nSources à consulter : MyAnimeList · lien officiel repéré, détails à comparer\nhttps://myanimelist.net/news/75093902?_location=rss",
-        "instagram": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nEnregistrez ce post et partagez votre avis !\n\n#Anime #Manga #Light #Novel #Shibou\nhttps://myanimelist.net/news/75093902?_location=rss",
-        "tiktok": "ACCROCHE : Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume\n\nSCRIPT À LIRE : [RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nQUESTION : Vous en pensez quoi ?\n#Anime #Manga #Light #Novel #Shibou",
-        "x": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume — [RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE] #Anime #Manga #Light #Novel #Shibou",
-        "threads": "On vient de repérer cette actualité : Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nVous suivez cette série ?",
-        "youtube": {
-          "title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume",
-          "description": "[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nSources à consulter : MyAnimeList · lien officiel repéré, détails à comparer\nhttps://myanimelist.net/news/75093902?_location=rss\n\n#Anime #Manga #Light #Novel #Shibou"
-        },
-        "telegram": "📰 Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nSources à consulter : MyAnimeList · lien officiel repéré, détails à comparer\nhttps://myanimelist.net/news/75093902?_location=rss",
-        "pinterest": {
-          "title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume",
-          "description": "[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n#Anime #Manga #Light #Novel #Shibou\nhttps://myanimelist.net/news/75093902?_location=rss"
-        }
-      },
-      "draft_fr": "BRIEF ÉDITORIAL — BROUILLON À VALIDER\n\nSujet : Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume\nExtrait RSS : Yuushi Ukai's Shibou Yuugi de Meshi wo Kuu. (Playing Death Games to Put Food on the Table) light novel ended its main story with 11th volume on Friday. Ukai began penning the action suspense novel under the MF Bunko J imprint with illustrations by Necometal in November 2022. Kadokawa published the tenth volume on June 25. Monthly Comp Ace began serializing a manga adaptation by Banzai Kotobuki Daienkai in April 2023. Kadokawa released the sixth volume on July 23. Yen Press licensed the ligh...\n\nÉtat : lien officiel repéré — détails à relire\nSources médias : MyAnimeList\nTitre ou résumé non francophone : traduction humaine/IA requise avant publication.\nNe pas publier avant contrôle des faits et de la traduction."
-    },
-    {
       "trend_id": "https://us.oricon-group.com/news/9687/",
       "title": "Fall in Love, You False Angels Anime Sets April 2027 Premiere, Reveals Christmas Visual and New Voice Recordings",
-      "score_indicatif": 59,
+      "score_indicatif": 56,
       "media_count": 3,
       "media": [
         "Anime News Network",
@@ -329,7 +275,7 @@
     {
       "trend_id": "https://us.oricon-group.com/news/9682/",
       "title": "Medalist Anime Film Reveals Main Trailer and Key Visual, With Theme Song by Tatsuya Kitani",
-      "score_indicatif": 53,
+      "score_indicatif": 50,
       "media_count": 3,
       "media": [
         "Anime News Network",
@@ -395,7 +341,7 @@
     {
       "trend_id": "https://crunchyroll.com/news/latest/2026/12/25/firefly-wedding-season-2-anime-announced-for-2027",
       "title": "Firefly Wedding Season 2 Anime Announced for 2027",
-      "score_indicatif": 61,
+      "score_indicatif": 58,
       "media_count": 2,
       "media": [
         "Anime News Network",
@@ -452,7 +398,7 @@
     {
       "trend_id": "https://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210",
       "title": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose",
-      "score_indicatif": 51,
+      "score_indicatif": 48,
       "media_count": 2,
       "media": [
         "Anime News Network",
