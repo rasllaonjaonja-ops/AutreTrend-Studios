@@ -1,8 +1,26 @@
 {
-  "generated_at": "2026-12-26T06:00:19.037026+00:00",
+  "generated_at": "2026-12-26T13:15:04.592042+00:00",
   "count": 4,
   "rejected_count": 120,
   "rejected_sample": [
+    {
+      "title": "MURCIÉLAGO Anime Introduces Hinako Tozakura in New Character Trailer",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "The Vermilion Mask Anime Shares First Cour Finale Illustration",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "'Kidou Senshi Gundam RG: XARX-ZERO' Reveals Additional Cast, Second Promo",
+      "reasons": [
+        "source unique sans lien officiel repéré"
+      ]
+    },
     {
       "title": "Ghost Meets Gal! Season 2 Anime Announced for 2027",
       "reasons": [
@@ -16,26 +34,30 @@
       ]
     },
     {
-      "title": "Spira Spica Shares My Dress-Up Darling Season 2 Anime Opening Song Collab Music Video",
+      "title": "Sometimes Even Reality Is a Lie! Anime Reveals Teaser Visual",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
-      "title": "Sometimes Even Reality Is a Lie! Anime Reveals Teaser Visual",
+      "title": "Spira Spica Shares My Dress-Up Darling Season 2 Anime Opening Song Collab Music Video",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "Are You a Jirai Girl, Chihara-san? Anime Music Project Releases 6th Music Video \"Sayonara Princess\"",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
       "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
       "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
@@ -63,7 +85,8 @@
     {
       "title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume",
       "reasons": [
-        "score éditorial inférieur à 45/100"
+        "score éditorial inférieur à 45/100",
+        "source unique sans lien officiel repéré"
       ]
     },
     {
@@ -102,14 +125,14 @@
       ]
     },
     {
-      "title": "Promise Me the Spotlight Anime Takes Center Stage in New Trailer",
+      "title": "The Cat and the Dragon Season 2 Anime Releases New Key Visual",
       "reasons": [
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
-      "title": "The Cat and the Dragon Season 2 Anime Releases New Key Visual",
+      "title": "Promise Me the Spotlight Anime Takes Center Stage in New Trailer",
       "reasons": [
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
@@ -183,24 +206,6 @@
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
-    },
-    {
-      "title": "Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member",
-      "reasons": [
-        "score éditorial inférieur à 45/100"
-      ]
-    },
-    {
-      "title": "Reincarnated as a Sword Anime Gets 3rd Season",
-      "reasons": [
-        "score éditorial inférieur à 45/100"
-      ]
-    },
-    {
-      "title": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
-      "reasons": [
-        "score éditorial inférieur à 45/100"
-      ]
     }
   ],
   "filter_policy": "Score minimum 45/100, actualité de moins de 7 jours, priorité aux sujets recoupés ou reliés à une source officielle. Les recaps/critiques et signaux isolés faibles sont écartés. Maximum 15 sujets.",
@@ -208,7 +213,7 @@
     {
       "trend_id": "https://us.oricon-group.com/news/9687/",
       "title": "Fall in Love, You False Angels Anime Sets April 2027 Premiere, Reveals Christmas Visual and New Voice Recordings",
-      "score_indicatif": 56,
+      "score_indicatif": 53,
       "media_count": 3,
       "media": [
         "Anime News Network",
@@ -275,7 +280,7 @@
     {
       "trend_id": "https://us.oricon-group.com/news/9682/",
       "title": "Medalist Anime Film Reveals Main Trailer and Key Visual, With Theme Song by Tatsuya Kitani",
-      "score_indicatif": 50,
+      "score_indicatif": 47,
       "media_count": 3,
       "media": [
         "Anime News Network",
@@ -341,7 +346,7 @@
     {
       "trend_id": "https://crunchyroll.com/news/latest/2026/12/25/firefly-wedding-season-2-anime-announced-for-2027",
       "title": "Firefly Wedding Season 2 Anime Announced for 2027",
-      "score_indicatif": 58,
+      "score_indicatif": 55,
       "media_count": 2,
       "media": [
         "Anime News Network",
@@ -398,7 +403,7 @@
     {
       "trend_id": "https://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210",
       "title": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose",
-      "score_indicatif": 48,
+      "score_indicatif": 45,
       "media_count": 2,
       "media": [
         "Anime News Network",
