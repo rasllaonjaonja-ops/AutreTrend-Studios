@@ -1,9 +1,18 @@
 {
-  "checked_at": "2026-12-27T05:52:41.490844+00:00",
+  "checked_at": "2026-12-27T13:26:50.881382+00:00",
   "checked_articles": 25,
-  "official_link_found": 2,
+  "official_link_found": 1,
   "errors": [],
   "checks": [
+    {
+      "title": "Additional Cast for 'Spirit Circle' Announced",
+      "article_url": "https://myanimelist.net/news/75101386?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-27T12:21:31+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Additional Cast for 'Spirit Circle' Announced - MyAnimeList.net"
+    },
     {
       "title": "'Tensei shitara Ken deshita' Third Season in Production",
       "article_url": "https://myanimelist.net/news/75084686?_location=rss",
@@ -50,22 +59,6 @@
       "page_title": "Spin-off Manga 'Chou Kaguya Meshi!' Gets Anime Adaptation - MyAnimeList.net"
     },
     {
-      "title": "Webtoon 'Not Your Typical Reincarnation Story' Gets TV Anime",
-      "article_url": "https://myanimelist.net/news/75080522?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-12-22T10:29:20+00:00",
-      "official_evidence": [
-        {
-          "url": "https://c2-localize.kadokawa.co.jp/product/series/yokuaru/",
-          "domain": "c2-localize.kadokawa.co.jp",
-          "link_text": "published",
-          "evidence_type": "lien externe vers un domaine de première partie répertorié"
-        }
-      ],
-      "status": "lien de première partie repéré — contenu à contrôler",
-      "page_title": "Webtoon 'Not Your Typical Reincarnation Story' Gets TV Anime - MyAnimeList.net"
-    },
-    {
       "title": "Cosmic Princess Kaguya! Anime Film Announces Spinoff Anime Adaptation, Live Concert and More",
       "article_url": "https://crunchyroll.com/news/latest/2026/12/26/cosmic-princess-kaguya-spinoff-anime-adaptation-live-concert-and-more",
       "publisher": "Crunchyroll",
@@ -73,6 +66,15 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
+      "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
+      "article_url": "https://myanimelist.net/news/75101074?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-27T09:27:32+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere - MyAnimeList.net"
     },
     {
       "title": "MURCIÉLAGO Anime Introduces Hinako Tozakura in New Character Trailer",
@@ -233,15 +235,6 @@
       ],
       "status": "lien de première partie repéré — contenu à contrôler",
       "page_title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume - MyAnimeList.net"
-    },
-    {
-      "title": "Mera × Death: The Strange Love Between Me and the Reaper Anime Releases New Trailer Featuring Theme Songs",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/25/mera-death-the-strange-love-between-me-and-the-reaper-anime-trailer-3-theme-songs",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-25T01:01:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     }
   ],
   "policy": "Le détecteur examine les liens HTML visibles vers une liste conservatrice de domaines de première partie, dont les portails KADOKAWA Animation japonais et international. ORICON / Japan Anime News est traité comme média professionnel de veille, pas comme source primaire officielle d'une annonce. L'absence de résultat ne prouve pas l'absence d'annonce officielle. Un lien repéré n'est jamais une validation automatique du fait : comparer séparément chaque date, format, studio, casting, nombre d'épisodes et territoire. Vérification humaine obligatoire."
