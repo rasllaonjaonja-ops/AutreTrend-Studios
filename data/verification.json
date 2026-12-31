@@ -1,9 +1,18 @@
 {
-  "checked_at": "2026-12-31T06:33:16.164732+00:00",
+  "checked_at": "2026-12-31T19:55:10.101077+00:00",
   "checked_articles": 25,
-  "official_link_found": 1,
+  "official_link_found": 0,
   "errors": [],
   "checks": [
+    {
+      "title": "'Monogatari Series: Off & Monster Season' New Episode 'Yoimonogatari: Mayoi Snail' in Production",
+      "article_url": "https://myanimelist.net/news/75116406?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-31T13:00:03+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "'Monogatari Series: Off & Monster Season' New Episode 'Yoimonogatari: Mayoi Snail' in Production - MyAnimeList.net"
+    },
     {
       "title": "'Psyren' Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027",
       "article_url": "https://myanimelist.net/news/75105820?_location=rss",
@@ -86,6 +95,15 @@
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
+      "title": "Jack-of-All-Trades, Party of None Season 2 Anime Premieres in July 2027",
+      "article_url": "https://crunchyroll.com/news/latest/2026/12/31/jack-of-all-trades-party-of-none-season-2-anime-july-2027-premiere",
+      "publisher": "Crunchyroll",
+      "published_at": "2026-12-31T16:13:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
       "title": "'Ruri Dragon' Reveals Lead Cast, Main Staff, Teaser Promo, Fall 2027 Premiere",
       "article_url": "https://myanimelist.net/news/75105070?_location=rss",
       "publisher": "MyAnimeList",
@@ -149,6 +167,15 @@
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
+      "title": "Monogatari Off & Monster Season Anime Gets New 'Yoimonogatari' Episode",
+      "article_url": "https://www.animenewsnetwork.com/news/2026-12-31/monogatari-off-and-monster-season-anime-gets-new-yoimonogatari-episode/.245351",
+      "publisher": "Anime News Network",
+      "published_at": "2026-12-31T13:00:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Monogatari Off & Monster Season Anime Gets New 'Yoimonogatari' Episode - News - Anime News Network"
+    },
+    {
       "title": "Black Clover Final Season Anime Production Announced",
       "article_url": "https://crunchyroll.com/news/latest/2026/12/26/black-clover-final-season-production-announced",
       "publisher": "Crunchyroll",
@@ -194,31 +221,6 @@
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
-      "title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume",
-      "article_url": "https://myanimelist.net/news/75093902?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-12-25T12:12:17+00:00",
-      "official_evidence": [
-        {
-          "url": "https://promo.kadokawa.co.jp/mfbunkoj/rookie/18th-project/shibouyugi/",
-          "domain": "promo.kadokawa.co.jp",
-          "link_text": "https://promo.kadokawa.co.jp/mfbunkoj/rookie/18th-project/shibouyugi/",
-          "evidence_type": "lien externe vers un domaine de première partie répertorié"
-        }
-      ],
-      "status": "lien de première partie repéré — contenu à contrôler",
-      "page_title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume - MyAnimeList.net"
-    },
-    {
-      "title": "Mera × Death: The Strange Love Between Me and the Reaper Anime Releases New Trailer Featuring Theme Songs",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/25/mera-death-the-strange-love-between-me-and-the-reaper-anime-trailer-3-theme-songs",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-25T01:01:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
       "title": "Chainsaw Man: Assassins Arc TV Anime to Air in Summer 2027, New Cast and Trailer Revealed",
       "article_url": "https://us.oricon-group.com/news/9662/",
       "publisher": "ORICON / Japan Anime News",
@@ -226,15 +228,6 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Chainsaw Man: Assassins Arc TV Anime to Air in Summer 2027, New Cast and Trailer Revealed | Japan Anime News powered by ORICON NEWS"
-    },
-    {
-      "title": "North American Anime, Manga Releases, December 27-January 2",
-      "article_url": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
-      "publisher": "Anime News Network",
-      "published_at": "2026-12-30T22:00:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "North American Anime, Manga Releases, December 27-January 2 - News [2026-12-30] - Anime News Network"
     }
   ],
   "policy": "Le détecteur examine les liens HTML visibles vers une liste conservatrice de domaines de première partie, dont les portails KADOKAWA Animation japonais et international. ORICON / Japan Anime News est traité comme média professionnel de veille, pas comme source primaire officielle d'une annonce. L'absence de résultat ne prouve pas l'absence d'annonce officielle. Un lien repéré n'est jamais une validation automatique du fait : comparer séparément chaque date, format, studio, casting, nombre d'épisodes et territoire. Vérification humaine obligatoire."
