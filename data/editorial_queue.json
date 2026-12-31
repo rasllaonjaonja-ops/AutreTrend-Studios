@@ -1,17 +1,38 @@
 {
-  "generated_at": "2026-12-30T19:37:48.440181+00:00",
-  "count": 1,
-  "rejected_count": 122,
+  "generated_at": "2026-12-31T06:33:16.164732+00:00",
+  "count": 0,
+  "rejected_count": 123,
   "rejected_sample": [
     {
-      "title": "OMORI Manga Switches to Bimonthly Serialization",
+      "title": "North American Anime, Manga Releases, December 27-January 2",
       "reasons": [
         "source unique sans lien officiel repéré"
       ]
     },
     {
+      "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
+      "reasons": [
+        "score éditorial inférieur à 45/100",
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs",
+      "reasons": [
+        "score éditorial inférieur à 45/100"
+      ]
+    },
+    {
       "title": "Rent-A-Girlfriend Season 5 Anime Series Review",
       "reasons": [
+        "score éditorial inférieur à 45/100",
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "OMORI Manga Switches to Bimonthly Serialization",
+      "reasons": [
+        "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
@@ -72,6 +93,12 @@
       ]
     },
     {
+      "title": "New 'Gridman' Anime Project Announced",
+      "reasons": [
+        "score éditorial inférieur à 45/100"
+      ]
+    },
+    {
       "title": "Piero Karasu, Shimazu's The Saint Teacher's Witchcraft Is Progressive! Manga Ends",
       "reasons": [
         "score éditorial inférieur à 45/100",
@@ -79,20 +106,7 @@
       ]
     },
     {
-      "title": "New 'Gridman' Anime Project Announced",
-      "reasons": [
-        "score éditorial inférieur à 45/100"
-      ]
-    },
-    {
       "title": "Kou Fumimura's Manga Lover Manga Ends",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "Chihiro Orihi, Mushihara's Jūji Tonbo wa Sora o Tobanai Manga Ends",
       "reasons": [
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
@@ -106,14 +120,27 @@
       ]
     },
     {
-      "title": "Let Me Listen to Your Heartbeat Manga Ends",
+      "title": "Chihiro Orihi, Mushihara's Jūji Tonbo wa Sora o Tobanai Manga Ends",
       "reasons": [
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     },
     {
+      "title": "'Black Clover' Final Season in Production",
+      "reasons": [
+        "score éditorial inférieur à 45/100"
+      ]
+    },
+    {
       "title": "Before You Go Extinct Manga Duo Launch New Manga",
+      "reasons": [
+        "score éditorial inférieur à 45/100",
+        "source unique sans lien officiel repéré"
+      ]
+    },
+    {
+      "title": "Let Me Listen to Your Heartbeat Manga Ends",
       "reasons": [
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
@@ -169,14 +196,6 @@
       ]
     },
     {
-      "title": "Year in Review: Our Favorite Anime, Donghua, Moments & More From 2026",
-      "reasons": [
-        "format critique/recap écarté du flux prioritaire",
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
       "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
       "reasons": [
         "score éditorial inférieur à 45/100",
@@ -184,92 +203,15 @@
       ]
     },
     {
-      "title": "'Black Clover' Final Season in Production",
+      "title": "Year in Review: Our Favorite Anime, Donghua, Moments & More From 2026",
       "reasons": [
-        "score éditorial inférieur à 45/100"
-      ]
-    },
-    {
-      "title": "'Psyren' Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
-      "reasons": [
-        "score éditorial inférieur à 45/100",
-        "source unique sans lien officiel repéré"
-      ]
-    },
-    {
-      "title": "'Ippon' Again! Creator Yu Muraoka Launches Lacrosse Manga",
-      "reasons": [
+        "format critique/recap écarté du flux prioritaire",
         "score éditorial inférieur à 45/100",
         "source unique sans lien officiel repéré"
       ]
     }
   ],
   "filter_policy": "Score minimum 45/100, actualité de moins de 7 jours, priorité aux sujets recoupés ou reliés à une source officielle. Les recaps/critiques et signaux isolés faibles sont écartés. Maximum 15 sujets.",
-  "items": [
-    {
-      "trend_id": "https://crunchyroll.com/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-anime-trailer-cast-theme-songs",
-      "title": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs",
-      "score_indicatif": 47,
-      "media_count": 2,
-      "media": [
-        "Anime News Network",
-        "Crunchyroll"
-      ],
-      "articles": [
-        {
-          "title": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-anime-trailer-cast-theme-songs",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        },
-        {
-          "title": "Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ],
-      "official_evidence": [],
-      "editorial_status": "plusieurs médias — confirmation officielle requise",
-      "human_review_required": true,
-      "publication_allowed": false,
-      "title_language": "en",
-      "source_excerpt": "Second cour begins on January 5",
-      "social_posts": {
-        "language_ready": false,
-        "translation_required": true,
-        "translation_note": "Titre ou résumé non francophone : traduction humaine/IA requise avant publication.",
-        "facebook": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nQu'en pensez-vous ? Donnez votre avis en commentaire !\n\n#Anime #Manga #Nia #Liston #Merciless\nSources à consulter : Anime News Network, Crunchyroll · recoupement officiel non établi\nhttps://crunchyroll.com/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-anime-trailer-cast-theme-songs",
-        "instagram": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nEnregistrez ce post et partagez votre avis !\n\n#Anime #Manga #Nia #Liston #Merciless\nhttps://crunchyroll.com/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-anime-trailer-cast-theme-songs",
-        "tiktok": "ACCROCHE : Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs\n\nSCRIPT À LIRE : [RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nQUESTION : Vous en pensez quoi ?\n#Anime #Manga #Nia #Liston #Merciless",
-        "x": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs — [RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE] #Anime #Manga #Nia #Liston #Merciless",
-        "threads": "On vient de repérer cette actualité : Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nVous suivez cette série ?",
-        "youtube": {
-          "title": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme So",
-          "description": "[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nSources à consulter : Anime News Network, Crunchyroll · recoupement officiel non établi\nhttps://crunchyroll.com/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-anime-trailer-cast-theme-songs\n\n#Anime #Manga #Nia #Liston #Merciless"
-        },
-        "telegram": "📰 Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs\n\n[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n\nSources à consulter : Anime News Network, Crunchyroll · recoupement officiel non établi\nhttps://crunchyroll.com/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-anime-trailer-cast-theme-songs",
-        "pinterest": {
-          "title": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs",
-          "description": "[RÉSUMÉ EN FRANÇAIS À PRODUIRE APRÈS TRADUCTION ET CONTRÔLE]\n#Anime #Manga #Nia #Liston #Merciless\nhttps://crunchyroll.com/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-anime-trailer-cast-theme-songs"
-        }
-      },
-      "draft_fr": "BRIEF ÉDITORIAL — BROUILLON À VALIDER\n\nSujet : Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs\nExtrait RSS : Second cour begins on January 5\n\nÉtat : plusieurs médias — confirmation officielle requise\nSources médias : Anime News Network, Crunchyroll\nTitre ou résumé non francophone : traduction humaine/IA requise avant publication.\nNe pas publier avant contrôle des faits et de la traduction."
-    }
-  ],
+  "items": [],
   "notice": "Déclinaisons sociales automatiques à partir des titres et extraits RSS. Pour les contenus non francophones, traduction requise. Contrôle humain obligatoire avant publication."
 }
