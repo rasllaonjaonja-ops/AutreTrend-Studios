@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:01:48.581563+00:00",
+  "updated_at": "2027-01-01T19:55:59.783610+00:00",
   "source_count": 6,
   "sources": [
     "Anime News Network – News",
@@ -36,12 +36,12 @@
       "unique_items": 20
     },
     "Japan Anime News – ORICON RSS": {
-      "entries_found": 40,
-      "accepted_items": 40,
-      "unique_items": 40
+      "entries_found": 39,
+      "accepted_items": 39,
+      "unique_items": 39
     }
   },
-  "item_count": 188,
+  "item_count": 196,
   "items": [
     {
       "id": "https://myanimelist.net/news/75116406?_location=rss",
@@ -177,44 +177,6 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/25/sometimes-even-reality-is-a-lie-anime-teaser-visual",
-      "title": "Sometimes Even Reality Is a Lie! Anime Reveals Teaser Visual",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://crunchyroll.com/news/latest/2026/12/25/sometimes-even-reality-is-a-lie-anime-teaser-visual",
-      "summary": "Adaptation based on manga by Niichi will broadcast in Japan in 2027",
-      "published_at": "2026-12-25T15:06:00+00:00",
-      "source": "Crunchyroll News – RSS",
-      "publisher": "Crunchyroll",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 28,
-      "verification": "à vérifier",
-      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/25/sometimes-even-reality-is-a-lie-anime-teaser-visual",
-      "feed_sources": [
-        "Crunchyroll News – RSS"
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/25/firefly-wedding-season-2-anime-announced-for-2027",
-      "title": "Firefly Wedding Season 2 Anime Announced for 2027",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://crunchyroll.com/news/latest/2026/12/25/firefly-wedding-season-2-anime-announced-for-2027",
-      "summary": "First season based on Oreco Tachibana's manga concludes today with Episode 12",
-      "published_at": "2026-12-25T15:53:00+00:00",
-      "source": "Crunchyroll News – RSS",
-      "publisher": "Crunchyroll",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 27,
-      "verification": "à vérifier",
-      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/25/firefly-wedding-season-2-anime-announced-for-2027",
-      "feed_sources": [
-        "Crunchyroll News – RSS"
-      ]
-    },
-    {
       "id": "https://crunchyroll.com/news/latest/2026/12/31/jack-of-all-trades-party-of-none-season-2-anime-july-2027-premiere",
       "title": "Jack-of-All-Trades, Party of None Season 2 Anime Premieres in July 2027",
       "title_language": "en",
@@ -291,25 +253,6 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/review/psyren/episode-10/.245335",
-      "title": "Psyren ‒ Episode 10",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/review/psyren/episode-10/.245335",
-      "summary": "The Psyren anime's only real merit as an adaptation, is as a stark reminder that anime isn't an inherently superior medium to manga.",
-      "published_at": "2026-12-29T19:30:00+00:00",
-      "source": "Anime News Network – All Articles",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 25,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/review/psyren/episode-10/.245335",
-      "feed_sources": [
-        "Anime News Network – All Articles"
-      ]
-    },
-    {
       "id": "https://crunchyroll.com/news/latest/2026/12/27/charisma-anime-main-trailer",
       "title": "Charisma Anime Shares Main Trailer",
       "title_language": "en",
@@ -345,6 +288,25 @@
       "canonical_url": "https://crunchyroll.com/news/latest/2026/12/26/ghost-meets-gal-season-2-anime-announced-for-2027",
       "feed_sources": [
         "Crunchyroll News – RSS"
+      ]
+    },
+    {
+      "id": "https://myanimelist.net/news/75122095?_location=rss",
+      "title": "North American Anime & Manga Releases for January",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://myanimelist.net/news/75122095?_location=rss",
+      "summary": "Here are the North American anime, manga, and light novel releases for January. Week 1: January 5 - 11 Anime Releases Mato Seihei no Slave 2 (Chained Soldier Season 2) Blu-ray Manga Releases Ai no Irezumi (Love Tattoo) Akatsuki no Yona (Yona of the Dawn) Vol.47 Belle Poupée no Super Darling Konyaku: \"Konomi ja Nai\" to Iwareta Ningyou Hime, Gaman wo Yametara Ouji ga Deredere ni Natta. Jitsu ni Ui! (The Princess Groom) Vol.2 Choujun! Choujou-senpai (Super Psychic Policeman Chojo)...",
+      "published_at": "2027-01-01T19:03:08+00:00",
+      "source": "MyAnimeList News – RSS",
+      "publisher": "MyAnimeList",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 24,
+      "verification": "à vérifier",
+      "canonical_url": "https://myanimelist.net/news/75122095",
+      "feed_sources": [
+        "MyAnimeList News – RSS"
       ]
     },
     {
@@ -387,25 +349,6 @@
       ]
     },
     {
-      "id": "https://myanimelist.net/news/75097229?_location=rss",
-      "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://myanimelist.net/news/75097229?_location=rss",
-      "summary": "The 13th and final episode of Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu (A Tale of the Secret Saint) ended with an announcement on Saturday that a second season is in production. Produced by Felix Film, the first anime season began airing on October 3. Crunchyroll streamed the anime with subtitles in multiple languages. Touya began penning the adventure fantasy series on the Shousetsuka ni Narou website in January 2019. Earth Star Entertainment began publishing the novel in June.",
-      "published_at": "2026-12-26T14:01:32+00:00",
-      "source": "MyAnimeList News – RSS",
-      "publisher": "MyAnimeList",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 24,
-      "verification": "à vérifier",
-      "canonical_url": "https://myanimelist.net/news/75097229",
-      "feed_sources": [
-        "MyAnimeList News – RSS"
-      ]
-    },
-    {
       "id": "https://crunchyroll.com/news/latest/2026/12/28/ruridragon-anime-1st-teaser-trailer-fall-2027-premiere-ruri-casting-kyoto-animation-staff",
       "title": "RuriDragon Anime Gets 1st Teaser Trailer, Fall 2027 Premiere",
       "title_language": "en",
@@ -444,25 +387,6 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/25/the-vermilion-mask-anime-collaboration-music-video",
-      "title": "The Vermilion Mask Anime Shares Collaboration Music Video",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://crunchyroll.com/news/latest/2026/12/25/the-vermilion-mask-anime-collaboration-music-video",
-      "summary": "Second cour of seinen manga adaptation broadcasts in April 2027",
-      "published_at": "2026-12-25T15:40:00+00:00",
-      "source": "Crunchyroll News – RSS",
-      "publisher": "Crunchyroll",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 23,
-      "verification": "à vérifier",
-      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/25/the-vermilion-mask-anime-collaboration-music-video",
-      "feed_sources": [
-        "Crunchyroll News – RSS"
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9662/",
       "title": "Chainsaw Man: Assassins Arc TV Anime to Air in Summer 2027, New Cast and Trailer Revealed",
       "title_language": "en",
@@ -479,6 +403,65 @@
       "canonical_url": "https://us.oricon-group.com/news/9662",
       "feed_sources": [
         "Japan Anime News – ORICON RSS"
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2027/1/1/everyones-darling-has-a-secret-anime-key-visual-ending-theme-song",
+      "title": "Everyone's Darling Has a Secret Anime Shares Idol-Filled Key Visual, Second Ending Theme Song",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://crunchyroll.com/news/latest/2027/1/1/everyones-darling-has-a-secret-anime-key-visual-ending-theme-song",
+      "summary": "The rom-com adaptation premieres in April 2027",
+      "published_at": "2027-01-01T15:45:00+00:00",
+      "source": "Crunchyroll News – RSS",
+      "publisher": "Crunchyroll",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 20,
+      "verification": "à vérifier",
+      "canonical_url": "https://crunchyroll.com/news/latest/2027/1/1/everyones-darling-has-a-secret-anime-key-visual-ending-theme-song",
+      "feed_sources": [
+        "Crunchyroll News – RSS"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379",
+      "title": "Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379",
+      "summary": "The official website for the television anime of Afro's Laid-Back Camp manga updated the main visual for the anime's fourth season on Friday. The visual...",
+      "published_at": "2027-01-01T13:29:56+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 20,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
+      "title": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
+      "summary": "Chiikawa the Movie drops to #10",
+      "published_at": "2027-01-01T07:30:00+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 20,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
       ]
     },
     {
@@ -806,6 +789,64 @@
       ]
     },
     {
+      "id": "https://crunchyroll.com/news/latest/2027/1/1/laid-back-camp-season-4-anime-april-1-2027-premiere-japan",
+      "title": "Laid-Back Camp Season 4 Anime Premieres on April 1, 2027",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://crunchyroll.com/news/latest/2027/1/1/laid-back-camp-season-4-anime-april-1-2027-premiere-japan",
+      "summary": "Shin Tosaka will continue to direct the anime at FuRyu Pictures",
+      "published_at": "2027-01-01T16:38:00+00:00",
+      "source": "Crunchyroll News – RSS",
+      "publisher": "Crunchyroll",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 17,
+      "verification": "à vérifier",
+      "canonical_url": "https://crunchyroll.com/news/latest/2027/1/1/laid-back-camp-season-4-anime-april-1-2027-premiere-japan",
+      "feed_sources": [
+        "Crunchyroll News – RSS"
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2027/1/1/mushoku-tensei-jobless-reincarnation-season-3-cour-2-anime-july-2027-visual",
+      "title": "Mushoku Tensei: Jobless Reincarnation Season 3 Cour 2 Anime Premieres in July 2027",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://crunchyroll.com/news/latest/2027/1/1/mushoku-tensei-jobless-reincarnation-season-3-cour-2-anime-july-2027-visual",
+      "summary": "New visual debuts ahead of this summer's premiere",
+      "published_at": "2027-01-01T13:35:00+00:00",
+      "source": "Crunchyroll News – RSS",
+      "publisher": "Crunchyroll",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 17,
+      "verification": "à vérifier",
+      "canonical_url": "https://crunchyroll.com/news/latest/2027/1/1/mushoku-tensei-jobless-reincarnation-season-3-cour-2-anime-july-2027-visual",
+      "feed_sources": [
+        "Crunchyroll News – RSS"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2027-01-01/mushoku-tensei-jobless-reincarnation-season-3-anime-part-2-airs-in-july-2027/.245375",
+      "title": "Mushoku Tensei: Jobless Reincarnation Season 3 Anime's Part 2 Airs in July 2027",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-01/mushoku-tensei-jobless-reincarnation-season-3-anime-part-2-airs-in-july-2027/.245375",
+      "summary": "Teaser visual revealed",
+      "published_at": "2027-01-01T11:48:49+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 17,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2027-01-01/mushoku-tensei-jobless-reincarnation-season-3-anime-part-2-airs-in-july-2027/.245375",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
+      ]
+    },
+    {
       "id": "https://www.animenewsnetwork.com/news/2026-12-31/jack-of-all-trades-party-of-none-anime-2nd-season-debuts-in-july-2027/.245357",
       "title": "'Jack-of-All-Trades, Party of None' Anime's 2nd Season Debuts in July 2027",
       "title_language": "en",
@@ -940,6 +981,25 @@
       ]
     },
     {
+      "id": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-ii/.245372",
+      "title": "Happy New Year From Around the Anime World: Counting Sheep Part II",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-ii/.245372",
+      "summary": "Featuring Chainsaw Man, My Hero Academia, Spy x Family, Frieren, Sound! Euphonium, RuriDragon, Made in Abyss, Lucky Star, Castlevania, Gen Hoshino, & more!",
+      "published_at": "2027-01-01T09:30:00+00:00",
+      "source": "Anime News Network – All Articles",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 16,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-ii/.245372",
+      "feed_sources": [
+        "Anime News Network – All Articles"
+      ]
+    },
+    {
       "id": "https://us.oricon-group.com/news/9696/",
       "title": "The Apothecary Diaries CanCam Cover Gets Historic Reprint After Selling Out",
       "title_language": "en",
@@ -975,6 +1035,25 @@
       "canonical_url": "https://us.oricon-group.com/news/9674",
       "feed_sources": [
         "Japan Anime News – ORICON RSS"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/preview-guide/2027/winter/.244827",
+      "title": "The Winter 2027 Anime Preview Guide",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/preview-guide/2027/winter/.244827",
+      "summary": "It's the Winter 2027 Anime Preview Guide! We're starting off with a bang with the much-anticipated adaptation of Spirit Circle , plus the returns of Shangri-La Frontier, Disney Twisted Wonderland , and Mashle !",
+      "published_at": "2027-01-01T14:00:00+00:00",
+      "source": "Anime News Network – All Articles",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 15,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/preview-guide/2027/winter/.244827",
+      "feed_sources": [
+        "Anime News Network – All Articles"
       ]
     },
     {
@@ -1032,7 +1111,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-30/akira-akatsuki-to-end-glico-with-landmines-manga-on-january-8/.245292",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1189,6 +1267,44 @@
       ]
     },
     {
+      "id": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-iv/.245377",
+      "title": "Happy New Year From Around the Anime World: Counting Sheep Part IV",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-iv/.245377",
+      "summary": "Featuring Jojo's Bizarre Adventure, Detective Conan, Chainsaw Man, Digimon, Delicious in Dungeon, Rascal Does Not Dream of Bunny Girl Senpai, Alya Sometimes Hides Her Feelings in Russian, Tamon's B-Side, Samurai Troopers, LiSA, & more!",
+      "published_at": "2027-01-01T12:30:00+00:00",
+      "source": "Anime News Network – All Articles",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 12,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-iv/.245377",
+      "feed_sources": [
+        "Anime News Network – All Articles"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-i/.245370",
+      "title": "Happy New Year From Around the Anime World: Counting Sheep Part I",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-i/.245370",
+      "summary": "Featuring One Piece, Frieren, Jojo's Bizarre Adventure, Medalist, The Quintessential Quintuplets, Goodbye Lara, A Lull in the Sea, Black Cat, Bow Ditama, Dekin no Mogura: The Earthbound Mole , & more!",
+      "published_at": "2027-01-01T08:00:00+00:00",
+      "source": "Anime News Network – All Articles",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 12,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-i/.245370",
+      "feed_sources": [
+        "Anime News Network – All Articles"
+      ]
+    },
+    {
       "id": "https://www.animenewsnetwork.com/review/rent-a-girlfriend-season-5/anime-series/.244306",
       "title": "Rent-A-Girlfriend Season 5 Anime Series Review",
       "title_language": "en",
@@ -1246,25 +1362,6 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/25/2026-anime-holiday-christmas-visuals-illustrations-roundup",
-      "title": "ROUNDUP: Anime Celebrate 2026 Holiday Season with Festive Visuals and Illustrations",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://crunchyroll.com/news/latest/2026/12/25/2026-anime-holiday-christmas-visuals-illustrations-roundup",
-      "summary": "All the way from Alya Sometimes Hides Her Feelings in Russian to Witch on the Holy Night!",
-      "published_at": "2026-12-25T13:56:00+00:00",
-      "source": "Crunchyroll News – RSS",
-      "publisher": "Crunchyroll",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 12,
-      "verification": "à vérifier",
-      "canonical_url": "https://crunchyroll.com/news/latest/2026/12/25/2026-anime-holiday-christmas-visuals-illustrations-roundup",
-      "feed_sources": [
-        "Crunchyroll News – RSS"
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9679/",
       "title": "One Piece Vol. 116 Holds No. 1 | Japan Weekly Manga Ranking",
       "title_language": "en",
@@ -1303,6 +1400,25 @@
       ]
     },
     {
+      "id": "https://www.animenewsnetwork.com/review/shonen-racket/volumes-1-3/.244850",
+      "title": "Shonen Racket Volumes 1-3 Manga Review",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/review/shonen-racket/volumes-1-3/.244850",
+      "summary": "A stellar sports story that treats amnesia with the weight it deserves, and not as a trope.",
+      "published_at": "2027-01-01T17:00:00+00:00",
+      "source": "Anime News Network – All Articles",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 11,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/review/shonen-racket/volumes-1-3/.244850",
+      "feed_sources": [
+        "Anime News Network – All Articles"
+      ]
+    },
+    {
       "id": "https://www.animenewsnetwork.com/news/2026-12-30/the-fed-up-office-lady-wants-to-serve-the-villainess-manga-to-end-in-volume-8/.245340",
       "title": "The Fed-Up Office Lady Wants to Serve the Villainess Manga to End in Volume 8",
       "title_language": "en",
@@ -1318,7 +1434,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-30/the-fed-up-office-lady-wants-to-serve-the-villainess-manga-to-end-in-volume-8/.245340",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1338,7 +1453,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/piero-karasu-shimazu-the-saint-teacher-witchcraft-is-progressive-manga-ends/.245233",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1358,7 +1472,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/chihiro-orihi-mushihara-juji-tonbo-wa-sora-o-tobanai-manga-ends/.245270",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1378,7 +1491,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/let-me-listen-to-your-heartbeat-manga-ends/.245269",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1397,26 +1509,6 @@
       "score": 11,
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/gundam-wing-0.5-point-half-preventer-7-manga-ends/.245283",
-      "feed_sources": [
-        "Anime News Network – All Articles",
-        "Anime News Network – News"
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
-      "title": "The Happiest In The World! Manga Ends in Next Chapter",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
-      "summary": "Series debuted on January 26",
-      "published_at": "2026-12-29T04:00:00+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 11,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
       "feed_sources": [
         "Anime News Network – News"
       ]
@@ -1670,22 +1762,79 @@
       ]
     },
     {
-      "id": "https://us.oricon-group.com/news/9658/",
-      "title": "Ranma1/2 Season 3 Episode 36 Story & Preview Stills Released: HOLD ME CLOSE",
+      "id": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-junya-enoki-announce-marriage-to-tv-tokyo-announcer-yuka-takezaki/.245384",
+      "title": "Voice Actor Junya Enoki Announce Marriage to TV Tokyo Announcer Yuka Takezaki",
       "title_language": "en",
       "translation_status": "à traduire si japonais",
-      "url": "https://us.oricon-group.com/news/9658/",
-      "summary": "A mysterious mushroom arrives at the Cat Café, and Shampoo seems to have a plan. She later appears at Ranma and Kuno’s duel with a new meat bun.",
-      "published_at": "2026-12-18T23:30:00+00:00",
-      "source": "Japan Anime News – ORICON RSS",
-      "publisher": "ORICON / Japan Anime News",
-      "category": "japan-anime-manga-media",
+      "url": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-junya-enoki-announce-marriage-to-tv-tokyo-announcer-yuka-takezaki/.245384",
+      "summary": "Voice of Jujutsu Kaisen's Yūji Itadori announced his marriage on New Year's Day",
+      "published_at": "2027-01-01T16:50:43+00:00",
+      "source": "Anime News Network – All Articles",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
       "language": "en",
-      "score": 10,
+      "score": 9,
       "verification": "à vérifier",
-      "canonical_url": "https://us.oricon-group.com/news/9658",
+      "canonical_url": "https://animenewsnetwork.com/interest/2027-01-01/voice-actor-junya-enoki-announce-marriage-to-tv-tokyo-announcer-yuka-takezaki/.245384",
       "feed_sources": [
-        "Japan Anime News – ORICON RSS"
+        "Anime News Network – All Articles"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-v/.245378",
+      "title": "Happy New Year From Around the Anime World: Counting Sheep Part V",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-v/.245378",
+      "summary": "Featuring CLAMP, That Time I Got Reincarnated as a Slime, Shangri-La Frontier, Slayers, Takopi's Original Sin, Sgt. Frog, Dara-san of Reiwa, Kamen Rider , Akari Kito, Visual Arts/Key, Kouji Seo, & more!",
+      "published_at": "2027-01-01T14:00:00+00:00",
+      "source": "Anime News Network – All Articles",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 8,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-v/.245378",
+      "feed_sources": [
+        "Anime News Network – All Articles"
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2027/1/1/2027-anime-new-year-illustrations-roundup",
+      "title": "ROUNDUP: Ram into 2027 with Over 100 Anime New Year's Visuals and Illustrations",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://crunchyroll.com/news/latest/2027/1/1/2027-anime-new-year-illustrations-roundup",
+      "summary": "All the way from A Reincarnated Witch Spells Doom to Witch on the Holy Night!",
+      "published_at": "2027-01-01T14:00:00+00:00",
+      "source": "Crunchyroll News – RSS",
+      "publisher": "Crunchyroll",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 8,
+      "verification": "à vérifier",
+      "canonical_url": "https://crunchyroll.com/news/latest/2027/1/1/2027-anime-new-year-illustrations-roundup",
+      "feed_sources": [
+        "Crunchyroll News – RSS"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-iii/.245374",
+      "title": "Happy New Year From Around the Anime World: Counting Sheep Part III",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-iii/.245374",
+      "summary": "Featuring Ranma 1/2, Cosmic Princess Kaguya!, The Summer Hikaru Died, Uma Musume, Free!, Classroom of the Elite, Death Note, Monster Hunter , Shoji Kawamori, Hajime Kamoshida, & more!",
+      "published_at": "2027-01-01T11:00:00+00:00",
+      "source": "Anime News Network – All Articles",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 8,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-iii/.245374",
+      "feed_sources": [
+        "Anime News Network – All Articles"
       ]
     },
     {
@@ -1823,7 +1972,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1843,7 +1991,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-30/doshi-shojo-yo-teki-o-ute-manga-about-female-ww2-soviet-sniper-enters-last-arc/.245341",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1863,7 +2010,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-30/kou-fumimura-manga-lover-manga-ends/.245232",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1883,7 +2029,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/takuma-morishige-o-ga-neko-ni-natta-manga-ends/.245234",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1903,7 +2048,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1923,7 +2067,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1943,7 +2086,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/toaru-anbu-no-item-manga-ends/.245293",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1963,7 +2105,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -1983,7 +2124,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -2003,7 +2143,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -2024,120 +2163,6 @@
       "canonical_url": "https://crunchyroll.com/news/features/2026/12/29/favorite-anime-donghua-crunchyroll-news-2026",
       "feed_sources": [
         "Crunchyroll News – RSS"
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328",
-      "title": "'Ippon' Again! Creator Yu Muraoka Launches Lacrosse Manga",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328",
-      "summary": "Hoshikuzu Cross launches on January 10",
-      "published_at": "2026-12-29T10:12:23+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 8,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328",
-      "feed_sources": [
-        "Anime News Network – News"
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
-      "title": "Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
-      "summary": "Ryōta Ōsaka, Jun Kasama, Mariya Ise, Daisuke Hirakawa join cast in 2nd part",
-      "published_at": "2026-12-29T10:10:53+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 8,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
-      "feed_sources": [
-        "Anime News Network – News"
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327",
-      "title": "Yū Ōhashi, Teito Yuzuriha to Launch Topman Manga on January 12",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327",
-      "summary": "Manga about legendary hitman forced to topple corrupt government",
-      "published_at": "2026-12-29T10:01:46+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 8,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327",
-      "feed_sources": [
-        "Anime News Network – News"
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326",
-      "title": "Silent Hill f Manga About Fox Mask Delayed to February 2027",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326",
-      "summary": "Manga originally slated for late 2026",
-      "published_at": "2026-12-29T09:38:53+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 8,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326",
-      "feed_sources": [
-        "Anime News Network – News"
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303",
-      "title": "Moriarty the Patriot Manga Takes 1-Issue Break",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303",
-      "summary": "Series returns on February 4",
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 8,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303",
-      "feed_sources": [
-        "Anime News Network – News"
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189",
-      "title": "Heavenly Delusion Manga Enters Final Arc",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189",
-      "summary": "Manga skips 1 issue, returns in February 2027",
-      "published_at": "2026-12-29T03:00:00+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 8,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189",
-      "feed_sources": [
-        "Anime News Network – News"
       ]
     },
     {
@@ -2236,6 +2261,25 @@
       ]
     },
     {
+      "id": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-12/.245363",
+      "title": "Blue Box Season 2 ‒ Episode 12",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-12/.245363",
+      "summary": "We can just let these kids enjoy their happy Valentine's day together and assume that everything is going to work out just fine in the end.",
+      "published_at": "2027-01-01T18:30:00+00:00",
+      "source": "Anime News Network – All Articles",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 6,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/review/blue-box-season-2/episode-12/.245363",
+      "feed_sources": [
+        "Anime News Network – All Articles"
+      ]
+    },
+    {
       "id": "https://us.oricon-group.com/news/9691/",
       "title": "Detective Conan's 30th Anniversary: Five Movies to Return to Japanese Theaters From January 29",
       "title_language": "en",
@@ -2309,6 +2353,44 @@
       "canonical_url": "https://us.oricon-group.com/news/9668",
       "feed_sources": [
         "Japan Anime News – ORICON RSS"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-lynn-announces-marriage/.245383",
+      "title": "Voice Actor Lynn Announces Marriage",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-lynn-announces-marriage/.245383",
+      "summary": "Voice of Gundam: The Witch From Mercury's Miorine announced her marriage… but not to Suletta's voice Kana Ichinose",
+      "published_at": "2027-01-01T16:18:40+00:00",
+      "source": "Anime News Network – All Articles",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 5,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/interest/2027-01-01/voice-actor-lynn-announces-marriage/.245383",
+      "feed_sources": [
+        "Anime News Network – All Articles"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-maki-kawase-announces-marriage/.245382",
+      "title": "Voice Actor Maki Kawase Announces Marriage",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-maki-kawase-announces-marriage/.245382",
+      "summary": "Voice of Zombie Land Saga's Junko Konno announced her marriage in handwritten letter",
+      "published_at": "2027-01-01T16:05:36+00:00",
+      "source": "Anime News Network – All Articles",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 5,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/interest/2027-01-01/voice-actor-maki-kawase-announces-marriage/.245382",
+      "feed_sources": [
+        "Anime News Network – All Articles"
       ]
     },
     {
@@ -2405,25 +2487,6 @@
       "canonical_url": "https://myanimelist.net/news/75117957",
       "feed_sources": [
         "MyAnimeList News – RSS"
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
-      "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
-      "summary": "Trailer previews game's theme song by Machico",
-      "published_at": "2026-12-29T16:00:00+00:00",
-      "source": "Anime News Network – News",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 5,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
-      "feed_sources": [
-        "Anime News Network – News"
       ]
     },
     {
@@ -2560,25 +2623,6 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/review/witch-and-mercenary-volumes-5-6/light-novel/.244382",
-      "title": "Witch and Mercenary Volumes 5-6 Light Novel Review",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/review/witch-and-mercenary-volumes-5-6/light-novel/.244382",
-      "summary": "Our Witch and Mercenary are settling in just fine on the Unknown Continent, but they’re about to face their greatest battle yet: getting separated. And is the writing on the wall for their developing partnership?",
-      "published_at": "2026-12-29T17:00:00+00:00",
-      "source": "Anime News Network – All Articles",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 3,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/review/witch-and-mercenary-volumes-5-6/light-novel/.244382",
-      "feed_sources": [
-        "Anime News Network – All Articles"
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9694/",
       "title": "Touken Ranbu Noh and Kyogen Returns With Magatsuhi no Kami Chapter in 2027",
       "title_language": "en",
@@ -2614,6 +2658,277 @@
       "canonical_url": "https://us.oricon-group.com/news/9690",
       "feed_sources": [
         "Japan Anime News – ORICON RSS"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2027-01-01/disney-2027-korean-slate-includes-live-action-series-of-3-webtoons/.245356",
+      "title": "Disney+ 2027 Korean Slate Includes Live-Action Series of 3 Webtoons",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-01/disney-2027-korean-slate-includes-live-action-series-of-3-webtoons/.245356",
+      "summary": "Portraits of Delusion , Born Guilty , A Man's Man will stream on Disney+, Hulu in U.S.",
+      "published_at": "2027-01-01T15:15:00+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 0,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2027-01-01/disney-2027-korean-slate-includes-live-action-series-of-3-webtoons/.245356",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/this-week-in-games/2027-01-01/an-ultra-hiatus-and-interview-with-the-digimon-alysion-team/.245324",
+      "title": "This Week in Games - An Ultra-Hiatus, and Interview with the Digimon Alysion Team",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/this-week-in-games/2027-01-01/an-ultra-hiatus-and-interview-with-the-digimon-alysion-team/.245324",
+      "summary": "The wait is almost over - White Album 2 's remaster is coming!",
+      "published_at": "2027-01-01T15:00:00+00:00",
+      "source": "Anime News Network – All Articles",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 0,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/this-week-in-games/2027-01-01/an-ultra-hiatus-and-interview-with-the-digimon-alysion-team/.245324",
+      "feed_sources": [
+        "Anime News Network – All Articles"
+      ]
+    },
+    {
+      "id": "https://shonenjumpplus.com/episode/14369603304938010716",
+      "title": "[第28歩目]あっ、悪魔ちゃん",
+      "title_language": "ja",
+      "translation_status": "à traduire si japonais",
+      "url": "https://shonenjumpplus.com/episode/14369603304938010716",
+      "summary": "あっ、悪魔ちゃん",
+      "published_at": "2027-01-01T15:00:00+00:00",
+      "source": "Shonen Jump+ – Atom",
+      "publisher": "Shueisha / Shonen Jump+",
+      "category": "manga-official",
+      "language": "ja",
+      "score": 0,
+      "verification": "à vérifier",
+      "canonical_url": "https://shonenjumpplus.com/episode/14369603304938010716",
+      "feed_sources": [
+        "Shonen Jump+ – Atom"
+      ]
+    },
+    {
+      "id": "https://shonenjumpplus.com/episode/14369603304938010661",
+      "title": "[第8話]闇捨て穴",
+      "title_language": "ja",
+      "translation_status": "à traduire si japonais",
+      "url": "https://shonenjumpplus.com/episode/14369603304938010661",
+      "summary": "闇捨て穴",
+      "published_at": "2027-01-01T15:00:00+00:00",
+      "source": "Shonen Jump+ – Atom",
+      "publisher": "Shueisha / Shonen Jump+",
+      "category": "manga-official",
+      "language": "ja",
+      "score": 0,
+      "verification": "à vérifier",
+      "canonical_url": "https://shonenjumpplus.com/episode/14369603304938010661",
+      "feed_sources": [
+        "Shonen Jump+ – Atom"
+      ]
+    },
+    {
+      "id": "https://shonenjumpplus.com/episode/14369603304938010589",
+      "title": "[7話]ハーレム勇者伝説",
+      "title_language": "ja",
+      "translation_status": "à traduire si japonais",
+      "url": "https://shonenjumpplus.com/episode/14369603304938010589",
+      "summary": "ハーレム勇者伝説",
+      "published_at": "2027-01-01T15:00:00+00:00",
+      "source": "Shonen Jump+ – Atom",
+      "publisher": "Shueisha / Shonen Jump+",
+      "category": "manga-official",
+      "language": "ja",
+      "score": 0,
+      "verification": "à vérifier",
+      "canonical_url": "https://shonenjumpplus.com/episode/14369603304938010589",
+      "feed_sources": [
+        "Shonen Jump+ – Atom"
+      ]
+    },
+    {
+      "id": "https://shonenjumpplus.com/episode/14369603304938010517",
+      "title": "[第4話]極東魔導戦区",
+      "title_language": "ja",
+      "translation_status": "à traduire si japonais",
+      "url": "https://shonenjumpplus.com/episode/14369603304938010517",
+      "summary": "極東魔導戦区",
+      "published_at": "2027-01-01T15:00:00+00:00",
+      "source": "Shonen Jump+ – Atom",
+      "publisher": "Shueisha / Shonen Jump+",
+      "category": "manga-official",
+      "language": "ja",
+      "score": 0,
+      "verification": "à vérifier",
+      "canonical_url": "https://shonenjumpplus.com/episode/14369603304938010517",
+      "feed_sources": [
+        "Shonen Jump+ – Atom"
+      ]
+    },
+    {
+      "id": "https://shonenjumpplus.com/episode/14369603304938010743",
+      "title": "[4486回]猫田びより",
+      "title_language": "ja",
+      "translation_status": "à traduire si japonais",
+      "url": "https://shonenjumpplus.com/episode/14369603304938010743",
+      "summary": "猫田びより",
+      "published_at": "2027-01-01T15:00:00+00:00",
+      "source": "Shonen Jump+ – Atom",
+      "publisher": "Shueisha / Shonen Jump+",
+      "category": "manga-official",
+      "language": "ja",
+      "score": 0,
+      "verification": "à vérifier",
+      "canonical_url": "https://shonenjumpplus.com/episode/14369603304938010743",
+      "feed_sources": [
+        "Shonen Jump+ – Atom"
+      ]
+    },
+    {
+      "id": "https://shonenjumpplus.com/episode/14369603304938010569",
+      "title": "[第78話]大人大戦",
+      "title_language": "ja",
+      "translation_status": "à traduire si japonais",
+      "url": "https://shonenjumpplus.com/episode/14369603304938010569",
+      "summary": "大人大戦",
+      "published_at": "2027-01-01T15:00:00+00:00",
+      "source": "Shonen Jump+ – Atom",
+      "publisher": "Shueisha / Shonen Jump+",
+      "category": "manga-official",
+      "language": "ja",
+      "score": 0,
+      "verification": "à vérifier",
+      "canonical_url": "https://shonenjumpplus.com/episode/14369603304938010569",
+      "feed_sources": [
+        "Shonen Jump+ – Atom"
+      ]
+    },
+    {
+      "id": "https://shonenjumpplus.com/episode/14369603304938010627",
+      "title": "[イラスト番外編2]来見沢善彦の愚行",
+      "title_language": "ja",
+      "translation_status": "à traduire si japonais",
+      "url": "https://shonenjumpplus.com/episode/14369603304938010627",
+      "summary": "来見沢善彦の愚行",
+      "published_at": "2027-01-01T15:00:00+00:00",
+      "source": "Shonen Jump+ – Atom",
+      "publisher": "Shueisha / Shonen Jump+",
+      "category": "manga-official",
+      "language": "ja",
+      "score": 0,
+      "verification": "à vérifier",
+      "canonical_url": "https://shonenjumpplus.com/episode/14369603304938010627",
+      "feed_sources": [
+        "Shonen Jump+ – Atom"
+      ]
+    },
+    {
+      "id": "https://shonenjumpplus.com/episode/17107094914778813749",
+      "title": "[7巡目]ハーレム勇者伝説／インディーズ版",
+      "title_language": "ja",
+      "translation_status": "à traduire si japonais",
+      "url": "https://shonenjumpplus.com/episode/17107094914778813749",
+      "summary": "ハーレム勇者伝説／インディーズ版",
+      "published_at": "2027-01-01T15:00:00+00:00",
+      "source": "Shonen Jump+ – Atom",
+      "publisher": "Shueisha / Shonen Jump+",
+      "category": "manga-official",
+      "language": "ja",
+      "score": 0,
+      "verification": "à vérifier",
+      "canonical_url": "https://shonenjumpplus.com/episode/17107094914778813749",
+      "feed_sources": [
+        "Shonen Jump+ – Atom"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2027-01-01/currency-reform-webtoon-gets-live-action-series/.245355",
+      "title": "Currency Reform Webtoon Gets Live-Action Series",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-01/currency-reform-webtoon-gets-live-action-series/.245355",
+      "summary": "Story follows man whose life falls apart over small sum of money",
+      "published_at": "2027-01-01T14:15:00+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 0,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2027-01-01/currency-reform-webtoon-gets-live-action-series/.245355",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2027-01-01/kakao-ent-to-spin-off-webtoon-and-web-novel-business-sell-it-to-kakao-piccoma/.245221",
+      "title": "Kakao Ent. to Spin Off Webtoon & Web Novel Business, Sell It to Kakao piccoma",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-01/kakao-ent-to-spin-off-webtoon-and-web-novel-business-sell-it-to-kakao-piccoma/.245221",
+      "summary": "New company is tentatively named KakaoPage",
+      "published_at": "2027-01-01T13:15:00+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 0,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2027-01-01/kakao-ent-to-spin-off-webtoon-and-web-novel-business-sell-it-to-kakao-piccoma/.245221",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
+      "title": "The Quintessential Quintuplets Franchise Reveals 10th Anniversary Visual, New Game in Development",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
+      "summary": "Game titled Gotōbun no Hanayome: Quintet Memorial is in development",
+      "published_at": "2027-01-01T12:19:36+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 0,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2027-01-01/japan-video-game-rankings-december-14-20/.245343",
+      "title": "Japan's Video Game Rankings, December 14-20",
+      "title_language": "en",
+      "translation_status": "à traduire si japonais",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-01/japan-video-game-rankings-december-14-20/.245343",
+      "summary": "Rhythm Heaven Groove returns to #1",
+      "published_at": "2027-01-01T08:30:00+00:00",
+      "source": "Anime News Network – News",
+      "publisher": "Anime News Network",
+      "category": "anime-manga",
+      "language": "en",
+      "score": 0,
+      "verification": "à vérifier",
+      "canonical_url": "https://animenewsnetwork.com/news/2027-01-01/japan-video-game-rankings-december-14-20/.245343",
+      "feed_sources": [
+        "Anime News Network – All Articles",
+        "Anime News Network – News"
       ]
     },
     {
@@ -3039,25 +3354,6 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/interest/2026-12-29/voice-acting-couple-yuki-kaji-ayana-taketatsu-appear-in-wedding-ad/.245203",
-      "title": "Voice-Acting Couple Yūki Kaji, Ayana Taketatsu Appear in Wedding Ad",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-29/voice-acting-couple-yuki-kaji-ayana-taketatsu-appear-in-wedding-ad/.245203",
-      "summary": "It's the 1st time they have co-starred in a live-action commercial",
-      "published_at": "2026-12-30T04:59:00+00:00",
-      "source": "Anime News Network – All Articles",
-      "publisher": "Anime News Network",
-      "category": "anime-manga",
-      "language": "en",
-      "score": 0,
-      "verification": "à vérifier",
-      "canonical_url": "https://animenewsnetwork.com/interest/2026-12-29/voice-acting-couple-yuki-kaji-ayana-taketatsu-appear-in-wedding-ad/.245203",
-      "feed_sources": [
-        "Anime News Network – All Articles"
-      ]
-    },
-    {
       "id": "https://crunchyroll.com/news/latest/2026/12/29/mobile-suit-gundam-battle-operation-2-announces-end-of-service",
       "title": "Mobile Suit Gundam Battle Operation 2 Announces End of Service",
       "title_language": "en",
@@ -3092,7 +3388,6 @@
       "verification": "à vérifier",
       "canonical_url": "https://animenewsnetwork.com/news/2026-12-29/gintama-smartphone-battle-chronicle-game-ends-service-on-february-24/.245320",
       "feed_sources": [
-        "Anime News Network – All Articles",
         "Anime News Network – News"
       ]
     },
@@ -3439,158 +3734,6 @@
       ]
     },
     {
-      "id": "https://shonenjumpplus.com/episode/14369603304938009432",
-      "title": "[Sword8]BARTLET FAIRY BASSLET",
-      "title_language": "en",
-      "translation_status": "à traduire si japonais",
-      "url": "https://shonenjumpplus.com/episode/14369603304938009432",
-      "summary": "BARTLET FAIRY BASSLET",
-      "published_at": "2026-12-27T15:00:00+00:00",
-      "source": "Shonen Jump+ – Atom",
-      "publisher": "Shueisha / Shonen Jump+",
-      "category": "manga-official",
-      "language": "ja",
-      "score": 0,
-      "verification": "à vérifier",
-      "canonical_url": "https://shonenjumpplus.com/episode/14369603304938009432",
-      "feed_sources": [
-        "Shonen Jump+ – Atom"
-      ]
-    },
-    {
-      "id": "https://shonenjumpplus.com/episode/14369603304938009304",
-      "title": "[第3話]この恋はファンファーレ",
-      "title_language": "ja",
-      "translation_status": "à traduire si japonais",
-      "url": "https://shonenjumpplus.com/episode/14369603304938009304",
-      "summary": "この恋はファンファーレ",
-      "published_at": "2026-12-27T15:00:00+00:00",
-      "source": "Shonen Jump+ – Atom",
-      "publisher": "Shueisha / Shonen Jump+",
-      "category": "manga-official",
-      "language": "ja",
-      "score": 0,
-      "verification": "à vérifier",
-      "canonical_url": "https://shonenjumpplus.com/episode/14369603304938009304",
-      "feed_sources": [
-        "Shonen Jump+ – Atom"
-      ]
-    },
-    {
-      "id": "https://shonenjumpplus.com/episode/14369603304938009512",
-      "title": "[4481回]猫田びより",
-      "title_language": "ja",
-      "translation_status": "à traduire si japonais",
-      "url": "https://shonenjumpplus.com/episode/14369603304938009512",
-      "summary": "猫田びより",
-      "published_at": "2026-12-27T15:00:00+00:00",
-      "source": "Shonen Jump+ – Atom",
-      "publisher": "Shueisha / Shonen Jump+",
-      "category": "manga-official",
-      "language": "ja",
-      "score": 0,
-      "verification": "à vérifier",
-      "canonical_url": "https://shonenjumpplus.com/episode/14369603304938009512",
-      "feed_sources": [
-        "Shonen Jump+ – Atom"
-      ]
-    },
-    {
-      "id": "https://shonenjumpplus.com/episode/9253191258425837730",
-      "title": "[111話]ケントゥリア",
-      "title_language": "ja",
-      "translation_status": "à traduire si japonais",
-      "url": "https://shonenjumpplus.com/episode/9253191258425837730",
-      "summary": "ケントゥリア",
-      "published_at": "2026-12-27T15:00:00+00:00",
-      "source": "Shonen Jump+ – Atom",
-      "publisher": "Shueisha / Shonen Jump+",
-      "category": "manga-official",
-      "language": "ja",
-      "score": 0,
-      "verification": "à vérifier",
-      "canonical_url": "https://shonenjumpplus.com/episode/9253191258425837730",
-      "feed_sources": [
-        "Shonen Jump+ – Atom"
-      ]
-    },
-    {
-      "id": "https://shonenjumpplus.com/episode/14369603304938009470",
-      "title": "[第22話]打ち切られ漫画家と同人女",
-      "title_language": "ja",
-      "translation_status": "à traduire si japonais",
-      "url": "https://shonenjumpplus.com/episode/14369603304938009470",
-      "summary": "打ち切られ漫画家と同人女",
-      "published_at": "2026-12-27T15:00:00+00:00",
-      "source": "Shonen Jump+ – Atom",
-      "publisher": "Shueisha / Shonen Jump+",
-      "category": "manga-official",
-      "language": "ja",
-      "score": 0,
-      "verification": "à vérifier",
-      "canonical_url": "https://shonenjumpplus.com/episode/14369603304938009470",
-      "feed_sources": [
-        "Shonen Jump+ – Atom"
-      ]
-    },
-    {
-      "id": "https://shonenjumpplus.com/episode/9253191258425838818",
-      "title": "[第179話]僕の武器は攻撃力１の針しかない",
-      "title_language": "ja",
-      "translation_status": "à traduire si japonais",
-      "url": "https://shonenjumpplus.com/episode/9253191258425838818",
-      "summary": "僕の武器は攻撃力１の針しかない",
-      "published_at": "2026-12-26T15:00:00+00:00",
-      "source": "Shonen Jump+ – Atom",
-      "publisher": "Shueisha / Shonen Jump+",
-      "category": "manga-official",
-      "language": "ja",
-      "score": 0,
-      "verification": "à vérifier",
-      "canonical_url": "https://shonenjumpplus.com/episode/9253191258425838818",
-      "feed_sources": [
-        "Shonen Jump+ – Atom"
-      ]
-    },
-    {
-      "id": "https://shonenjumpplus.com/episode/9253191258425838837",
-      "title": "[第16話]ルノリータ",
-      "title_language": "ja",
-      "translation_status": "à traduire si japonais",
-      "url": "https://shonenjumpplus.com/episode/9253191258425838837",
-      "summary": "ルノリータ",
-      "published_at": "2026-12-26T15:00:00+00:00",
-      "source": "Shonen Jump+ – Atom",
-      "publisher": "Shueisha / Shonen Jump+",
-      "category": "manga-official",
-      "language": "ja",
-      "score": 0,
-      "verification": "à vérifier",
-      "canonical_url": "https://shonenjumpplus.com/episode/9253191258425838837",
-      "feed_sources": [
-        "Shonen Jump+ – Atom"
-      ]
-    },
-    {
-      "id": "https://shonenjumpplus.com/episode/9253191258425838882",
-      "title": "[第11画目]イッピツアヤル",
-      "title_language": "ja",
-      "translation_status": "à traduire si japonais",
-      "url": "https://shonenjumpplus.com/episode/9253191258425838882",
-      "summary": "イッピツアヤル",
-      "published_at": "2026-12-26T15:00:00+00:00",
-      "source": "Shonen Jump+ – Atom",
-      "publisher": "Shueisha / Shonen Jump+",
-      "category": "manga-official",
-      "language": "ja",
-      "score": 0,
-      "verification": "à vérifier",
-      "canonical_url": "https://shonenjumpplus.com/episode/9253191258425838882",
-      "feed_sources": [
-        "Shonen Jump+ – Atom"
-      ]
-    },
-    {
       "id": "https://crunchyroll.com/news/latest/2026/12/26/voice-actor-hina-aoki-new-music-video-arena-a5",
       "title": "Voice Actor Hina Aoki Drops New Music Video \"Arena A5\"",
       "title_language": "en",
@@ -3648,17 +3791,59 @@
       ]
     }
   ],
-  "trend_count": 120,
+  "trend_count": 115,
   "trends": [
+    {
+      "id": "https://myanimelist.net/news/75122095?_location=rss",
+      "title": "North American Anime & Manga Releases for January",
+      "title_language": "en",
+      "score": 63,
+      "priority": "à examiner",
+      "score_breakdown": {
+        "relevance": 24,
+        "freshness": 99,
+        "independent_sources": 2,
+        "article_volume": 2
+      },
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Anime News Network",
+        "MyAnimeList"
+      ],
+      "published_at": "2027-01-01T19:03:08+00:00",
+      "status": "multi-source à confirmer",
+      "articles": [
+        {
+          "title": "North American Anime & Manga Releases for January",
+          "title_language": "en",
+          "url": "https://myanimelist.net/news/75122095?_location=rss",
+          "source": "MyAnimeList News – RSS",
+          "feed_sources": [
+            "MyAnimeList News – RSS"
+          ]
+        },
+        {
+          "title": "North American Anime, Manga Releases, December 27-January 2",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – All Articles",
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
     {
       "id": "https://crunchyroll.com/news/latest/2026/12/31/monogatari-series-off-monster-season-anime-special-episode-yoimonogatari",
       "title": "MONOGATARI Series OFF & MONSTER Season Anime Announces Yoimonogatari: Mayoi Snail Special Episode",
       "title_language": "en",
-      "score": 67,
+      "score": 62,
       "priority": "à examiner",
       "score_breakdown": {
         "relevance": 35,
-        "freshness": 76,
+        "freshness": 58,
         "independent_sources": 3,
         "article_volume": 3
       },
@@ -3703,14 +3888,165 @@
       ]
     },
     {
+      "id": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-12/.245363",
+      "title": "Blue Box Season 2 ‒ Episode 12",
+      "title_language": "en",
+      "score": 60,
+      "priority": "à examiner",
+      "score_breakdown": {
+        "relevance": 17,
+        "freshness": 98,
+        "independent_sources": 2,
+        "article_volume": 2
+      },
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Anime News Network",
+        "Crunchyroll"
+      ],
+      "published_at": "2027-01-01T18:30:00+00:00",
+      "status": "multi-source à confirmer",
+      "articles": [
+        {
+          "title": "Blue Box Season 2 ‒ Episode 12",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-12/.245363",
+          "source": "Anime News Network – All Articles",
+          "feed_sources": [
+            "Anime News Network – All Articles"
+          ]
+        },
+        {
+          "title": "Blue Box Season 3 Anime Announced",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/27/blue-box-season-3-anime-announced",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-lynn-announces-marriage/.245383",
+      "title": "Voice Actor Lynn Announces Marriage",
+      "title_language": "en",
+      "score": 59,
+      "priority": "à examiner",
+      "score_breakdown": {
+        "relevance": 10,
+        "freshness": 95,
+        "independent_sources": 2,
+        "article_volume": 5
+      },
+      "article_count": 5,
+      "source_count": 2,
+      "sources": [
+        "Anime News Network",
+        "MyAnimeList"
+      ],
+      "published_at": "2027-01-01T16:18:40+00:00",
+      "status": "multi-source à confirmer",
+      "articles": [
+        {
+          "title": "Voice Actor Lynn Announces Marriage",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-lynn-announces-marriage/.245383",
+          "source": "Anime News Network – All Articles",
+          "feed_sources": [
+            "Anime News Network – All Articles"
+          ]
+        },
+        {
+          "title": "Voice Actor Maki Kawase Announces Marriage",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-maki-kawase-announces-marriage/.245382",
+          "source": "Anime News Network – All Articles",
+          "feed_sources": [
+            "Anime News Network – All Articles"
+          ]
+        },
+        {
+          "title": "Voice Actress Lynn Announces Marriage",
+          "title_language": "en",
+          "url": "https://myanimelist.net/news/75120016?_location=rss",
+          "source": "MyAnimeList News – RSS",
+          "feed_sources": [
+            "MyAnimeList News – RSS"
+          ]
+        },
+        {
+          "title": "Voice Actress Maki Kawase Announces Marriage",
+          "title_language": "en",
+          "url": "https://myanimelist.net/news/75119938?_location=rss",
+          "source": "MyAnimeList News – RSS",
+          "feed_sources": [
+            "MyAnimeList News – RSS"
+          ]
+        },
+        {
+          "title": "Voice Actor Junya Enoki Announces Marriage",
+          "title_language": "en",
+          "url": "https://myanimelist.net/news/75119815?_location=rss",
+          "source": "MyAnimeList News – RSS",
+          "feed_sources": [
+            "MyAnimeList News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2027/1/1/mushoku-tensei-jobless-reincarnation-season-3-cour-2-anime-july-2027-visual",
+      "title": "Mushoku Tensei: Jobless Reincarnation Season 3 Cour 2 Anime Premieres in July 2027",
+      "title_language": "en",
+      "score": 58,
+      "priority": "à examiner",
+      "score_breakdown": {
+        "relevance": 17,
+        "freshness": 91,
+        "independent_sources": 2,
+        "article_volume": 2
+      },
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Anime News Network",
+        "Crunchyroll"
+      ],
+      "published_at": "2027-01-01T13:35:00+00:00",
+      "status": "multi-source à confirmer",
+      "articles": [
+        {
+          "title": "Mushoku Tensei: Jobless Reincarnation Season 3 Cour 2 Anime Premieres in July 2027",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2027/1/1/mushoku-tensei-jobless-reincarnation-season-3-cour-2-anime-july-2027-visual",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
+          ]
+        },
+        {
+          "title": "Mushoku Tensei: Jobless Reincarnation Season 3 Anime's Part 2 Airs in July 2027",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2027-01-01/mushoku-tensei-jobless-reincarnation-season-3-anime-part-2-airs-in-july-2027/.245375",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – All Articles",
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
       "id": "https://crunchyroll.com/news/latest/2026/12/31/jack-of-all-trades-party-of-none-season-2-anime-july-2027-premiere",
       "title": "Jack-of-All-Trades, Party of None Season 2 Anime Premieres in July 2027",
       "title_language": "en",
-      "score": 57,
+      "score": 52,
       "priority": "à examiner",
       "score_breakdown": {
         "relevance": 26,
-        "freshness": 79,
+        "freshness": 62,
         "independent_sources": 2,
         "article_volume": 2
       },
@@ -3745,14 +4081,81 @@
       ]
     },
     {
+      "id": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-v/.245378",
+      "title": "Happy New Year From Around the Anime World: Counting Sheep Part V",
+      "title_language": "en",
+      "score": 52,
+      "priority": "à examiner",
+      "score_breakdown": {
+        "relevance": 16,
+        "freshness": 92,
+        "independent_sources": 1,
+        "article_volume": 5
+      },
+      "article_count": 5,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2027-01-01T14:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Happy New Year From Around the Anime World: Counting Sheep Part V",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-v/.245378",
+          "source": "Anime News Network – All Articles",
+          "feed_sources": [
+            "Anime News Network – All Articles"
+          ]
+        },
+        {
+          "title": "Happy New Year From Around the Anime World: Counting Sheep Part IV",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-iv/.245377",
+          "source": "Anime News Network – All Articles",
+          "feed_sources": [
+            "Anime News Network – All Articles"
+          ]
+        },
+        {
+          "title": "Happy New Year From Around the Anime World: Counting Sheep Part III",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-iii/.245374",
+          "source": "Anime News Network – All Articles",
+          "feed_sources": [
+            "Anime News Network – All Articles"
+          ]
+        },
+        {
+          "title": "Happy New Year From Around the Anime World: Counting Sheep Part II",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-ii/.245372",
+          "source": "Anime News Network – All Articles",
+          "feed_sources": [
+            "Anime News Network – All Articles"
+          ]
+        },
+        {
+          "title": "Happy New Year From Around the Anime World: Counting Sheep Part I",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-i/.245370",
+          "source": "Anime News Network – All Articles",
+          "feed_sources": [
+            "Anime News Network – All Articles"
+          ]
+        }
+      ]
+    },
+    {
       "id": "https://crunchyroll.com/news/latest/2026/12/31/fate-extra-record-game-opening-movie-theme-song",
       "title": "Fate/EXTRA Record Game Shares Opening Movie, Theme Song Details, Anime Short",
       "title_language": "en",
-      "score": 53,
-      "priority": "à examiner",
+      "score": 48,
+      "priority": "veille",
       "score_breakdown": {
         "relevance": 15,
-        "freshness": 79,
+        "freshness": 61,
         "independent_sources": 2,
         "article_volume": 2
       },
@@ -3787,41 +4190,251 @@
       ]
     },
     {
-      "id": "https://myanimelist.net/news/75120016?_location=rss",
-      "title": "Voice Actress Lynn Announces Marriage",
+      "id": "https://crunchyroll.com/news/latest/2027/1/1/everyones-darling-has-a-secret-anime-key-visual-ending-theme-song",
+      "title": "Everyone's Darling Has a Secret Anime Shares Idol-Filled Key Visual, Second Ending Theme Song",
       "title_language": "en",
-      "score": 49,
+      "score": 48,
       "priority": "veille",
       "score_breakdown": {
-        "relevance": 10,
-        "freshness": 98,
+        "relevance": 20,
+        "freshness": 94,
         "independent_sources": 1,
-        "article_volume": 2
+        "article_volume": 1
       },
-      "article_count": 2,
+      "article_count": 1,
       "source_count": 1,
       "sources": [
-        "MyAnimeList"
+        "Crunchyroll"
       ],
-      "published_at": "2027-01-01T05:19:12+00:00",
+      "published_at": "2027-01-01T15:45:00+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Voice Actress Lynn Announces Marriage",
+          "title": "Everyone's Darling Has a Secret Anime Shares Idol-Filled Key Visual, Second Ending Theme Song",
           "title_language": "en",
-          "url": "https://myanimelist.net/news/75120016?_location=rss",
-          "source": "MyAnimeList News – RSS",
+          "url": "https://crunchyroll.com/news/latest/2027/1/1/everyones-darling-has-a-secret-anime-key-visual-ending-theme-song",
+          "source": "Crunchyroll News – RSS",
           "feed_sources": [
-            "MyAnimeList News – RSS"
+            "Crunchyroll News – RSS"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2027/1/1/laid-back-camp-season-4-anime-april-1-2027-premiere-japan",
+      "title": "Laid-Back Camp Season 4 Anime Premieres on April 1, 2027",
+      "title_language": "en",
+      "score": 47,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 17,
+        "freshness": 95,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2027-01-01T16:38:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
         {
-          "title": "Voice Actress Maki Kawase Announces Marriage",
+          "title": "Laid-Back Camp Season 4 Anime Premieres on April 1, 2027",
           "title_language": "en",
-          "url": "https://myanimelist.net/news/75119938?_location=rss",
-          "source": "MyAnimeList News – RSS",
+          "url": "https://crunchyroll.com/news/latest/2027/1/1/laid-back-camp-season-4-anime-april-1-2027-premiere-japan",
+          "source": "Crunchyroll News – RSS",
           "feed_sources": [
-            "MyAnimeList News – RSS"
+            "Crunchyroll News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379",
+      "title": "Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut",
+      "title_language": "en",
+      "score": 47,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 20,
+        "freshness": 91,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2027-01-01T13:29:56+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – All Articles",
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/review/shonen-racket/volumes-1-3/.244850",
+      "title": "Shonen Racket Volumes 1-3 Manga Review",
+      "title_language": "en",
+      "score": 45,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 11,
+        "freshness": 96,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2027-01-01T17:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Shonen Racket Volumes 1-3 Manga Review",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/review/shonen-racket/volumes-1-3/.244850",
+          "source": "Anime News Network – All Articles",
+          "feed_sources": [
+            "Anime News Network – All Articles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/preview-guide/2027/winter/.244827",
+      "title": "The Winter 2027 Anime Preview Guide",
+      "title_language": "en",
+      "score": 45,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 15,
+        "freshness": 92,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2027-01-01T14:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "The Winter 2027 Anime Preview Guide",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/preview-guide/2027/winter/.244827",
+          "source": "Anime News Network – All Articles",
+          "feed_sources": [
+            "Anime News Network – All Articles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-junya-enoki-announce-marriage-to-tv-tokyo-announcer-yuka-takezaki/.245384",
+      "title": "Voice Actor Junya Enoki Announce Marriage to TV Tokyo Announcer Yuka Takezaki",
+      "title_language": "en",
+      "score": 44,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 9,
+        "freshness": 96,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2027-01-01T16:50:43+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Voice Actor Junya Enoki Announce Marriage to TV Tokyo Announcer Yuka Takezaki",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-junya-enoki-announce-marriage-to-tv-tokyo-announcer-yuka-takezaki/.245384",
+          "source": "Anime News Network – All Articles",
+          "feed_sources": [
+            "Anime News Network – All Articles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
+      "title": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7",
+      "title_language": "en",
+      "score": 44,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 20,
+        "freshness": 83,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2027-01-01T07:30:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – All Articles",
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2027/1/1/2027-anime-new-year-illustrations-roundup",
+      "title": "ROUNDUP: Ram into 2027 with Over 100 Anime New Year's Visuals and Illustrations",
+      "title_language": "en",
+      "score": 43,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 8,
+        "freshness": 92,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2027-01-01T14:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "ROUNDUP: Ram into 2027 with Over 100 Anime New Year's Visuals and Illustrations",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2027/1/1/2027-anime-new-year-illustrations-roundup",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
           ]
         }
       ]
@@ -3830,11 +4443,11 @@
       "id": "https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366",
       "title": "LONA Original Anime's 1st 4 Minutes Streamed",
       "title_language": "en",
-      "score": 44,
+      "score": 39,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 10,
-        "freshness": 94,
+        "freshness": 77,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -3859,45 +4472,14 @@
       ]
     },
     {
-      "id": "https://myanimelist.net/news/75119815?_location=rss",
-      "title": "Voice Actor Junya Enoki Announces Marriage",
-      "title_language": "en",
-      "score": 43,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 5,
-        "freshness": 95,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MyAnimeList"
-      ],
-      "published_at": "2027-01-01T03:27:10+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Voice Actor Junya Enoki Announces Marriage",
-          "title_language": "en",
-          "url": "https://myanimelist.net/news/75119815?_location=rss",
-          "source": "MyAnimeList News – RSS",
-          "feed_sources": [
-            "MyAnimeList News – RSS"
-          ]
-        }
-      ]
-    },
-    {
       "id": "https://www.animenewsnetwork.com/review/chimney-town/frozen-in-time/anime-film/.244288",
       "title": "CHIMNEY TOWN: Frozen in Time Anime Film Review",
       "title_language": "en",
-      "score": 43,
+      "score": 38,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 20,
-        "freshness": 81,
+        "freshness": 63,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -3924,11 +4506,11 @@
       "id": "https://crunchyroll.com/news/announcements/2026/12/31/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-anime-stream-crunchyroll",
       "title": "MONOGATARI Series OFF & MONSTER Season Wazamonogatari Karen Ogre Anime Available to Stream on Crunchyroll",
       "title_language": "en",
-      "score": 42,
+      "score": 37,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 19,
-        "freshness": 78,
+        "freshness": 60,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -3955,11 +4537,11 @@
       "id": "https://crunchyroll.com/news/latest/2026/12/31/the-worlds-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-season-2-anime-lugh-maha-character-trailer",
       "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2 Anime Highlights Lugh and Maha in New Character Trailer",
       "title_language": "en",
-      "score": 42,
+      "score": 37,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 19,
-        "freshness": 78,
+        "freshness": 60,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -3986,11 +4568,11 @@
       "id": "https://www.animenewsnetwork.com/interest/2026-12-31/former-nmb48-idol-sayaka-yamamoto-announces-marriage/.245358",
       "title": "Former NMB48 Idol Sayaka Yamamoto Announces Marriage",
       "title_language": "en",
-      "score": 41,
+      "score": 36,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 5,
-        "freshness": 90,
+        "freshness": 72,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4017,11 +4599,11 @@
       "id": "https://www.animenewsnetwork.com/news/2026-12-31/live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10/.245365",
       "title": "Live-Action City Hunter 2 Film to Stream on Netflix on April 10",
       "title_language": "en",
-      "score": 41,
+      "score": 35,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 5,
-        "freshness": 89,
+        "freshness": 71,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4037,132 +4619,6 @@
           "title": "Live-Action City Hunter 2 Film to Stream on Netflix on April 10",
           "title_language": "en",
           "url": "https://www.animenewsnetwork.com/news/2026-12-31/live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10/.245365",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://myanimelist.net/news/75117957?_location=rss",
-      "title": "Rock Band Unison Square Garden Returns from Hiatus",
-      "title_language": "en",
-      "score": 39,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 5,
-        "freshness": 82,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MyAnimeList"
-      ],
-      "published_at": "2026-12-31T18:09:31+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Rock Band Unison Square Garden Returns from Hiatus",
-          "title_language": "en",
-          "url": "https://myanimelist.net/news/75117957?_location=rss",
-          "source": "MyAnimeList News – RSS",
-          "feed_sources": [
-            "MyAnimeList News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/features/2026/12/31/best-anime-moments-2026",
-      "title": "10 Best Anime Moments of 2026 to Ring in the New Year",
-      "title_language": "en",
-      "score": 39,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 79,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-31T16:00:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "10 Best Anime Moments of 2026 to Ring in the New Year",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/features/2026/12/31/best-anime-moments-2026",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
-      "title": "North American Anime, Manga Releases, December 27-January 2",
-      "title_language": "en",
-      "score": 35,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 20,
-        "freshness": 54,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-30T22:00:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "North American Anime, Manga Releases, December 27-January 2",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
-      "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
-      "title_language": "en",
-      "score": 34,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 15,
-        "freshness": 53,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-30T21:30:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
           "source": "Anime News Network – News",
           "feed_sources": [
             "Anime News Network – All Articles",
@@ -4213,42 +4669,63 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-anime-trailer-cast-theme-songs",
-      "title": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs",
+      "id": "https://myanimelist.net/news/75117957?_location=rss",
+      "title": "Rock Band Unison Square Garden Returns from Hiatus",
       "title_language": "en",
-      "score": 32,
+      "score": 33,
       "priority": "veille",
       "score_breakdown": {
-        "relevance": 13,
-        "freshness": 9,
-        "independent_sources": 2,
-        "article_volume": 2
+        "relevance": 5,
+        "freshness": 64,
+        "independent_sources": 1,
+        "article_volume": 1
       },
-      "article_count": 2,
-      "source_count": 2,
+      "article_count": 1,
+      "source_count": 1,
       "sources": [
-        "Anime News Network",
-        "Crunchyroll"
+        "MyAnimeList"
       ],
-      "published_at": "2026-12-29T13:47:00+00:00",
-      "status": "multi-source à confirmer",
+      "published_at": "2026-12-31T18:09:31+00:00",
+      "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs",
+          "title": "Rock Band Unison Square Garden Returns from Hiatus",
           "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-anime-trailer-cast-theme-songs",
+          "url": "https://myanimelist.net/news/75117957?_location=rss",
+          "source": "MyAnimeList News – RSS",
+          "feed_sources": [
+            "MyAnimeList News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/features/2026/12/31/best-anime-moments-2026",
+      "title": "10 Best Anime Moments of 2026 to Ring in the New Year",
+      "title_language": "en",
+      "score": 33,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 8,
+        "freshness": 61,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "10 Best Anime Moments of 2026 to Ring in the New Year",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/features/2026/12/31/best-anime-moments-2026",
           "source": "Crunchyroll News – RSS",
           "feed_sources": [
             "Crunchyroll News – RSS"
-          ]
-        },
-        {
-          "title": "Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – News"
           ]
         }
       ]
@@ -4295,14 +4772,14 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/review/rent-a-girlfriend-season-5/anime-series/.244306",
-      "title": "Rent-A-Girlfriend Season 5 Anime Series Review",
+      "id": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
+      "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
       "title_language": "en",
-      "score": 31,
+      "score": 28,
       "priority": "veille",
       "score_breakdown": {
-        "relevance": 12,
-        "freshness": 47,
+        "relevance": 15,
+        "freshness": 36,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4311,16 +4788,17 @@
       "sources": [
         "Anime News Network"
       ],
-      "published_at": "2026-12-30T17:00:00+00:00",
+      "published_at": "2026-12-30T21:30:00+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Rent-A-Girlfriend Season 5 Anime Series Review",
+          "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
           "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/review/rent-a-girlfriend-season-5/anime-series/.244306",
-          "source": "Anime News Network – All Articles",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
+          "source": "Anime News Network – News",
           "feed_sources": [
-            "Anime News Network – All Articles"
+            "Anime News Network – All Articles",
+            "Anime News Network – News"
           ]
         }
       ]
@@ -4329,11 +4807,11 @@
       "id": "https://www.animenewsnetwork.com/news/2026-12-30/omori-manga-switches-to-bimonthly-serialization/.245191",
       "title": "OMORI Manga Switches to Bimonthly Serialization",
       "title_language": "en",
-      "score": 30,
+      "score": 25,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 50,
+        "freshness": 32,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4358,14 +4836,45 @@
       ]
     },
     {
+      "id": "https://www.animenewsnetwork.com/review/rent-a-girlfriend-season-5/anime-series/.244306",
+      "title": "Rent-A-Girlfriend Season 5 Anime Series Review",
+      "title_language": "en",
+      "score": 25,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 12,
+        "freshness": 29,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-30T17:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Rent-A-Girlfriend Season 5 Anime Series Review",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/review/rent-a-girlfriend-season-5/anime-series/.244306",
+          "source": "Anime News Network – All Articles",
+          "feed_sources": [
+            "Anime News Network – All Articles"
+          ]
+        }
+      ]
+    },
+    {
       "id": "https://www.animenewsnetwork.com/news/2026-12-30/march-on-earth-mikase-hayashi-launches-new-manga-in-january/.245199",
       "title": "March on Earth's Mikase Hayashi Launches New Manga in January",
       "title_language": "en",
-      "score": 30,
+      "score": 24,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 49,
+        "freshness": 31,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4393,11 +4902,11 @@
       "id": "https://www.animenewsnetwork.com/news/2026-12-30/duel-masters-gt-manga-launches-4th-part-girls-of-traversal/.245349",
       "title": "Duel Masters GT Manga Launches 4th Part 'Girls of Traversal'",
       "title_language": "en",
-      "score": 29,
+      "score": 24,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 47,
+        "freshness": 29,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4413,293 +4922,6 @@
           "title": "Duel Masters GT Manga Launches 4th Part 'Girls of Traversal'",
           "title_language": "en",
           "url": "https://www.animenewsnetwork.com/news/2026-12-30/duel-masters-gt-manga-launches-4th-part-girls-of-traversal/.245349",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-30/akira-akatsuki-to-end-glico-with-landmines-manga-on-january-8/.245292",
-      "title": "Akira Akatsuki to End Glico With Landmines Manga on January 8",
-      "title_language": "en",
-      "score": 29,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 15,
-        "freshness": 37,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-30T09:32:38+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Akira Akatsuki to End Glico With Landmines Manga on January 8",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-30/akira-akatsuki-to-end-glico-with-landmines-manga-on-january-8/.245292",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-30/k-manga-reports-data-breach-for-3rd-party-service-karte/.245339",
-      "title": "K MANGA Reports Data Breach for 3rd-Party Service KARTE",
-      "title_language": "en",
-      "score": 28,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 44,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-30T15:00:42+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "K MANGA Reports Data Breach for 3rd-Party Service KARTE",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-30/k-manga-reports-data-breach-for-3rd-party-service-karte/.245339",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-30/the-fed-up-office-lady-wants-to-serve-the-villainess-manga-to-end-in-volume-8/.245340",
-      "title": "The Fed-Up Office Lady Wants to Serve the Villainess Manga to End in Volume 8",
-      "title_language": "en",
-      "score": 27,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 11,
-        "freshness": 37,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-30T09:19:41+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "The Fed-Up Office Lady Wants to Serve the Villainess Manga to End in Volume 8",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-30/the-fed-up-office-lady-wants-to-serve-the-villainess-manga-to-end-in-volume-8/.245340",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280",
-      "title": "Shunji Etō's New Manga Launches on WEBTOON in 9 Languages",
-      "title_language": "en",
-      "score": 26,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 37,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-30T09:38:22+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Shunji Etō's New Manga Launches on WEBTOON in 9 Languages",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-30/doshi-shojo-yo-teki-o-ute-manga-about-female-ww2-soviet-sniper-enters-last-arc/.245341",
-      "title": "'Dōshi Shōjo yo, Teki o Ute' Manga About Female WW2 Soviet Sniper Enters Last Arc",
-      "title_language": "en",
-      "score": 26,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 37,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-30T09:26:25+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "'Dōshi Shōjo yo, Teki o Ute' Manga About Female WW2 Soviet Sniper Enters Last Arc",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-30/doshi-shojo-yo-teki-o-ute-manga-about-female-ww2-soviet-sniper-enters-last-arc/.245341",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/review/psyren/episode-10/.245335",
-      "title": "Psyren ‒ Episode 10",
-      "title_language": "en",
-      "score": 26,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 25,
-        "freshness": 17,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-29T19:30:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Psyren ‒ Episode 10",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/review/psyren/episode-10/.245335",
-          "source": "Anime News Network – All Articles",
-          "feed_sources": [
-            "Anime News Network – All Articles"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/piero-karasu-shimazu-the-saint-teacher-witchcraft-is-progressive-manga-ends/.245233",
-      "title": "Piero Karasu, Shimazu's The Saint Teacher's Witchcraft Is Progressive! Manga Ends",
-      "title_language": "en",
-      "score": 25,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 11,
-        "freshness": 29,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-30T04:00:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Piero Karasu, Shimazu's The Saint Teacher's Witchcraft Is Progressive! Manga Ends",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/piero-karasu-shimazu-the-saint-teacher-witchcraft-is-progressive-manga-ends/.245233",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-30/kou-fumimura-manga-lover-manga-ends/.245232",
-      "title": "Kou Fumimura's Manga Lover Manga Ends",
-      "title_language": "en",
-      "score": 24,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 31,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Kou Fumimura's Manga Lover Manga Ends",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-30/kou-fumimura-manga-lover-manga-ends/.245232",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/chihiro-orihi-mushihara-juji-tonbo-wa-sora-o-tobanai-manga-ends/.245270",
-      "title": "Chihiro Orihi, Mushihara's Jūji Tonbo wa Sora o Tobanai Manga Ends",
-      "title_language": "en",
-      "score": 24,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 11,
-        "freshness": 26,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-30T02:00:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Chihiro Orihi, Mushihara's Jūji Tonbo wa Sora o Tobanai Manga Ends",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/chihiro-orihi-mushihara-juji-tonbo-wa-sora-o-tobanai-manga-ends/.245270",
           "source": "Anime News Network – News",
           "feed_sources": [
             "Anime News Network – All Articles",
@@ -4802,14 +5024,14 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/takuma-morishige-o-ga-neko-ni-natta-manga-ends/.245234",
-      "title": "Takuma Morishige's Ō ga Neko ni Natta Manga Ends",
+      "id": "https://www.animenewsnetwork.com/news/2026-12-30/k-manga-reports-data-breach-for-3rd-party-service-karte/.245339",
+      "title": "K MANGA Reports Data Breach for 3rd-Party Service KARTE",
       "title_language": "en",
       "score": 23,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 28,
+        "freshness": 26,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4818,13 +5040,13 @@
       "sources": [
         "Anime News Network"
       ],
-      "published_at": "2026-12-30T03:00:00+00:00",
+      "published_at": "2026-12-30T15:00:42+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Takuma Morishige's Ō ga Neko ni Natta Manga Ends",
+          "title": "K MANGA Reports Data Breach for 3rd-Party Service KARTE",
           "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/takuma-morishige-o-ga-neko-ni-natta-manga-ends/.245234",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-30/k-manga-reports-data-breach-for-3rd-party-service-karte/.245339",
           "source": "Anime News Network – News",
           "feed_sources": [
             "Anime News Network – All Articles",
@@ -4834,14 +5056,14 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
-      "title": "Before You Go Extinct Manga Duo Launch New Manga",
+      "id": "https://www.animenewsnetwork.com/news/2026-12-30/akira-akatsuki-to-end-glico-with-landmines-manga-on-january-8/.245292",
+      "title": "Akira Akatsuki to End Glico With Landmines Manga on January 8",
       "title_language": "en",
       "score": 23,
       "priority": "veille",
       "score_breakdown": {
-        "relevance": 8,
-        "freshness": 25,
+        "relevance": 15,
+        "freshness": 19,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4850,94 +5072,29 @@
       "sources": [
         "Anime News Network"
       ],
-      "published_at": "2026-12-30T01:00:00+00:00",
+      "published_at": "2026-12-30T09:32:38+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Before You Go Extinct Manga Duo Launch New Manga",
+          "title": "Akira Akatsuki to End Glico With Landmines Manga on January 8",
           "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-30/akira-akatsuki-to-end-glico-with-landmines-manga-on-january-8/.245292",
           "source": "Anime News Network – News",
           "feed_sources": [
-            "Anime News Network – All Articles",
             "Anime News Network – News"
           ]
         }
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/let-me-listen-to-your-heartbeat-manga-ends/.245269",
-      "title": "Let Me Listen to Your Heartbeat Manga Ends",
-      "title_language": "en",
-      "score": 23,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 11,
-        "freshness": 24,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-30T00:00:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Let Me Listen to Your Heartbeat Manga Ends",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/let-me-listen-to-your-heartbeat-manga-ends/.245269",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
-      "title": "Fall in Love Like a Comic's Chitose Yagami Launches New Manga",
-      "title_language": "en",
-      "score": 22,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 22,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-29T23:00:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Fall in Love Like a Comic's Chitose Yagami Launches New Manga",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/gundam-wing-0.5-point-half-preventer-7-manga-ends/.245283",
-      "title": "Gundam Wing 0.5 Point Half Preventer-7 Manga Ends",
+      "id": "https://www.animenewsnetwork.com/news/2026-12-30/the-fed-up-office-lady-wants-to-serve-the-villainess-manga-to-end-in-volume-8/.245340",
+      "title": "The Fed-Up Office Lady Wants to Serve the Villainess Manga to End in Volume 8",
       "title_language": "en",
       "score": 22,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 11,
-        "freshness": 21,
+        "freshness": 19,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -4946,48 +5103,16 @@
       "sources": [
         "Anime News Network"
       ],
-      "published_at": "2026-12-29T22:00:00+00:00",
+      "published_at": "2026-12-30T09:19:41+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Gundam Wing 0.5 Point Half Preventer-7 Manga Ends",
+          "title": "The Fed-Up Office Lady Wants to Serve the Villainess Manga to End in Volume 8",
           "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/gundam-wing-0.5-point-half-preventer-7-manga-ends/.245283",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-30/the-fed-up-office-lady-wants-to-serve-the-villainess-manga-to-end-in-volume-8/.245340",
           "source": "Anime News Network – News",
           "feed_sources": [
-            "Anime News Network – All Articles",
             "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://myanimelist.net/news/75109594?_location=rss",
-      "title": "'Mou Ippon!' Creator Begins New Manga 'Hoshikuzu Cross' in January 2027",
-      "title_language": "en",
-      "score": 22,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 17,
-        "freshness": 14,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MyAnimeList"
-      ],
-      "published_at": "2026-12-29T17:17:04+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "'Mou Ippon!' Creator Begins New Manga 'Hoshikuzu Cross' in January 2027",
-          "title_language": "en",
-          "url": "https://myanimelist.net/news/75109594?_location=rss",
-          "source": "MyAnimeList News – RSS",
-          "feed_sources": [
-            "MyAnimeList News – RSS"
           ]
         }
       ]
@@ -5086,70 +5211,8 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/25/firefly-wedding-season-2-anime-announced-for-2027",
-      "title": "Firefly Wedding Season 2 Anime Announced for 2027",
-      "title_language": "en",
-      "score": 22,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 27,
-        "freshness": 0,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-25T15:53:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Firefly Wedding Season 2 Anime Announced for 2027",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/25/firefly-wedding-season-2-anime-announced-for-2027",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/25/sometimes-even-reality-is-a-lie-anime-teaser-visual",
-      "title": "Sometimes Even Reality Is a Lie! Anime Reveals Teaser Visual",
-      "title_language": "en",
-      "score": 22,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 28,
-        "freshness": 0,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-25T15:06:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Sometimes Even Reality Is a Lie! Anime Reveals Teaser Visual",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/25/sometimes-even-reality-is-a-lie-anime-teaser-visual",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/toaru-anbu-no-item-manga-ends/.245293",
-      "title": "Toaru Anbu no Item Manga Ends",
+      "id": "https://www.animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280",
+      "title": "Shunji Etō's New Manga Launches on WEBTOON in 9 Languages",
       "title_language": "en",
       "score": 21,
       "priority": "veille",
@@ -5164,16 +5227,46 @@
       "sources": [
         "Anime News Network"
       ],
-      "published_at": "2026-12-29T21:00:00+00:00",
+      "published_at": "2026-12-30T09:38:22+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Toaru Anbu no Item Manga Ends",
+          "title": "Shunji Etō's New Manga Launches on WEBTOON in 9 Languages",
           "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/toaru-anbu-no-item-manga-ends/.245293",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280",
           "source": "Anime News Network – News",
           "feed_sources": [
-            "Anime News Network – All Articles",
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-30/doshi-shojo-yo-teki-o-ute-manga-about-female-ww2-soviet-sniper-enters-last-arc/.245341",
+      "title": "'Dōshi Shōjo yo, Teki o Ute' Manga About Female WW2 Soviet Sniper Enters Last Arc",
+      "title_language": "en",
+      "score": 21,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 8,
+        "freshness": 19,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-30T09:26:25+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "'Dōshi Shōjo yo, Teki o Ute' Manga About Female WW2 Soviet Sniper Enters Last Arc",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-30/doshi-shojo-yo-teki-o-ute-manga-about-female-ww2-soviet-sniper-enters-last-arc/.245341",
+          "source": "Anime News Network – News",
+          "feed_sources": [
             "Anime News Network – News"
           ]
         }
@@ -5237,37 +5330,6 @@
           "source": "Crunchyroll News – RSS",
           "feed_sources": [
             "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://myanimelist.net/news/75097229?_location=rss",
-      "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
-      "title_language": "en",
-      "score": 21,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 24,
-        "freshness": 0,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MyAnimeList"
-      ],
-      "published_at": "2026-12-26T14:01:32+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
-          "title_language": "en",
-          "url": "https://myanimelist.net/news/75097229?_location=rss",
-          "source": "MyAnimeList News – RSS",
-          "feed_sources": [
-            "MyAnimeList News – RSS"
           ]
         }
       ]
@@ -5366,102 +5428,6 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294",
-      "title": "Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga",
-      "title_language": "en",
-      "score": 20,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 18,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-29T20:00:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
-      "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
-      "title_language": "en",
-      "score": 20,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 17,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-29T19:00:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
-      "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
-      "title_language": "en",
-      "score": 20,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 15,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-29T18:00:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – All Articles",
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
       "id": "https://crunchyroll.com/news/latest/2026/12/28/ruridragon-anime-1st-teaser-trailer-fall-2027-premiere-ruri-casting-kyoto-animation-staff",
       "title": "RuriDragon Anime Gets 1st Teaser Trailer, Fall 2027 Premiere",
       "title_language": "en",
@@ -5524,37 +5490,6 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/25/the-vermilion-mask-anime-collaboration-music-video",
-      "title": "The Vermilion Mask Anime Shares Collaboration Music Video",
-      "title_language": "en",
-      "score": 20,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 23,
-        "freshness": 0,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-25T15:40:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "The Vermilion Mask Anime Shares Collaboration Music Video",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/25/the-vermilion-mask-anime-collaboration-music-video",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9662/",
       "title": "Chainsaw Man: Assassins Arc TV Anime to Air in Summer 2027, New Cast and Trailer Revealed",
       "title_language": "en",
@@ -5586,63 +5521,94 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/features/2026/12/29/favorite-anime-donghua-crunchyroll-news-2026",
-      "title": "Year in Review: Our Favorite Anime, Donghua, Moments & More From 2026",
+      "id": "https://www.animenewsnetwork.com/news/2026-12-30/kou-fumimura-manga-lover-manga-ends/.245232",
+      "title": "Kou Fumimura's Manga Lover Manga Ends",
       "title_language": "en",
       "score": 19,
       "priority": "veille",
       "score_breakdown": {
         "relevance": 8,
-        "freshness": 14,
+        "freshness": 13,
         "independent_sources": 1,
         "article_volume": 1
       },
       "article_count": 1,
       "source_count": 1,
       "sources": [
-        "Crunchyroll"
+        "Anime News Network"
       ],
-      "published_at": "2026-12-29T17:00:00+00:00",
+      "published_at": "2026-12-30T05:00:00+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Year in Review: Our Favorite Anime, Donghua, Moments & More From 2026",
+          "title": "Kou Fumimura's Manga Lover Manga Ends",
           "title_language": "en",
-          "url": "https://crunchyroll.com/news/features/2026/12/29/favorite-anime-donghua-crunchyroll-news-2026",
-          "source": "Crunchyroll News – RSS",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-30/kou-fumimura-manga-lover-manga-ends/.245232",
+          "source": "Anime News Network – News",
           "feed_sources": [
-            "Crunchyroll News – RSS"
+            "Anime News Network – News"
           ]
         }
       ]
     },
     {
-      "id": "https://myanimelist.net/news/75108513?_location=rss",
-      "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
+      "id": "https://www.animenewsnetwork.com/news/2026-12-29/piero-karasu-shimazu-the-saint-teacher-witchcraft-is-progressive-manga-ends/.245233",
+      "title": "Piero Karasu, Shimazu's The Saint Teacher's Witchcraft Is Progressive! Manga Ends",
       "title_language": "en",
       "score": 19,
       "priority": "veille",
       "score_breakdown": {
-        "relevance": 17,
-        "freshness": 4,
+        "relevance": 11,
+        "freshness": 11,
         "independent_sources": 1,
         "article_volume": 1
       },
       "article_count": 1,
       "source_count": 1,
       "sources": [
-        "MyAnimeList"
+        "Anime News Network"
       ],
-      "published_at": "2026-12-29T09:44:34+00:00",
+      "published_at": "2026-12-30T04:00:00+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
+          "title": "Piero Karasu, Shimazu's The Saint Teacher's Witchcraft Is Progressive! Manga Ends",
           "title_language": "en",
-          "url": "https://myanimelist.net/news/75108513?_location=rss",
-          "source": "MyAnimeList News – RSS",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-29/piero-karasu-shimazu-the-saint-teacher-witchcraft-is-progressive-manga-ends/.245233",
+          "source": "Anime News Network – News",
           "feed_sources": [
-            "MyAnimeList News – RSS"
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-29/chihiro-orihi-mushihara-juji-tonbo-wa-sora-o-tobanai-manga-ends/.245270",
+      "title": "Chihiro Orihi, Mushihara's Jūji Tonbo wa Sora o Tobanai Manga Ends",
+      "title_language": "en",
+      "score": 19,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 11,
+        "freshness": 8,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-30T02:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Chihiro Orihi, Mushihara's Jūji Tonbo wa Sora o Tobanai Manga Ends",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-29/chihiro-orihi-mushihara-juji-tonbo-wa-sora-o-tobanai-manga-ends/.245270",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – News"
           ]
         }
       ]
@@ -6007,14 +5973,14 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
-      "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
+      "id": "https://www.animenewsnetwork.com/news/2026-12-29/takuma-morishige-o-ga-neko-ni-natta-manga-ends/.245234",
+      "title": "Takuma Morishige's Ō ga Neko ni Natta Manga Ends",
       "title_language": "en",
       "score": 18,
       "priority": "veille",
       "score_breakdown": {
-        "relevance": 5,
-        "freshness": 12,
+        "relevance": 8,
+        "freshness": 10,
         "independent_sources": 1,
         "article_volume": 1
       },
@@ -6023,16 +5989,109 @@
       "sources": [
         "Anime News Network"
       ],
-      "published_at": "2026-12-29T16:00:00+00:00",
+      "published_at": "2026-12-30T03:00:00+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
+          "title": "Takuma Morishige's Ō ga Neko ni Natta Manga Ends",
           "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-29/takuma-morishige-o-ga-neko-ni-natta-manga-ends/.245234",
           "source": "Anime News Network – News",
           "feed_sources": [
             "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-29/let-me-listen-to-your-heartbeat-manga-ends/.245269",
+      "title": "Let Me Listen to Your Heartbeat Manga Ends",
+      "title_language": "en",
+      "score": 18,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 11,
+        "freshness": 6,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Let Me Listen to Your Heartbeat Manga Ends",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-29/let-me-listen-to-your-heartbeat-manga-ends/.245269",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://myanimelist.net/news/75109594?_location=rss",
+      "title": "'Mou Ippon!' Creator Begins New Manga 'Hoshikuzu Cross' in January 2027",
+      "title_language": "en",
+      "score": 18,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 17,
+        "freshness": 0,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "MyAnimeList"
+      ],
+      "published_at": "2026-12-29T17:17:04+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "'Mou Ippon!' Creator Begins New Manga 'Hoshikuzu Cross' in January 2027",
+          "title_language": "en",
+          "url": "https://myanimelist.net/news/75109594?_location=rss",
+          "source": "MyAnimeList News – RSS",
+          "feed_sources": [
+            "MyAnimeList News – RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://myanimelist.net/news/75108513?_location=rss",
+      "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
+      "title_language": "en",
+      "score": 18,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 17,
+        "freshness": 0,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "MyAnimeList"
+      ],
+      "published_at": "2026-12-29T09:44:34+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
+          "title_language": "en",
+          "url": "https://myanimelist.net/news/75108513?_location=rss",
+          "source": "MyAnimeList News – RSS",
+          "feed_sources": [
+            "MyAnimeList News – RSS"
           ]
         }
       ]
@@ -6092,37 +6151,6 @@
           "title": "Millennium Family Anime Reveals April 2027 Broadcast in New Trailer",
           "title_language": "en",
           "url": "https://crunchyroll.com/news/latest/2026/12/27/millennium-family-anime-april-2027-broadcast-trailer",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://crunchyroll.com/news/latest/2026/12/27/blue-box-season-3-anime-announced",
-      "title": "Blue Box Season 3 Anime Announced",
-      "title_language": "en",
-      "score": 18,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 17,
-        "freshness": 0,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-27T08:20:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Blue Box Season 3 Anime Announced",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/27/blue-box-season-3-anime-announced",
           "source": "Crunchyroll News – RSS",
           "feed_sources": [
             "Crunchyroll News – RSS"
@@ -6250,6 +6278,99 @@
           "source": "Japan Anime News – ORICON RSS",
           "feed_sources": [
             "Japan Anime News – ORICON RSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
+      "title": "Before You Go Extinct Manga Duo Launch New Manga",
+      "title_language": "en",
+      "score": 17,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 8,
+        "freshness": 7,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-30T01:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Before You Go Extinct Manga Duo Launch New Manga",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-29/gundam-wing-0.5-point-half-preventer-7-manga-ends/.245283",
+      "title": "Gundam Wing 0.5 Point Half Preventer-7 Manga Ends",
+      "title_language": "en",
+      "score": 17,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 11,
+        "freshness": 3,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-29T22:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Gundam Wing 0.5 Point Half Preventer-7 Manga Ends",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-29/gundam-wing-0.5-point-half-preventer-7-manga-ends/.245283",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-anime-trailer-cast-theme-songs",
+      "title": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs",
+      "title_language": "en",
+      "score": 17,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 13,
+        "freshness": 0,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-29T13:47:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-anime-trailer-cast-theme-songs",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
           ]
         }
       ]
@@ -6441,8 +6562,8 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328",
-      "title": "'Ippon' Again! Creator Yu Muraoka Launches Lacrosse Manga",
+      "id": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
+      "title": "Fall in Love Like a Comic's Chitose Yagami Launches New Manga",
       "title_language": "en",
       "score": 16,
       "priority": "veille",
@@ -6457,106 +6578,13 @@
       "sources": [
         "Anime News Network"
       ],
-      "published_at": "2026-12-29T10:12:23+00:00",
+      "published_at": "2026-12-29T23:00:00+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "'Ippon' Again! Creator Yu Muraoka Launches Lacrosse Manga",
+          "title": "Fall in Love Like a Comic's Chitose Yagami Launches New Manga",
           "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327",
-      "title": "Yū Ōhashi, Teito Yuzuriha to Launch Topman Manga on January 12",
-      "title_language": "en",
-      "score": 16,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 4,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-29T10:01:46+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Yū Ōhashi, Teito Yuzuriha to Launch Topman Manga on January 12",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326",
-      "title": "Silent Hill f Manga About Fox Mask Delayed to February 2027",
-      "title_language": "en",
-      "score": 16,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 8,
-        "freshness": 4,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-29T09:38:53+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "Silent Hill f Manga About Fox Mask Delayed to February 2027",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326",
-          "source": "Anime News Network – News",
-          "feed_sources": [
-            "Anime News Network – News"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
-      "title": "The Happiest In The World! Manga Ends in Next Chapter",
-      "title_language": "en",
-      "score": 16,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 11,
-        "freshness": 0,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Anime News Network"
-      ],
-      "published_at": "2026-12-29T04:00:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "The Happiest In The World! Manga Ends in Next Chapter",
-          "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
           "source": "Anime News Network – News",
           "feed_sources": [
             "Anime News Network – News"
@@ -6751,37 +6779,6 @@
       ]
     },
     {
-      "id": "https://crunchyroll.com/news/latest/2026/12/25/2026-anime-holiday-christmas-visuals-illustrations-roundup",
-      "title": "ROUNDUP: Anime Celebrate 2026 Holiday Season with Festive Visuals and Illustrations",
-      "title_language": "en",
-      "score": 16,
-      "priority": "veille",
-      "score_breakdown": {
-        "relevance": 12,
-        "freshness": 0,
-        "independent_sources": 1,
-        "article_volume": 1
-      },
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Crunchyroll"
-      ],
-      "published_at": "2026-12-25T13:56:00+00:00",
-      "status": "signal à surveiller",
-      "articles": [
-        {
-          "title": "ROUNDUP: Anime Celebrate 2026 Holiday Season with Festive Visuals and Illustrations",
-          "title_language": "en",
-          "url": "https://crunchyroll.com/news/latest/2026/12/25/2026-anime-holiday-christmas-visuals-illustrations-roundup",
-          "source": "Crunchyroll News – RSS",
-          "feed_sources": [
-            "Crunchyroll News – RSS"
-          ]
-        }
-      ]
-    },
-    {
       "id": "https://us.oricon-group.com/news/9688/",
       "title": "Chiikawa Anime to Resume New Episodes on January 5, 2027; New Year's Episode Stills Revealed",
       "title_language": "en",
@@ -6937,39 +6934,39 @@
       ]
     },
     {
-      "id": "https://us.oricon-group.com/news/9658/",
-      "title": "Ranma1/2 Season 3 Episode 36 Story & Preview Stills Released: HOLD ME CLOSE",
+      "id": "https://www.animenewsnetwork.com/news/2026-12-29/toaru-anbu-no-item-manga-ends/.245293",
+      "title": "Toaru Anbu no Item Manga Ends",
       "title_language": "en",
-      "score": 16,
+      "score": 15,
       "priority": "veille",
       "score_breakdown": {
-        "relevance": 10,
-        "freshness": 0,
+        "relevance": 8,
+        "freshness": 1,
         "independent_sources": 1,
         "article_volume": 1
       },
       "article_count": 1,
       "source_count": 1,
       "sources": [
-        "ORICON / Japan Anime News"
+        "Anime News Network"
       ],
-      "published_at": "2026-12-18T23:30:00+00:00",
+      "published_at": "2026-12-29T21:00:00+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Ranma1/2 Season 3 Episode 36 Story & Preview Stills Released: HOLD ME CLOSE",
+          "title": "Toaru Anbu no Item Manga Ends",
           "title_language": "en",
-          "url": "https://us.oricon-group.com/news/9658/",
-          "source": "Japan Anime News – ORICON RSS",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-29/toaru-anbu-no-item-manga-ends/.245293",
+          "source": "Anime News Network – News",
           "feed_sources": [
-            "Japan Anime News – ORICON RSS"
+            "Anime News Network – News"
           ]
         }
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303",
-      "title": "Moriarty the Patriot Manga Takes 1-Issue Break",
+      "id": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294",
+      "title": "Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga",
       "title_language": "en",
       "score": 15,
       "priority": "veille",
@@ -6984,13 +6981,13 @@
       "sources": [
         "Anime News Network"
       ],
-      "published_at": "2026-12-29T05:00:00+00:00",
+      "published_at": "2026-12-29T20:00:00+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Moriarty the Patriot Manga Takes 1-Issue Break",
+          "title": "Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga",
           "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294",
           "source": "Anime News Network – News",
           "feed_sources": [
             "Anime News Network – News"
@@ -6999,8 +6996,8 @@
       ]
     },
     {
-      "id": "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189",
-      "title": "Heavenly Delusion Manga Enters Final Arc",
+      "id": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
+      "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
       "title_language": "en",
       "score": 15,
       "priority": "veille",
@@ -7015,16 +7012,78 @@
       "sources": [
         "Anime News Network"
       ],
-      "published_at": "2026-12-29T03:00:00+00:00",
+      "published_at": "2026-12-29T19:00:00+00:00",
       "status": "signal à surveiller",
       "articles": [
         {
-          "title": "Heavenly Delusion Manga Enters Final Arc",
+          "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
           "title_language": "en",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
           "source": "Anime News Network – News",
           "feed_sources": [
             "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
+      "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
+      "title_language": "en",
+      "score": 15,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 8,
+        "freshness": 0,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Anime News Network"
+      ],
+      "published_at": "2026-12-29T18:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
+          "title_language": "en",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
+          "source": "Anime News Network – News",
+          "feed_sources": [
+            "Anime News Network – News"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://crunchyroll.com/news/features/2026/12/29/favorite-anime-donghua-crunchyroll-news-2026",
+      "title": "Year in Review: Our Favorite Anime, Donghua, Moments & More From 2026",
+      "title_language": "en",
+      "score": 15,
+      "priority": "veille",
+      "score_breakdown": {
+        "relevance": 8,
+        "freshness": 0,
+        "independent_sources": 1,
+        "article_volume": 1
+      },
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Crunchyroll"
+      ],
+      "published_at": "2026-12-29T17:00:00+00:00",
+      "status": "signal à surveiller",
+      "articles": [
+        {
+          "title": "Year in Review: Our Favorite Anime, Donghua, Moments & More From 2026",
+          "title_language": "en",
+          "url": "https://crunchyroll.com/news/features/2026/12/29/favorite-anime-donghua-crunchyroll-news-2026",
+          "source": "Crunchyroll News – RSS",
+          "feed_sources": [
+            "Crunchyroll News – RSS"
           ]
         }
       ]

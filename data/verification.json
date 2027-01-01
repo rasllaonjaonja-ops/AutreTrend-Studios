@@ -1,7 +1,7 @@
 {
-  "checked_at": "2027-01-01T07:01:57.267674+00:00",
+  "checked_at": "2027-01-01T19:56:10.918401+00:00",
   "checked_articles": 25,
-  "official_link_found": 0,
+  "official_link_found": 1,
   "errors": [],
   "checks": [
     {
@@ -68,24 +68,6 @@
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
-      "title": "Sometimes Even Reality Is a Lie! Anime Reveals Teaser Visual",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/25/sometimes-even-reality-is-a-lie-anime-teaser-visual",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-25T15:06:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
-      "title": "Firefly Wedding Season 2 Anime Announced for 2027",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/25/firefly-wedding-season-2-anime-announced-for-2027",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-25T15:53:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
       "title": "Jack-of-All-Trades, Party of None Season 2 Anime Premieres in July 2027",
       "article_url": "https://crunchyroll.com/news/latest/2026/12/31/jack-of-all-trades-party-of-none-season-2-anime-july-2027-premiere",
       "publisher": "Crunchyroll",
@@ -122,15 +104,6 @@
       "page_title": "Medalist Anime Film Reveals Main Trailer and Key Visual, With Theme Song by Tatsuya Kitani | Japan Anime News powered by ORICON NEWS"
     },
     {
-      "title": "Psyren ‒ Episode 10",
-      "article_url": "https://www.animenewsnetwork.com/review/psyren/episode-10/.245335",
-      "publisher": "Anime News Network",
-      "published_at": "2026-12-29T19:30:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Episode 10 - Psyren - Anime News Network"
-    },
-    {
       "title": "Charisma Anime Shares Main Trailer",
       "article_url": "https://crunchyroll.com/news/latest/2026/12/27/charisma-anime-main-trailer",
       "publisher": "Crunchyroll",
@@ -147,6 +120,22 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
+      "title": "North American Anime & Manga Releases for January",
+      "article_url": "https://myanimelist.net/news/75122095?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2027-01-01T19:03:08+00:00",
+      "official_evidence": [
+        {
+          "url": "https://www.viz.com/calendar/2024/8",
+          "domain": "www.viz.com",
+          "link_text": "Viz Media",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        }
+      ],
+      "status": "lien de première partie repéré — contenu à contrôler",
+      "page_title": "North American Anime & Manga Releases for January - MyAnimeList.net"
     },
     {
       "title": "Monogatari Off & Monster Season Anime Gets New 'Yoimonogatari' Episode",
@@ -167,15 +156,6 @@
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
-      "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
-      "article_url": "https://myanimelist.net/news/75097229?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-12-26T14:01:32+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season - MyAnimeList.net"
-    },
-    {
       "title": "RuriDragon Anime Gets 1st Teaser Trailer, Fall 2027 Premiere",
       "article_url": "https://crunchyroll.com/news/latest/2026/12/28/ruridragon-anime-1st-teaser-trailer-fall-2027-premiere-ruri-casting-kyoto-animation-staff",
       "publisher": "Crunchyroll",
@@ -194,15 +174,6 @@
       "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
     },
     {
-      "title": "The Vermilion Mask Anime Shares Collaboration Music Video",
-      "article_url": "https://crunchyroll.com/news/latest/2026/12/25/the-vermilion-mask-anime-collaboration-music-video",
-      "publisher": "Crunchyroll",
-      "published_at": "2026-12-25T15:40:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
-    },
-    {
       "title": "Chainsaw Man: Assassins Arc TV Anime to Air in Summer 2027, New Cast and Trailer Revealed",
       "article_url": "https://us.oricon-group.com/news/9662/",
       "publisher": "ORICON / Japan Anime News",
@@ -210,6 +181,33 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "Chainsaw Man: Assassins Arc TV Anime to Air in Summer 2027, New Cast and Trailer Revealed | Japan Anime News powered by ORICON NEWS"
+    },
+    {
+      "title": "Everyone's Darling Has a Secret Anime Shares Idol-Filled Key Visual, Second Ending Theme Song",
+      "article_url": "https://crunchyroll.com/news/latest/2027/1/1/everyones-darling-has-a-secret-anime-key-visual-ending-theme-song",
+      "publisher": "Crunchyroll",
+      "published_at": "2027-01-01T15:45:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll News"
+    },
+    {
+      "title": "Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut",
+      "article_url": "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379",
+      "publisher": "Anime News Network",
+      "published_at": "2027-01-01T13:29:56+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut - News - Anime News Network"
+    },
+    {
+      "title": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7",
+      "article_url": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
+      "publisher": "Anime News Network",
+      "published_at": "2027-01-01T07:30:00+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7 - News - Anime News Network"
     },
     {
       "title": "CHIMNEY TOWN: Frozen in Time Anime Film Review",
@@ -228,6 +226,15 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "North American Anime, Manga Releases, December 27-January 2 - News [2026-12-30] - Anime News Network"
+    },
+    {
+      "title": "New 'Gridman' Anime Project Announced",
+      "article_url": "https://myanimelist.net/news/75105563?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2026-12-28T14:31:11+00:00",
+      "official_evidence": [],
+      "status": "aucune preuve officielle repérée — vérification humaine requise",
+      "page_title": "New 'Gridman' Anime Project Announced - MyAnimeList.net"
     }
   ],
   "policy": "Le détecteur examine les liens HTML visibles vers une liste conservatrice de domaines de première partie, dont les portails KADOKAWA Animation japonais et international. ORICON / Japan Anime News est traité comme média professionnel de veille, pas comme source primaire officielle d'une annonce. L'absence de résultat ne prouve pas l'absence d'annonce officielle. Un lien repéré n'est jamais une validation automatique du fait : comparer séparément chaque date, format, studio, casting, nombre d'épisodes et territoire. Vérification humaine obligatoire."
