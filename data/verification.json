@@ -1,7 +1,7 @@
 {
-  "checked_at": "2027-01-01T19:56:10.918401+00:00",
+  "checked_at": "2027-01-02T06:32:24.632835+00:00",
   "checked_articles": 25,
-  "official_link_found": 1,
+  "official_link_found": 3,
   "errors": [],
   "checks": [
     {
@@ -104,6 +104,22 @@
       "page_title": "Medalist Anime Film Reveals Main Trailer and Key Visual, With Theme Song by Tatsuya Kitani | Japan Anime News powered by ORICON NEWS"
     },
     {
+      "title": "Q1 2027 Anime & Manga Licenses",
+      "article_url": "https://myanimelist.net/news/75123018?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2027-01-02T00:09:19+00:00",
+      "official_evidence": [
+        {
+          "url": "https://www.viz.com/",
+          "domain": "www.viz.com",
+          "link_text": "Viz Media",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        }
+      ],
+      "status": "lien de première partie repéré — contenu à contrôler",
+      "page_title": "Q1 2027 Anime & Manga Licenses - MyAnimeList.net"
+    },
+    {
       "title": "Charisma Anime Shares Main Trailer",
       "article_url": "https://crunchyroll.com/news/latest/2026/12/27/charisma-anime-main-trailer",
       "publisher": "Crunchyroll",
@@ -183,6 +199,52 @@
       "page_title": "Chainsaw Man: Assassins Arc TV Anime to Air in Summer 2027, New Cast and Trailer Revealed | Japan Anime News powered by ORICON NEWS"
     },
     {
+      "title": "Winter 2027 Simulcast List",
+      "article_url": "https://myanimelist.net/news/75123022?_location=rss",
+      "publisher": "MyAnimeList",
+      "published_at": "2027-01-02T00:11:05+00:00",
+      "official_evidence": [
+        {
+          "url": "https://www.primevideo.com/gp/video/offers/?benefitId=yamatoit&tag=yamatoit-21",
+          "domain": "www.primevideo.com",
+          "link_text": "Anime Generation",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        },
+        {
+          "url": "https://www.disneyplus.com/",
+          "domain": "www.disneyplus.com",
+          "link_text": "Disney+",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        },
+        {
+          "url": "https://www.netflix.com/",
+          "domain": "www.netflix.com",
+          "link_text": "Netflix",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        },
+        {
+          "url": "https://www.primevideo.com/",
+          "domain": "www.primevideo.com",
+          "link_text": "Prime Video",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        },
+        {
+          "url": "https://www.disneyplus.com/browse/entity-5dcf8f0f-4262-4d50-9a57-1814838dbf4d",
+          "domain": "www.disneyplus.com",
+          "link_text": "2",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        },
+        {
+          "url": "https://www.viz.com/press-releases/v/1006780",
+          "domain": "www.viz.com",
+          "link_text": "2",
+          "evidence_type": "lien externe vers un domaine de première partie répertorié"
+        }
+      ],
+      "status": "lien de première partie repéré — contenu à contrôler",
+      "page_title": "Winter 2027 Simulcast List - MyAnimeList.net"
+    },
+    {
       "title": "Everyone's Darling Has a Secret Anime Shares Idol-Filled Key Visual, Second Ending Theme Song",
       "article_url": "https://crunchyroll.com/news/latest/2027/1/1/everyones-darling-has-a-secret-anime-key-visual-ending-theme-song",
       "publisher": "Crunchyroll",
@@ -217,24 +279,6 @@
       "official_evidence": [],
       "status": "aucune preuve officielle repérée — vérification humaine requise",
       "page_title": "CHIMNEY TOWN: Frozen in Time Anime Film Review - Review - Anime News Network"
-    },
-    {
-      "title": "North American Anime, Manga Releases, December 27-January 2",
-      "article_url": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
-      "publisher": "Anime News Network",
-      "published_at": "2026-12-30T22:00:00+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "North American Anime, Manga Releases, December 27-January 2 - News [2026-12-30] - Anime News Network"
-    },
-    {
-      "title": "New 'Gridman' Anime Project Announced",
-      "article_url": "https://myanimelist.net/news/75105563?_location=rss",
-      "publisher": "MyAnimeList",
-      "published_at": "2026-12-28T14:31:11+00:00",
-      "official_evidence": [],
-      "status": "aucune preuve officielle repérée — vérification humaine requise",
-      "page_title": "New 'Gridman' Anime Project Announced - MyAnimeList.net"
     }
   ],
   "policy": "Le détecteur examine les liens HTML visibles vers une liste conservatrice de domaines de première partie, dont les portails KADOKAWA Animation japonais et international. ORICON / Japan Anime News est traité comme média professionnel de veille, pas comme source primaire officielle d'une annonce. L'absence de résultat ne prouve pas l'absence d'annonce officielle. Un lien repéré n'est jamais une validation automatique du fait : comparer séparément chaque date, format, studio, casting, nombre d'épisodes et territoire. Vérification humaine obligatoire."
